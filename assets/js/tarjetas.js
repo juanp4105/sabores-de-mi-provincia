@@ -8,7 +8,7 @@ import { h } from './dom.js';
 import { t, enIdioma } from './i18n.js';
 import { ilustracion } from './ilustraciones.js';
 
-function insignias(receta) {
+export function insignias(receta) {
   const lista = [];
 
   if (receta.validacion?.estado === 'validada') {
@@ -52,7 +52,8 @@ export function crearTarjeta(receta, cantonesPorId, indice = 0) {
     imagen,
     h('div', { class: 'tarjeta__cuerpo' },
       h('p', { class: 'tarjeta__canton' }, canton ? canton.nombre : receta.canton),
-      h('h3', { class: 'tarjeta__titulo' }, enIdioma(receta.nombre)),
+      h('h3', { class: 'tarjeta__titulo' },
+        h('a', { class: 'tarjeta__enlace', href: `receta.html?id=${encodeURIComponent(receta.id)}` }, enIdioma(receta.nombre))),
       h('ul', { class: 'insignias', 'aria-label': t('insignias.etiqueta') }, insignias(receta))));
 }
 

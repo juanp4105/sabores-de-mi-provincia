@@ -9,6 +9,7 @@ import { cargarMapa, crearMapa } from './mapa.js';
 
 let recetas = [];
 let cantones = [];
+let filtro = null; // id del cantón que se muestra solo; null = todos
 
 export async function iniciar() {
   const estado = document.getElementById('estado');
@@ -20,10 +21,15 @@ export async function iniciar() {
     estado.textContent = t('catalogo.error');
     return;
   }
+  filtro = cantonDelEnlace();
   renderizar();
-  irAlCantonDelEnlace();
-  // Un clic en el mapa o en la lista, estando ya en esta página, también lleva al cantón.
-  window.addEventListener('hashchange', irAlCantonDelEnlace);
+  // Un clic en el mapa estando ya en esta página también abre la sección de ese cantón.
+  window.addEventListener('hashchange', () => {
+    filtro = cantonDelEnlace();
+    renderizar();
+    if (filtro) document.getElementById(`titulo-${filtro}`)?.focus();
+  });
+  if (filtro) document.getElementById(`titulo-${filtro}`)?.focus();
 }
 
 export function renderizar() {
@@ -45,15 +51,32 @@ export function renderizar() {
   document.getElementById('conteo').textContent =
     t('catalogo.conteo', { recetas: recetas.length, cantones: conCantones.length });
 
+  const elegir = (id) => {
+    filtro = id;
+    history.replaceState(null, '', id ? `#canton-${id}` : location.pathname);
+    renderizar();
+    // Al rehacer los botones se perdería el foco: se lleva al título del cantón elegido
+    // (o al botón «Todos») para que el teclado y el lector de pantalla sigan en su sitio.
+    const destino = id
+      ? document.getElementById(`titulo-${id}`)
+      : document.querySelector('#indice-cantones .chip[aria-pressed="true"]');
+    destino?.focus();
+    document.getElementById('catalogo').scrollIntoView({ block: 'start' });
+  };
+  const chip = (id, texto, n) => {
+    const boton = h('button', { type: 'button', class: 'chip', 'aria-pressed': String(filtro === id) },
+      texto, h('span', { class: 'chip__n' }, n));
+    boton.addEventListener('click', () => elegir(id));
+    return h('li', {}, boton);
+  };
   document.getElementById('indice-cantones').replaceChildren(
-    ...conCantones.map((c) => h('li', {},
-      h('a', { class: 'chip', href: `#canton-${c.id}` },
-        c.nombre,
-        h('span', { class: 'chip__n' }, textoRecetas(porCanton.get(c.id).length))))));
+    chip(null, t('catalogo.todos'), textoRecetas(recetas.length)),
+    ...conCantones.map((c) => chip(c.id, c.nombre, textoRecetas(porCanton.get(c.id).length))));
 
   let indice = 0;
+  const visibles = filtro ? conCantones.filter((c) => c.id === filtro) : conCantones;
   document.getElementById('catalogo').replaceChildren(
-    ...conCantones.map((c) => {
+    ...visibles.map((c) => {
       const lista = porCanton.get(c.id);
       return h('section', { class: lista.length > 1 ? 'canton canton--varias' : 'canton', id: `canton-${c.id}`, 'aria-labelledby': `titulo-${c.id}` },
         h('div', { class: 'canton__cab' },
@@ -63,12 +86,9 @@ export function renderizar() {
     }));
 }
 
-// Si se llega con un enlace como recetas.html#canton-calvas, el contenido aún no existía
-// cuando el navegador intentó ir a esa zona; se corrige aquí.
-function irAlCantonDelEnlace() {
-  const id = decodeURIComponent(location.hash.slice(1));
-  const destino = id && document.getElementById(id);
-  if (!destino) return;
-  destino.scrollIntoView();
-  destino.querySelector('h2')?.focus({ preventScroll: true });
+// Lee el cantón del enlace (recetas.html#canton-calvas o ?canton=calvas); null si no hay o no existe.
+function cantonDelEnlace() {
+  const crudo = new URLSearchParams(location.search).get('canton')
+    || decodeURIComponent(location.hash.slice(1)).replace(/^canton-/, '');
+  return cantones.some((c) => c.id === crudo) ? crudo : null;
 }

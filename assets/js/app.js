@@ -5,6 +5,7 @@ import { iniciarIdioma } from './i18n.js';
 const MODULOS = {
   inicio: './portada.js',
   recetas: './catalogo.js',
+  receta: './receta.js',
 };
 
 async function arrancar() {

@@ -110,3 +110,14 @@ Registro de sesiones de trabajo con Claude Code. Sirve como declaración del uso
 - Pie de página: ahora dice solo «Sabores de mi provincia / Prototipo académico de la Maestría en Gestión Empresarial (EDES, UTPL) / Licencia: CC BY-NC-SA 4.0 / Elaborado por Vilma Ordoñez / 2026» (se retiraron los avisos de contenido de ejemplo y de uso de IA del pie; el uso de IA se explicará en «Acerca»).
 
 - Encabezado: el logo ahora es la silueta de la provincia de Loja (assets/img/silueta-loja.svg, generada con los contornos de OpenStreetMap del mapa; cambia de color en modo oscuro). El icono de pestaña sigue siendo el anterior.
+
+
+### 2026-11-19 (informe del grupo focal y versión mejorada)
+- *Lo que pidió la autora:* informe de validación (grupo focal de 7 personas) y mejoras al prototipo según sus comentarios.
+- *Lo que hizo Claude Code:* filtro por cantón en el catálogo (sección propia), ficha de receta (`receta.html`) con ingredientes/medidas, pasos, fuente y estado, sección «Dónde probar este plato» (establecimientos ficticios rotulados) y opiniones por receta guardadas solo en el dispositivo; capturas en `evidencias/capturas/informe-v2/`; informe en `informe/`.
+- *Pendientes:* ingredientes, medidas y pasos reales (requieren validación con portadores del saber); direcciones reales de locales con autorización escrita; opiniones en un servicio compartido. Sin confirmar con la autora: nota global «80» (P7) y hoja sin nota global (P5) excluidas del promedio global.
+
+### 2026-12-04 (revisión y publicación de la versión del 19-nov)
+- Se probó en local: filtro por cantón, ficha de receta, «Dónde probar este plato», opiniones en el dispositivo, inglés y teléfono (360 px); auditorías de estructura y contraste sin fallos.
+- Correcciones: el foco del teclado ya no se pierde al elegir un cantón en el filtro (va al título del cantón o al botón «Todos»); la ficha ya no muestra una fuente vacía cuando está «por confirmar».
+- Publicado en GitHub Pages. El informe de validación (PDF), `informe/` y las capturas de la V2 quedan solo en local.
