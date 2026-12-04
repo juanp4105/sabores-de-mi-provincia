@@ -387,21 +387,17 @@
         },
         {
           "nombre": {
-            "es": "ceniza",
+            "es": "ceniza (para pelar el maíz)",
             "en": "wood ash"
           },
           "cantidad": 1,
           "unidad": "libra",
           "clave": "ceniza",
-          "sustitutos": [],
-          "detalle": {
-            "es": "ceniza (para pelar el maíz)",
-            "en": "wood ash"
-          }
+          "sustitutos": []
         },
         {
           "nombre": {
-            "es": "hoja de achira",
+            "es": "hojas de tucumbe o achira",
             "en": "achira leaves"
           },
           "cantidad": 10,
@@ -419,15 +415,11 @@
                 "en": ""
               }
             }
-          ],
-          "detalle": {
-            "es": "hojas de tucumbe o achira",
-            "en": "achira leaves"
-          }
+          ]
         },
         {
           "nombre": {
-            "es": "pollo",
+            "es": "pollo en presas",
             "en": "chicken"
           },
           "cantidad": 2,
@@ -445,11 +437,7 @@
                 "en": ""
               }
             }
-          ],
-          "detalle": {
-            "es": "pollo en presas",
-            "en": "chicken"
-          }
+          ]
         },
         {
           "nombre": {
@@ -533,31 +521,23 @@
         },
         {
           "nombre": {
-            "es": "manteca de cerdo",
+            "es": "manteca de chancho",
             "en": "pork lard"
           },
           "cantidad": 2,
           "unidad": "cucharada",
           "clave": "manteca-de-cerdo",
-          "sustitutos": [],
-          "detalle": {
-            "es": "manteca de chancho",
-            "en": "pork lard"
-          }
+          "sustitutos": []
         },
         {
           "nombre": {
-            "es": "polvo de hornear",
+            "es": "polvo de hornear («royal»)",
             "en": "baking powder"
           },
           "cantidad": null,
           "unidad": "por confirmar",
           "clave": "polvo-de-hornear",
-          "sustitutos": [],
-          "detalle": {
-            "es": "polvo de hornear («royal»)",
-            "en": "baking powder"
-          }
+          "sustitutos": []
         },
         {
           "nombre": {
@@ -691,7 +671,7 @@
         "ejemplo-2",
         "ejemplo-3"
       ],
-      "contenido_ejemplo": false,
+      "contenido_ejemplo": true,
       "traduccion_revisada": false,
       "acompanamientos": {
         "es": "Una taza de café (GoRaymi, s. f.; Tamal, 2016).",
