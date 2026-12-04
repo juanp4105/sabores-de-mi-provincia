@@ -479,7 +479,7 @@ RECETAS = [
   "completitud": "Completa (falta la cantidad de manteca, ilegible)", "base": "GUILLIN", "base_nota": "Receta base: ficha n.º 004 de la tesis de Ana María Guillin Guillin (UNL, 2025), registrada en el establecimiento Bon Appetit de Olmedo; rinde 15 porciones.",
   "ingredientes": [
    ("guineo verde", "green banana", 25, "unidad", "guineo-verde", ""),
-   ("manteca de chancho", "pork lard", None, "lb (fracción ilegible en el PDF)", "manteca-de-cerdo", ""),
+   ("manteca de chancho", "pork lard", None, PC, "manteca-de-cerdo", ""),
    ("quesillo", "quesillo (fresh cheese)", 1, "libra", "quesillo", "carne de chancho o pollo (Prefectura de Loja, s. f.)"),
    ("agua o caldo de pollo", "water or chicken broth", None, "poco a poco", "caldo", ""),
    ("sal", "salt", None, "al gusto", "sal", ""),
@@ -710,7 +710,7 @@ RECETAS = [
   "base": "ORI_CHIVO", "base_nota": "Receta base: Diana Alexandra Ruiz, sector Miraflores, Mangahurco, Zapotillo (Orígenes Ecuador, s. f.).",
   "ingredientes": [
    ("carne de chivo", "goat meat", 2, "libra", "carne-de-chivo", ""),
-   ("ají escabeche", "yellow pepper", 2.5, "unidad (2 o 3, al gusto)", "aji", ""),
+   ("ají escabeche (2 o 3, al gusto)", "yellow pepper (2 or 3, to taste)", 2, "unidad", "aji", ""),
    ("camote (opcional)", "sweet potato", 1, "libra", "camote", ""),
    ("ajo", "garlic", 5, "diente", "ajo", ""),
    ("cebolla colorada", "red onion", 2, "unidad", "cebolla-colorada", ""),

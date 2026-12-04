@@ -3,7 +3,7 @@
 // Las opiniones se guardan solo en este dispositivo (sin cuentas ni datos personales).
 
 import { h } from './dom.js';
-import { t, enIdioma } from './i18n.js';
+import { t, enIdioma, idiomaActual } from './i18n.js';
 import { cargarJSON, cargarRecetas, cargarCantones } from './datos.js';
 import { insignias } from './tarjetas.js';
 import { leer, guardar } from './preferencias.js';
@@ -32,8 +32,59 @@ export async function iniciar() {
 
 function elemento(x) {
   if (typeof x === 'string') return x;
-  const nombre = enIdioma(x.nombre || x.texto || x);
-  return [x.cantidad, x.unidad, nombre].filter((v) => v !== null && v !== undefined && v !== '').join(' ');
+  return enIdioma(x.texto || x.nombre || x);
+}
+
+// ---------- Medidas legibles: «2 tazas de agua», «sal, al gusto» ----------
+const FRACCIONES = { 0.25: '¼', 0.5: '½', 0.75: '¾', 1.5: '1 ½', 2.5: '2 ½' };
+const UNIDADES = {
+  taza: ['taza', 'tazas', 'cup', 'cups'], cucharada: ['cucharada', 'cucharadas', 'tbsp', 'tbsp'],
+  cucharadita: ['cucharadita', 'cucharaditas', 'tsp', 'tsp'], libra: ['libra', 'libras', 'lb', 'lb'],
+  diente: ['diente', 'dientes', 'clove', 'cloves'], rama: ['rama', 'ramas', 'sprig', 'sprigs'],
+  onza: ['onza', 'onzas', 'oz', 'oz'], g: ['g', 'g', 'g', 'g'], ml: ['ml', 'ml', 'ml', 'ml'],
+  manojo: ['manojo', 'manojos', 'bunch', 'bunches'], cabeza: ['cabeza', 'cabezas', 'head', 'heads'],
+};
+const SIN_MEDIDA = { 'al gusto': 'ficha.medida.gusto', 'por confirmar': 'ficha.medida.confirmar', pizca: 'ficha.medida.pizca' };
+
+function cantidadTexto(n) {
+  return FRACCIONES[n] || String(n);
+}
+
+function medida(i) {
+  const en = idiomaActual() === 'en';
+  const nombre = enIdioma(i.detalle) || enIdioma(i.nombre);
+  if (i.cantidad === null || i.cantidad === undefined) {
+    const clave = SIN_MEDIDA[i.unidad];
+    return clave ? `${nombre}, ${t(clave)}` : `${nombre} (${i.unidad})`;
+  }
+  const cant = cantidadTexto(i.cantidad);
+  if (i.unidad === 'unidad') return `${cant} ${nombre}`;
+  const u = UNIDADES[i.unidad];
+  if (!u) return `${cant} ${i.unidad} — ${nombre}`;
+  const plural = i.cantidad > 1;
+  const texto = en ? u[plural ? 3 : 2] : u[plural ? 1 : 0];
+  return en ? `${cant} ${texto} ${nombre}` : `${cant} ${texto} de ${nombre}`;
+}
+
+function ingredienteItem(i) {
+  const sust = (i.sustitutos || []).map((s) => enIdioma(s.nombre)).filter(Boolean);
+  return h('li', {}, medida(i),
+    sust.length ? h('span', { class: 'ingrediente__sust' }, ` · ${t('ficha.sustituto')}: ${sust.join('; ')}`) : null);
+}
+
+function minutos(seg) {
+  const m = Math.round(seg / 60);
+  return m >= 60 ? `${Math.floor(m / 60)} h${m % 60 ? ` ${m % 60} min` : ''}` : `${m} min`;
+}
+
+function datosRapidos() {
+  const items = [
+    receta.porciones && [t('ficha.porciones'), String(receta.porciones)],
+    receta.tiempo_min && [t('ficha.tiempo'), minutos(receta.tiempo_min * 60)],
+    receta.dificultad && [t('ficha.dificultad'), t(`ficha.dificultad.${receta.dificultad}`)],
+  ].filter(Boolean);
+  if (!items.length) return null;
+  return h('dl', { class: 'ficha__datos' }, items.map(([k, v]) => h('div', {}, h('dt', {}, k), h('dd', {}, v))));
 }
 
 function seccion(clave, ...contenido) {
@@ -118,7 +169,8 @@ export function renderizar() {
   const fuentes = (receta.fuentes || []).filter((f) => f.referencia_apa); // «por confirmar» sin texto no se lista
   const val = receta.validacion || {};
 
-  cont.replaceChildren(
+  // Los bloques opcionales que no aplican quedan en false y se descartan.
+  cont.replaceChildren(...[
     h('header', { class: 'ficha__cab' },
       h('p', { class: 'tarjeta__canton' },
         h('a', { href: `recetas.html#canton-${receta.canton}` }, canton ? canton.nombre : receta.canton)),
@@ -126,14 +178,23 @@ export function renderizar() {
       h('ul', { class: 'insignias', 'aria-label': t('insignias.etiqueta') }, insignias(receta))),
     receta.imagen?.src && h('img', { class: 'ficha__foto', src: receta.imagen.src, alt: enIdioma(receta.imagen.alt), width: '1536', height: '1024' }),
     receta.contenido_ejemplo && h('div', { class: 'aviso', role: 'note' }, h('p', {}, h('strong', {}, `${t('insignia.ejemplo')}. `), t('ficha.aviso'))),
+    enIdioma(receta.descripcion) && h('p', { class: 'ficha__descripcion' }, enIdioma(receta.descripcion)),
+    datosRapidos(),
     seccion('ingredientes',
       ingr.length
-        ? h('ul', {}, ingr.map((i) => h('li', {}, elemento(i))))
-        : pendiente('ficha.ingredientes.vacio')),
+        ? h('ul', { class: 'ingredientes' }, ingr.map(ingredienteItem))
+        : pendiente('ficha.ingredientes.vacio'),
+      (receta.alergenos || []).length ? h('p', { class: 'nota-suave' }, `${t('ficha.alergenos')}: ${receta.alergenos.join(', ')}`) : null),
     seccion('pasos',
       pasos.length
-        ? h('ol', {}, pasos.map((p) => h('li', {}, elemento(p))))
-        : pendiente('ficha.pasos.vacio')),
+        ? h('ol', { class: 'pasos' }, pasos.map((p) => h('li', {}, elemento(p),
+          p.temporizador_seg ? h('span', { class: 'paso__tiempo' }, ` ⏱ ${minutos(p.temporizador_seg)}`) : null)))
+        : pendiente('ficha.pasos.vacio'),
+      pasos.length > 0 && idiomaActual() === 'en' && !receta.traduccion_revisada ? h('p', { class: 'nota-suave' }, t('ficha.sintraduccion')) : null),
+    (enIdioma(receta.acompanamientos) || (receta.consejos || []).length) && seccion('consejos',
+      enIdioma(receta.acompanamientos) && h('p', {}, h('strong', {}, `${t('ficha.acompanamientos')}: `), enIdioma(receta.acompanamientos)),
+      (receta.consejos || []).length ? h('ul', {}, receta.consejos.map((c) => h('li', {}, enIdioma(c)))) : null),
+    enIdioma(receta.historia) && seccion('historia', h('p', {}, enIdioma(receta.historia))),
     seccion('fuente',
       fuentes.length
         ? h('ul', { class: 'fuentes' }, fuentes.map((f) => h('li', {}, f.referencia_apa)))
@@ -141,5 +202,5 @@ export function renderizar() {
       h('p', { class: 'nota-suave' },
         val.estado === 'validada' ? `${t('insignia.validada')}: ${[val.revisor, val.rol].filter(Boolean).join(', ')}` : t('ficha.validacion.pendiente'))),
     bloqueEstablecimientos(),
-    bloqueOpiniones());
+    bloqueOpiniones()].filter(Boolean));
 }

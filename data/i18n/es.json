@@ -106,5 +106,20 @@
   "ficha.op.elija": "Elija…",
   "ficha.op.texto": "Su comentario (máx. 300 caracteres)",
   "ficha.op.enviar": "Publicar opinión",
-  "titulo.receta": "Receta · Sabores de mi provincia"
+  "titulo.receta": "Receta · Sabores de mi provincia",
+  "ficha.porciones": "Porciones",
+  "ficha.tiempo": "Tiempo total",
+  "ficha.dificultad": "Dificultad",
+  "ficha.dificultad.facil": "Fácil",
+  "ficha.dificultad.media": "Media",
+  "ficha.dificultad.dificil": "Difícil",
+  "ficha.medida.gusto": "al gusto",
+  "ficha.medida.confirmar": "cantidad por confirmar",
+  "ficha.medida.pizca": "una pizca",
+  "ficha.sustituto": "o bien",
+  "ficha.alergenos": "Contiene",
+  "ficha.consejos": "Acompañamientos y consejos",
+  "ficha.acompanamientos": "Se acompaña con",
+  "ficha.historia": "Historia y contexto",
+  "ficha.sintraduccion": "Los pasos se muestran en español hasta revisar la traducción al inglés."
 }

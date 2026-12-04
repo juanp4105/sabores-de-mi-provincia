@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-11-10",
+  "actualizado": "2026-12-04",
   "nota": "Semilla. Las fuentes de tipo 'atribucion' solo respaldan que el plato se asocia a ese cantón; no contienen la receta completa. Ingredientes, cantidades, pasos e historia deben venir de entrevistas o bibliografía entregadas por la persona responsable. 'tipo', 'ocasiones' y los nombres en inglés son propuestas por confirmar con los validadores. No completar estos campos con contenido inventado.",
   "recetas": [
     {
@@ -16,20 +16,283 @@
         "almuerzo"
       ],
       "descripcion": {
-        "es": "",
+        "es": "Sopa espesa de guineo verde cocido y machacado, con quesillo, leche y cilantro; se sirve caliente con aguacate.",
         "en": ""
       },
       "historia": {
-        "es": "",
+        "es": "El Comercio la presenta como un plato que se elabora en Loja desde la época colonial y que se sirve en reuniones familiares y celebraciones (Martínez, 2026). Teleamazonas la llama «la insignia culinaria del sur del Ecuador» (Manzaba, 2026).",
         "en": ""
       },
       "porciones": 4,
-      "tiempo_min": null,
-      "dificultad": null,
-      "ingredientes": [],
-      "pasos": [],
-      "consejos": [],
-      "alergenos": [],
+      "tiempo_min": 35,
+      "dificultad": "facil",
+      "ingredientes": [
+        {
+          "nombre": {
+            "es": "guineo verde",
+            "en": "green banana"
+          },
+          "cantidad": 4,
+          "unidad": "unidad",
+          "clave": "guineo-verde",
+          "sustitutos": [
+            {
+              "clave": "",
+              "nombre": {
+                "es": "plátano verde (Pujol, 2011; Manzaba, 2026)",
+                "en": ""
+              },
+              "nota": {
+                "es": "",
+                "en": ""
+              }
+            }
+          ],
+          "detalle": {
+            "es": "guineo verde mediano, pelado y en cubos pequeños",
+            "en": "green banana"
+          }
+        },
+        {
+          "nombre": {
+            "es": "cebolla blanca",
+            "en": "white onion"
+          },
+          "cantidad": 0.5,
+          "unidad": "taza",
+          "clave": "cebolla-blanca",
+          "sustitutos": [],
+          "detalle": {
+            "es": "cebolla blanca larga picada fina",
+            "en": "white spring onion"
+          }
+        },
+        {
+          "nombre": {
+            "es": "ajo",
+            "en": "garlic"
+          },
+          "cantidad": 2,
+          "unidad": "diente",
+          "clave": "ajo",
+          "sustitutos": [],
+          "detalle": {
+            "es": "ajo machacado",
+            "en": "garlic"
+          }
+        },
+        {
+          "nombre": {
+            "es": "agua",
+            "en": "water"
+          },
+          "cantidad": 8,
+          "unidad": "taza",
+          "clave": "agua",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "quesillo",
+            "en": "quesillo (fresh cheese)"
+          },
+          "cantidad": 150,
+          "unidad": "g",
+          "clave": "quesillo",
+          "sustitutos": [
+            {
+              "clave": "",
+              "nombre": {
+                "es": "mozzarella fresca o queso fresco",
+                "en": ""
+              },
+              "nota": {
+                "es": "",
+                "en": ""
+              }
+            }
+          ],
+          "detalle": {
+            "es": "quesillo lojano desmenuzado",
+            "en": "quesillo (fresh cheese)"
+          }
+        },
+        {
+          "nombre": {
+            "es": "leche",
+            "en": "milk"
+          },
+          "cantidad": 0.5,
+          "unidad": "taza",
+          "clave": "leche",
+          "sustitutos": [
+            {
+              "clave": "",
+              "nombre": {
+                "es": "crema de leche",
+                "en": ""
+              },
+              "nota": {
+                "es": "",
+                "en": ""
+              }
+            }
+          ],
+          "detalle": {
+            "es": "leche entera",
+            "en": "whole milk"
+          }
+        },
+        {
+          "nombre": {
+            "es": "cilantro",
+            "en": "cilantro"
+          },
+          "cantidad": 0.25,
+          "unidad": "taza",
+          "clave": "cilantro",
+          "sustitutos": [],
+          "detalle": {
+            "es": "cilantro fresco picado",
+            "en": "cilantro"
+          }
+        },
+        {
+          "nombre": {
+            "es": "aceite",
+            "en": "oil"
+          },
+          "cantidad": 2,
+          "unidad": "cucharada",
+          "clave": "aceite",
+          "sustitutos": [
+            {
+              "clave": "",
+              "nombre": {
+                "es": "manteca de chancho (Ortiz Benavides, s. f.)",
+                "en": ""
+              },
+              "nota": {
+                "es": "",
+                "en": ""
+              }
+            }
+          ],
+          "detalle": {
+            "es": "aceite vegetal",
+            "en": "vegetable oil"
+          }
+        },
+        {
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "cantidad": 1,
+          "unidad": "cucharadita",
+          "clave": "sal",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "pimienta",
+            "en": "pepper"
+          },
+          "cantidad": null,
+          "unidad": "pizca",
+          "clave": "pimienta",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "aguacate",
+            "en": "avocado"
+          },
+          "cantidad": 1,
+          "unidad": "unidad",
+          "clave": "aguacate",
+          "sustitutos": [],
+          "detalle": {
+            "es": "aguacate maduro en cubos (para servir)",
+            "en": "avocado"
+          }
+        },
+        {
+          "nombre": {
+            "es": "ají",
+            "en": "hot pepper"
+          },
+          "cantidad": null,
+          "unidad": "al gusto",
+          "clave": "aji",
+          "sustitutos": [],
+          "detalle": {
+            "es": "ají criollo (opcional)",
+            "en": "hot pepper sauce"
+          }
+        }
+      ],
+      "pasos": [
+        {
+          "texto": {
+            "es": "Calentar el aceite en una olla mediana a fuego medio y sofreír la cebolla y el ajo.",
+            "en": ""
+          },
+          "temporizador_seg": 240
+        },
+        {
+          "texto": {
+            "es": "Verter las 8 tazas de agua y llevar a hervor fuerte.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Añadir el guineo en cubos al agua hirviendo y cocinar a fuego medio-alto, revolviendo, hasta que esté suave.",
+            "en": ""
+          },
+          "temporizador_seg": 1200
+        },
+        {
+          "texto": {
+            "es": "Machacar el guineo dentro de la misma olla para espesar (la fuente indica no licuar).",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Incorporar el quesillo, la leche, el cilantro, la sal y la pimienta; cocinar sin hervir fuerte hasta que quede cremoso.",
+            "en": ""
+          },
+          "temporizador_seg": 300
+        },
+        {
+          "texto": {
+            "es": "Apagar el fuego, tapar 2 minutos y servir caliente con aguacate y ají.",
+            "en": ""
+          },
+          "temporizador_seg": 120
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Pelar y picar el guineo bajo el agua para que no se oscurezca y la savia no se pegue (Pujol, 2011).",
+          "en": ""
+        },
+        {
+          "es": "Echar el guineo cuando el agua ya hierve, para que no se ponga negro (Manzaba, 2026).",
+          "en": ""
+        },
+        {
+          "es": "Salar al final (Pujol, 2011).",
+          "en": ""
+        }
+      ],
+      "alergenos": [
+        "lácteos (quesillo, leche)"
+      ],
       "imagen": {
         "src": "assets/img/recetas/repe-lojano.webp",
         "alt": {
@@ -42,7 +305,27 @@
       },
       "fuentes": [
         {
-          "tipo": "atribucion",
+          "tipo": "web",
+          "referencia_apa": "Martínez, J. (2026). Tradición viva y orgullo del sur ecuatoriano: Repe lojano. El Comercio. https://www.elcomercio.com/tendencias/tradicion-viva-orgullo-sur-ecuatoriano-repe-lojano/"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "Ortiz Benavides, S. Y. (s. f.). Repe [Receta]. Orígenes Ecuador. https://origenesecuador.com/repe-2"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "Manzaba, B. (2026, 2 de mayo). Los platos típicos de Loja que debes probar en este feriado nacional. Teleamazonas. https://www.teleamazonas.com/actualidad/noticias/ecuador/platos-tipicos-loja-comer-ecuador-gastronomia/"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "Pujol, L. (2011, 18 de diciembre). Green banana soup – Repe lojano. Laylita's Recipes. https://www.laylita.com/recipes/repe-lojano-or-green-banana-soup/"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "GAD Municipal del Cantón Macará. (s. f.). Gastronomía. https://www.municipiomacara.gob.ec/gadmacara/joomla-pages-2/menup-macara-turismo/menup-turismo-gastronomia"
+        },
+        {
+          "tipo": "web",
           "referencia_apa": "Lima Campoverde, L. A. (2017). Estudio gastronómico del cantón Loja, recopilación de recetas tradicionales y ruta gastronómica [Trabajo de titulación, Universidad Internacional del Ecuador]. https://repositorio.uide.edu.ec/handle/37000/1896"
         }
       ],
@@ -52,7 +335,7 @@
         "consentimiento": false
       },
       "validacion": {
-        "estado": "pendiente",
+        "estado": "en_revision",
         "revisor": null,
         "rol": null,
         "fecha": null
@@ -60,8 +343,12 @@
       "establecimientos": [
         "ejemplo-1"
       ],
-      "contenido_ejemplo": true,
-      "traduccion_revisada": false
+      "contenido_ejemplo": false,
+      "traduccion_revisada": false,
+      "acompanamientos": {
+        "es": "Aguacate, quesillo o queso fresco y ají.",
+        "en": ""
+      }
     },
     {
       "id": "tamal-lojano",
@@ -77,20 +364,290 @@
         "merienda"
       ],
       "descripcion": {
-        "es": "",
+        "es": "Masa de maíz amarillo pelado y molido, batida con caldo y manteca de chancho, rellena de pollo refrito y cocida al vapor en hoja de achira.",
         "en": ""
       },
       "historia": {
-        "es": "",
+        "es": "El tamal es de ascendencia criolla: une la cocción en hojas de origen prehispánico con saberes de la colonia; antes se hacía para Navidad y hoy se come todo el año, casi siempre con café. El tamal lojano figura en la lista de tamales con valor patrimonial del Ecuador (Tamal, 2016).",
         "en": ""
       },
-      "porciones": 4,
-      "tiempo_min": null,
-      "dificultad": null,
-      "ingredientes": [],
-      "pasos": [],
-      "consejos": [],
-      "alergenos": [],
+      "porciones": null,
+      "tiempo_min": 75,
+      "dificultad": "dificil",
+      "ingredientes": [
+        {
+          "nombre": {
+            "es": "maíz amarillo",
+            "en": "yellow corn"
+          },
+          "cantidad": 5,
+          "unidad": "libra",
+          "clave": "maiz-amarillo",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "ceniza",
+            "en": "wood ash"
+          },
+          "cantidad": 1,
+          "unidad": "libra",
+          "clave": "ceniza",
+          "sustitutos": [],
+          "detalle": {
+            "es": "ceniza (para pelar el maíz)",
+            "en": "wood ash"
+          }
+        },
+        {
+          "nombre": {
+            "es": "hoja de achira",
+            "en": "achira leaves"
+          },
+          "cantidad": 10,
+          "unidad": "unidad",
+          "clave": "hoja-de-achira",
+          "sustitutos": [
+            {
+              "clave": "",
+              "nombre": {
+                "es": "hoja de guineo (Tamal, 2016)",
+                "en": ""
+              },
+              "nota": {
+                "es": "",
+                "en": ""
+              }
+            }
+          ],
+          "detalle": {
+            "es": "hojas de tucumbe o achira",
+            "en": "achira leaves"
+          }
+        },
+        {
+          "nombre": {
+            "es": "pollo",
+            "en": "chicken"
+          },
+          "cantidad": 2,
+          "unidad": "libra",
+          "clave": "pollo",
+          "sustitutos": [
+            {
+              "clave": "",
+              "nombre": {
+                "es": "carne de cerdo (GoRaymi, s. f.)",
+                "en": ""
+              },
+              "nota": {
+                "es": "",
+                "en": ""
+              }
+            }
+          ],
+          "detalle": {
+            "es": "pollo en presas",
+            "en": "chicken"
+          }
+        },
+        {
+          "nombre": {
+            "es": "ajo",
+            "en": "garlic"
+          },
+          "cantidad": 3,
+          "unidad": "diente",
+          "clave": "ajo",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "cebolla blanca",
+            "en": "white onion"
+          },
+          "cantidad": 1,
+          "unidad": "unidad",
+          "clave": "cebolla-blanca",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "cebolla colorada",
+            "en": "red onion"
+          },
+          "cantidad": 1,
+          "unidad": "unidad",
+          "clave": "cebolla-colorada",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "apio",
+            "en": "celery"
+          },
+          "cantidad": 2,
+          "unidad": "rama",
+          "clave": "apio",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "perejil",
+            "en": "parsley"
+          },
+          "cantidad": 2,
+          "unidad": "rama",
+          "clave": "perejil",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "orégano",
+            "en": "oregano"
+          },
+          "cantidad": 1,
+          "unidad": "cucharada",
+          "clave": "oregano",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "pimiento",
+            "en": "bell pepper"
+          },
+          "cantidad": 1,
+          "unidad": "unidad",
+          "clave": "pimiento",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "comino",
+            "en": "cumin"
+          },
+          "cantidad": 1,
+          "unidad": "cucharada",
+          "clave": "comino",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "manteca de cerdo",
+            "en": "pork lard"
+          },
+          "cantidad": 2,
+          "unidad": "cucharada",
+          "clave": "manteca-de-cerdo",
+          "sustitutos": [],
+          "detalle": {
+            "es": "manteca de chancho",
+            "en": "pork lard"
+          }
+        },
+        {
+          "nombre": {
+            "es": "polvo de hornear",
+            "en": "baking powder"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "polvo-de-hornear",
+          "sustitutos": [],
+          "detalle": {
+            "es": "polvo de hornear («royal»)",
+            "en": "baking powder"
+          }
+        },
+        {
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "cantidad": null,
+          "unidad": "al gusto",
+          "clave": "sal",
+          "sustitutos": []
+        }
+      ],
+      "pasos": [
+        {
+          "texto": {
+            "es": "Pelar el maíz cocinándolo en agua hirviendo con la ceniza.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Lavar el maíz hasta quitarle toda la cáscara y molerlo.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Cocinar las presas de pollo en 1 litro de agua con apio, cebolla, orégano, comino, pimiento y sal.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Retirar el pollo, reservarlo y colar el caldo.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Agregar a la masa de maíz el caldo, la manteca de chancho y el polvo de hornear; rectificar la sal.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Batir la masa unos 25 minutos.",
+            "en": ""
+          },
+          "temporizador_seg": 1500
+        },
+        {
+          "texto": {
+            "es": "Desmenuzar el pollo y refreírlo en manteca con cebolla picada, ajo, comino y sal: este es el relleno.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Poner masa en la hoja de achira, el relleno en el centro, envolver y amarrar.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Cocinar en la olla tamalera 50 minutos.",
+            "en": ""
+          },
+          "temporizador_seg": 3000
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Calentar las hojas antes de usarlas para que no se quiebren (Tamal, 2016).",
+          "en": ""
+        },
+        {
+          "es": "Se retiran cuando las hojas oscurecen (Tamal, 2016).",
+          "en": ""
+        }
+      ],
+      "alergenos": [
+        "apio"
+      ],
       "imagen": {
         "src": "assets/img/recetas/tamal-lojano.webp",
         "alt": {
@@ -103,6 +660,18 @@
       },
       "fuentes": [
         {
+          "tipo": "web",
+          "referencia_apa": "Remache Mingo, E. (s. f.). Tamal [Receta]. Orígenes Ecuador. https://origenesecuador.com/tamal/"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "GoRaymi. (s. f.). Receta de tamal lojano. https://www.goraymi.com/es-ec/loja/recetas/receta-tamal-lojano-an5r74rhz"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "Tamal. (2016, 11 de julio). En Patrimonio Alimentario. Ministerio de Cultura y Patrimonio del Ecuador. https://patrimonioalimentario.culturaypatrimonio.gob.ec/wiki/index.php/Tamal"
+        },
+        {
           "tipo": "atribucion",
           "referencia_apa": "Vizhco Vizhco, E. M., y Sacta Caguana, A. D. (2022). Guía gastronómica de los platos tradicionales de la provincia de Loja [Trabajo de titulación, Universidad de Cuenca]. http://dspace.ucuenca.edu.ec/handle/123456789/40212"
         }
@@ -113,7 +682,7 @@
         "consentimiento": false
       },
       "validacion": {
-        "estado": "pendiente",
+        "estado": "en_revision",
         "revisor": null,
         "rol": null,
         "fecha": null
@@ -122,8 +691,12 @@
         "ejemplo-2",
         "ejemplo-3"
       ],
-      "contenido_ejemplo": true,
-      "traduccion_revisada": false
+      "contenido_ejemplo": false,
+      "traduccion_revisada": false,
+      "acompanamientos": {
+        "es": "Una taza de café (GoRaymi, s. f.; Tamal, 2016).",
+        "en": ""
+      }
     },
     {
       "id": "gallina-cuyada",
@@ -139,20 +712,165 @@
         "fiesta"
       ],
       "descripcion": {
-        "es": "",
+        "es": "Gallina marinada con el mismo aliño del cuy (cerveza, ajo, achiote y comino) y asada a la brasa; se sirve con papas en refrito y ensalada.",
         "en": ""
       },
       "historia": {
-        "es": "",
+        "es": "Según Mikhuna Raymi (2019), el nombre surgió hace unos 20 años, cuando un cliente comentó que la gallina asada sabía a cuy, porque se aliña igual. Loja Ecuador (s. f.) señala como lugares tradicionales al Salón Lolita, con más de 50 años, y al restaurante Mama Lola.",
         "en": ""
       },
-      "porciones": 4,
-      "tiempo_min": null,
-      "dificultad": null,
-      "ingredientes": [],
-      "pasos": [],
-      "consejos": [],
-      "alergenos": [],
+      "porciones": 2,
+      "tiempo_min": 390,
+      "dificultad": "media",
+      "ingredientes": [
+        {
+          "nombre": {
+            "es": "gallina criolla",
+            "en": "free-range hen"
+          },
+          "cantidad": 500,
+          "unidad": "g",
+          "clave": "gallina-criolla",
+          "sustitutos": [
+            {
+              "clave": "",
+              "nombre": {
+                "es": "pollo",
+                "en": ""
+              },
+              "nota": {
+                "es": "",
+                "en": ""
+              }
+            }
+          ],
+          "detalle": {
+            "es": "gallina cortada en cuartos",
+            "en": "hen, quartered"
+          }
+        },
+        {
+          "nombre": {
+            "es": "cuy",
+            "en": "guinea pig"
+          },
+          "cantidad": 500,
+          "unidad": "g",
+          "clave": "cuy",
+          "sustitutos": [],
+          "detalle": {
+            "es": "cuy (se marina junto con la gallina)",
+            "en": "guinea pig"
+          }
+        },
+        {
+          "nombre": {
+            "es": "cerveza",
+            "en": "beer"
+          },
+          "cantidad": 100,
+          "unidad": "ml",
+          "clave": "cerveza",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "ajo",
+            "en": "garlic"
+          },
+          "cantidad": 2,
+          "unidad": "cucharada",
+          "clave": "ajo",
+          "sustitutos": [],
+          "detalle": {
+            "es": "ajo en pasta",
+            "en": "garlic paste"
+          }
+        },
+        {
+          "nombre": {
+            "es": "achiote",
+            "en": "achiote"
+          },
+          "cantidad": 1,
+          "unidad": "cucharada",
+          "clave": "achiote",
+          "sustitutos": [],
+          "detalle": {
+            "es": "achiote en pasta",
+            "en": "achiote paste"
+          }
+        },
+        {
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "cantidad": null,
+          "unidad": "pizca",
+          "clave": "sal",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "pimienta",
+            "en": "pepper"
+          },
+          "cantidad": null,
+          "unidad": "pizca",
+          "clave": "pimienta",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "comino",
+            "en": "cumin"
+          },
+          "cantidad": null,
+          "unidad": "al gusto",
+          "clave": "comino",
+          "sustitutos": []
+        }
+      ],
+      "pasos": [
+        {
+          "texto": {
+            "es": "Colocar la gallina y el cuy en una bandeja y cubrirlos bien con la mezcla de cerveza, ajo, achiote, sal, pimienta y comino.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Dejar marinar unas horas para que se integren los sabores.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Asar la gallina sobre brasas, girándola de vez en cuando para que se dore de forma pareja.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Servir con papas salteadas en refrito y ensalada de lechuga, zanahoria y tomate.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        }
+      ],
+      "consejos": [
+        {
+          "es": "La gallina se marina junto con el cuy, pero se asa por separado (Mikhuna Raymi, 2019).",
+          "en": ""
+        }
+      ],
+      "alergenos": [
+        "gluten (cerveza)"
+      ],
       "imagen": {
         "src": "assets/img/recetas/gallina-cuyada.webp",
         "alt": {
@@ -165,6 +883,18 @@
       },
       "fuentes": [
         {
+          "tipo": "web",
+          "referencia_apa": "Recetas de Comida Ecuatoriana. (2025, 28 de junio). Receta gallina cuyana: sabor tradicional ecuatoriano. https://recetacomidaecuatoriana.com/sierra/receta-gallina-cuyana/"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "Mikhuna Raymi. (2019, 26 de enero). Gallina cuyada [Entrada de blog]. https://mikhunaraymi.wordpress.com/2019/01/26/cuy/"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "Loja Ecuador. (s. f.). Los 3 mejores lugares para comer cuy y gallina cuyada en Loja 2025. https://lojaecuador.com.ec/los-3-mejores-lugares-para-comer-cuy-y-gallina-cuyada-en-loja-2025/"
+        },
+        {
           "tipo": "atribucion",
           "referencia_apa": "Lima Campoverde, L. A. (2017). Estudio gastronómico del cantón Loja, recopilación de recetas tradicionales y ruta gastronómica [Trabajo de titulación, Universidad Internacional del Ecuador]. https://repositorio.uide.edu.ec/handle/37000/1896"
         }
@@ -175,7 +905,7 @@
         "consentimiento": false
       },
       "validacion": {
-        "estado": "pendiente",
+        "estado": "en_revision",
         "revisor": null,
         "rol": null,
         "fecha": null
@@ -183,8 +913,12 @@
       "establecimientos": [
         "ejemplo-1"
       ],
-      "contenido_ejemplo": true,
-      "traduccion_revisada": false
+      "contenido_ejemplo": false,
+      "traduccion_revisada": false,
+      "acompanamientos": {
+        "es": "Papas (papa chola) en refrito, arroz, ensalada y ají (Mikhuna Raymi, 2019; Recetas de Comida Ecuatoriana, 2025).",
+        "en": ""
+      }
     },
     {
       "id": "fritada-lojana",
@@ -200,20 +934,145 @@
         "domingo_familiar"
       ],
       "descripcion": {
-        "es": "",
+        "es": "Carne de chancho adobada con comino y ajo, cocida en agua y cerveza hasta que el líquido se evapora y la carne se dora en su propia grasa.",
         "en": ""
       },
       "historia": {
-        "es": "",
+        "es": "La Prefectura de Loja (s. f.) la incluye entre los platos del cantón Loja: se adoba, se cocina hasta secar el líquido y se dora en su propia grasa; se sirve con maduros fritos, cebolla encurtida y mote.",
         "en": ""
       },
-      "porciones": 4,
+      "porciones": null,
       "tiempo_min": null,
-      "dificultad": null,
-      "ingredientes": [],
-      "pasos": [],
+      "dificultad": "media",
+      "ingredientes": [
+        {
+          "nombre": {
+            "es": "carne de cerdo",
+            "en": "pork"
+          },
+          "cantidad": 3,
+          "unidad": "libra",
+          "clave": "carne-de-cerdo",
+          "sustitutos": [],
+          "detalle": {
+            "es": "carne de chancho, de preferencia costilla",
+            "en": "pork, preferably ribs"
+          }
+        },
+        {
+          "nombre": {
+            "es": "comino",
+            "en": "cumin"
+          },
+          "cantidad": 1,
+          "unidad": "cucharada",
+          "clave": "comino",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "ajo",
+            "en": "garlic"
+          },
+          "cantidad": 1,
+          "unidad": "cabeza",
+          "clave": "ajo",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "agua",
+            "en": "water"
+          },
+          "cantidad": 2,
+          "unidad": "taza",
+          "clave": "agua",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "cerveza",
+            "en": "beer"
+          },
+          "cantidad": 0.5,
+          "unidad": "taza",
+          "clave": "cerveza",
+          "sustitutos": [
+            {
+              "clave": "",
+              "nombre": {
+                "es": "jugo de naranja (Prefectura de Loja, s. f.)",
+                "en": ""
+              },
+              "nota": {
+                "es": "",
+                "en": ""
+              }
+            }
+          ]
+        },
+        {
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "cantidad": 2,
+          "unidad": "cucharada",
+          "clave": "sal",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "pimienta",
+            "en": "pepper"
+          },
+          "cantidad": 1,
+          "unidad": "cucharada",
+          "clave": "pimienta",
+          "sustitutos": []
+        }
+      ],
+      "pasos": [
+        {
+          "texto": {
+            "es": "Sazonar la carne con comino molido, ajo machacado, sal y pimienta.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "En un sartén poner el agua y 5 dientes de ajo partidos por la mitad; añadir la carne y la cerveza.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Cocinar hasta que se reduzca todo el líquido.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Voltear la carne de vez en cuando con una cuchara de palo para que no se queme.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Seguir cocinando hasta que todos los trozos estén dorados en su propia grasa.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        }
+      ],
       "consejos": [],
-      "alergenos": [],
+      "alergenos": [
+        "gluten (cerveza)"
+      ],
       "imagen": {
         "src": "assets/img/recetas/fritada-lojana.webp",
         "alt": {
@@ -226,8 +1085,20 @@
       },
       "fuentes": [
         {
-          "tipo": "atribucion",
-          "referencia_apa": "Prefectura de Loja. (s.f.). Gastronomía de nuestros cantones. https://prefecturaloja.gob.ec/turismo/gastronomia-de-nuestros-cantones/"
+          "tipo": "web",
+          "referencia_apa": "Montaño, A. (s. f.). Fritada [Receta]. Orígenes Ecuador. https://origenesecuador.com/?p=13369"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "Torres Torres, D. (s. f.). Fritada [Receta]. Orígenes Ecuador. https://origenesecuador.com/?p=13378"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "Prefectura de Loja. (s. f.). Gastronomía de nuestros cantones. https://prefecturaloja.gob.ec/turismo/gastronomia-de-nuestros-cantones/"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "Granda, S. (2022, 28 de mayo). Receta para preparar una rica fritada. El Universo. https://www.eluniverso.com/larevista/cocina/receta-para-preparar-una-rica-fritada-nota/"
         }
       ],
       "portador": {
@@ -236,7 +1107,7 @@
         "consentimiento": false
       },
       "validacion": {
-        "estado": "pendiente",
+        "estado": "en_revision",
         "revisor": null,
         "rol": null,
         "fecha": null
@@ -244,8 +1115,12 @@
       "establecimientos": [
         "ejemplo-2"
       ],
-      "contenido_ejemplo": true,
-      "traduccion_revisada": false
+      "contenido_ejemplo": false,
+      "traduccion_revisada": false,
+      "acompanamientos": {
+        "es": "Mote, yuca, maduro frito, cebolla encurtida y ensalada (Prefectura de Loja, s. f.; Torres Torres, s. f.).",
+        "en": ""
+      }
     },
     {
       "id": "guineos-fritos-con-huevo",
@@ -321,20 +1196,269 @@
         "fiesta"
       ],
       "descripcion": {
-        "es": "",
+        "es": "Guiso de Cariamanga cocido en capas en una sola olla: mote, yuca, camote, plátano, choclo, col, cuero de chancho y pescado seco desaguado.",
         "en": ""
       },
       "historia": {
-        "es": "",
+        "es": "Se prepara sobre todo en Semana Santa, cuando se usa pescado en lugar de carne roja. También se le llama «olla podrida», nombre que vendría de «poderida» (abundante); sería un guiso medieval español adaptado en Loja con productos de la zona. Cada familia guarda su propio secreto (Redacción Prensa Mercosur, 2025).",
         "en": ""
       },
-      "porciones": 4,
+      "porciones": null,
       "tiempo_min": null,
-      "dificultad": null,
-      "ingredientes": [],
-      "pasos": [],
-      "consejos": [],
-      "alergenos": [],
+      "dificultad": "dificil",
+      "ingredientes": [
+        {
+          "nombre": {
+            "es": "cuero de cerdo",
+            "en": "pork skin"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "cuero-de-cerdo",
+          "sustitutos": [],
+          "detalle": {
+            "es": "cuero de chancho",
+            "en": "pork skin"
+          }
+        },
+        {
+          "nombre": {
+            "es": "pescado seco",
+            "en": "dried fish"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "pescado-seco",
+          "sustitutos": [],
+          "detalle": {
+            "es": "pescado seco desaguado",
+            "en": "dried fish, desalted"
+          }
+        },
+        {
+          "nombre": {
+            "es": "camote",
+            "en": "sweet potato"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "camote",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "yuca",
+            "en": "cassava"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "yuca",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "mote",
+            "en": "hominy"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "mote",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "plátano maduro",
+            "en": "ripe plantain"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "platano-maduro",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "plátano verde",
+            "en": "green plantain"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "platano-verde",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "choclo",
+            "en": "fresh corn"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "choclo",
+          "sustitutos": [],
+          "detalle": {
+            "es": "choclo tierno",
+            "en": "fresh corn"
+          }
+        },
+        {
+          "nombre": {
+            "es": "zapallo",
+            "en": "squash"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "zapallo",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "arroz",
+            "en": "rice"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "arroz",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "col",
+            "en": "cabbage"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "col",
+          "sustitutos": [],
+          "detalle": {
+            "es": "hojas de col",
+            "en": "cabbage leaves"
+          }
+        },
+        {
+          "nombre": {
+            "es": "granos tiernos",
+            "en": "fresh beans"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "granos-tiernos",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "cebolla blanca",
+            "en": "white onion"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "cebolla-blanca",
+          "sustitutos": [],
+          "detalle": {
+            "es": "cebolla",
+            "en": "onion"
+          }
+        },
+        {
+          "nombre": {
+            "es": "ajo",
+            "en": "garlic"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "ajo",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "manteca de cerdo",
+            "en": "pork lard"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "manteca-de-cerdo",
+          "sustitutos": [],
+          "detalle": {
+            "es": "manteca de chancho con achiote",
+            "en": "lard with achiote"
+          }
+        },
+        {
+          "nombre": {
+            "es": "especias",
+            "en": "spices"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "especias",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "perejil",
+            "en": "parsley"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "perejil",
+          "sustitutos": [],
+          "detalle": {
+            "es": "perejil picado (para servir)",
+            "en": "parsley"
+          }
+        }
+      ],
+      "pasos": [
+        {
+          "texto": {
+            "es": "Hacer un refrito en manteca (teñida con achiote) con cebolla y especias.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Pelar y cortar todos los ingredientes.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "En una olla grande (de barro, según Prensa Mercosur) colocar los ingredientes en capas alternadas con hojas de col, pescado desaguado, cuero de chancho, arroz y choclo.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Llevar la olla a fuego moderado.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Sacudir la olla cada 15 minutos para que no se pegue.",
+            "en": ""
+          },
+          "temporizador_seg": 900
+        },
+        {
+          "texto": {
+            "es": "Cocinar todo junto hasta que los ingredientes estén bien cocidos; servir caliente con perejil picado.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        }
+      ],
+      "consejos": [
+        {
+          "es": "La compra y organización empiezan el día anterior (Redacción Prensa Mercosur, 2025).",
+          "en": ""
+        }
+      ],
+      "alergenos": [
+        "pescado"
+      ],
       "imagen": {
         "src": "assets/img/recetas/madre-olla.webp",
         "alt": {
@@ -347,8 +1471,12 @@
       },
       "fuentes": [
         {
-          "tipo": "atribucion",
-          "referencia_apa": "Prefectura de Loja. (s.f.). Gastronomía de nuestros cantones. https://prefecturaloja.gob.ec/turismo/gastronomia-de-nuestros-cantones/"
+          "tipo": "web",
+          "referencia_apa": "Prefectura de Loja. (s. f.). Gastronomía de nuestros cantones. https://prefecturaloja.gob.ec/turismo/gastronomia-de-nuestros-cantones/"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "Redacción Prensa Mercosur. (2025, 19 de abril). Cómo es «la madre olla de Loja», el plato típico del sur de Ecuador en Semana Santa. Prensa Mercosur. https://prensamercosur.org/2025/04/19/como-es-la-madre-olla-de-loja-el-plato-tipico-del-sur-de-ecuador-en-semana-santa/"
         }
       ],
       "portador": {
@@ -357,14 +1485,18 @@
         "consentimiento": false
       },
       "validacion": {
-        "estado": "pendiente",
+        "estado": "en_revision",
         "revisor": null,
         "rol": null,
         "fecha": null
       },
       "establecimientos": [],
-      "contenido_ejemplo": true,
-      "traduccion_revisada": false
+      "contenido_ejemplo": false,
+      "traduccion_revisada": false,
+      "acompanamientos": {
+        "es": "Se sirve sola, decorada con perejil.",
+        "en": ""
+      }
     },
     {
       "id": "cecina",
@@ -379,19 +1511,180 @@
         "almuerzo"
       ],
       "descripcion": {
-        "es": "",
+        "es": "Carne de chancho en filetes finos, adobada con ajo, comino, naranja agria y achiote, oreada al sol y asada a la parrilla; con yuca, arroz y curtido de cebolla.",
         "en": ""
       },
       "historia": {
-        "es": "",
+        "es": "Catamayo es uno de los cantones más reconocidos por su preparación (Prefectura de Loja, s. f.). El GAD de Catamayo (s. f.) explica que la carne se cuelga al sol hasta deshidratarse, se golpea con una piedra y se asa al carbón, y que las medidas del aliño son «secreto de cada persona».",
         "en": ""
       },
-      "porciones": 4,
+      "porciones": null,
       "tiempo_min": null,
-      "dificultad": null,
-      "ingredientes": [],
-      "pasos": [],
-      "consejos": [],
+      "dificultad": "media",
+      "ingredientes": [
+        {
+          "nombre": {
+            "es": "carne de cerdo",
+            "en": "pork"
+          },
+          "cantidad": 2,
+          "unidad": "libra",
+          "clave": "carne-de-cerdo",
+          "sustitutos": [],
+          "detalle": {
+            "es": "carne de chancho",
+            "en": "pork"
+          }
+        },
+        {
+          "nombre": {
+            "es": "ajo",
+            "en": "garlic"
+          },
+          "cantidad": 2,
+          "unidad": "diente",
+          "clave": "ajo",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "comino",
+            "en": "cumin"
+          },
+          "cantidad": 2,
+          "unidad": "cucharada",
+          "clave": "comino",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "naranja agria",
+            "en": "sour orange"
+          },
+          "cantidad": 1,
+          "unidad": "unidad",
+          "clave": "naranja-agria",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "cantidad": 1,
+          "unidad": "cucharada",
+          "clave": "sal",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "achiote",
+            "en": "achiote"
+          },
+          "cantidad": 1,
+          "unidad": "cucharada",
+          "clave": "achiote",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "yuca",
+            "en": "cassava"
+          },
+          "cantidad": 1,
+          "unidad": "unidad",
+          "clave": "yuca",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "arroz",
+            "en": "rice"
+          },
+          "cantidad": 2,
+          "unidad": "taza",
+          "clave": "arroz",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "cebolla colorada",
+            "en": "red onion"
+          },
+          "cantidad": 1,
+          "unidad": "unidad",
+          "clave": "cebolla-colorada",
+          "sustitutos": [],
+          "detalle": {
+            "es": "cebolla (para el curtido)",
+            "en": "onion"
+          }
+        },
+        {
+          "nombre": {
+            "es": "limón",
+            "en": "lime"
+          },
+          "cantidad": 2,
+          "unidad": "unidad",
+          "clave": "limon",
+          "sustitutos": [],
+          "detalle": {
+            "es": "limón agrio (para el curtido)",
+            "en": "lime"
+          }
+        }
+      ],
+      "pasos": [
+        {
+          "texto": {
+            "es": "Cortar la carne en filetes.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Preparar el aliño y adobar la carne con comino, ajo, naranja agria y sal.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Dejar secar la carne a temperatura ambiente durante un día.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Asar la carne en la parrilla.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Cocinar el arroz y la yuca por separado.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Preparar el curtido: picar la cebolla y agregarle limón y sal.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        }
+      ],
+      "consejos": [
+        {
+          "es": "La naranja agria ayuda a quitar el sabor a sangre (Jiménez Álvarez, s. f.).",
+          "en": ""
+        }
+      ],
       "alergenos": [],
       "imagen": {
         "src": "assets/img/recetas/cecina.webp",
@@ -405,8 +1698,20 @@
       },
       "fuentes": [
         {
-          "tipo": "atribucion",
-          "referencia_apa": "Prefectura de Loja. (s.f.). Gastronomía de nuestros cantones. https://prefecturaloja.gob.ec/turismo/gastronomia-de-nuestros-cantones/"
+          "tipo": "web",
+          "referencia_apa": "Lapo, N. (s. f.). Cecina [Receta]. Orígenes Ecuador. https://origenesecuador.com/?p=13303"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "GAD Municipal del Cantón Catamayo. (s. f.). Turismo. https://catamayo.gob.ec/turismo/"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "Prefectura de Loja. (s. f.). Gastronomía de nuestros cantones. https://prefecturaloja.gob.ec/turismo/gastronomia-de-nuestros-cantones/"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "Jiménez Álvarez, L. (s. f.). Cecina [Receta]. Orígenes Ecuador. https://origenesecuador.com/?p=12870"
         }
       ],
       "portador": {
@@ -415,14 +1720,18 @@
         "consentimiento": false
       },
       "validacion": {
-        "estado": "pendiente",
+        "estado": "en_revision",
         "revisor": null,
         "rol": null,
         "fecha": null
       },
       "establecimientos": [],
-      "contenido_ejemplo": true,
-      "traduccion_revisada": false
+      "contenido_ejemplo": false,
+      "traduccion_revisada": false,
+      "acompanamientos": {
+        "es": "Yuca, arroz, curtido de cebolla y, según el GAD de Catamayo, un vaso de horchata.",
+        "en": ""
+      }
     },
     {
       "id": "chanfaina",
@@ -437,18 +1746,126 @@
         "almuerzo"
       ],
       "descripcion": {
-        "es": "",
+        "es": "Guiso de distintas partes del chancho (vísceras, espinazo, patas, costillas y corazón) con orégano, perejil y achiote; se sirve con mote o yuca.",
         "en": ""
       },
       "historia": {
-        "es": "",
+        "es": "El GAD de Celica (s. f.) la presenta como plato «tradicional y popular» del cantón, junto con la longaniza, el dulce de toronche y el guarapo; se come en el almuerzo, entre comidas o en la merienda. La Prefectura de Loja (s. f.) indica que se acompaña con un vaso de chicha de maíz.",
         "en": ""
       },
-      "porciones": 4,
-      "tiempo_min": null,
-      "dificultad": null,
-      "ingredientes": [],
-      "pasos": [],
+      "porciones": null,
+      "tiempo_min": 90,
+      "dificultad": "media",
+      "ingredientes": [
+        {
+          "nombre": {
+            "es": "carne de cerdo",
+            "en": "pork"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "carne-de-cerdo",
+          "sustitutos": [],
+          "detalle": {
+            "es": "partes de chancho: vísceras, espinazo, patas, costillas y corazón",
+            "en": "pork offal and cuts"
+          }
+        },
+        {
+          "nombre": {
+            "es": "agua",
+            "en": "water"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "agua",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "orégano",
+            "en": "oregano"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "oregano",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "perejil",
+            "en": "parsley"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "perejil",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "ajo",
+            "en": "garlic"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "ajo",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "cebolla blanca",
+            "en": "white onion"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "cebolla-blanca",
+          "sustitutos": [],
+          "detalle": {
+            "es": "cebolla molida",
+            "en": "ground onion"
+          }
+        },
+        {
+          "nombre": {
+            "es": "achiote",
+            "en": "achiote"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "achiote",
+          "sustitutos": []
+        }
+      ],
+      "pasos": [
+        {
+          "texto": {
+            "es": "Mezclar y refreír el ajo, la cebolla molida, el orégano, el perejil y el achiote.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Cocinar las partes del chancho con agua y este refrito durante una hora y media, hasta que la carne esté suave.",
+            "en": ""
+          },
+          "temporizador_seg": 5400
+        },
+        {
+          "texto": {
+            "es": "Añadir más cebolla, orégano y perejil para potenciar el sabor.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Servir caliente con mote o yuca.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        }
+      ],
       "consejos": [],
       "alergenos": [],
       "imagen": {
@@ -463,12 +1880,12 @@
       },
       "fuentes": [
         {
-          "tipo": "atribucion",
-          "referencia_apa": "Prefectura de Loja. (s.f.). Gastronomía de nuestros cantones. https://prefecturaloja.gob.ec/turismo/gastronomia-de-nuestros-cantones/"
+          "tipo": "web",
+          "referencia_apa": "Prefectura de Loja. (s. f.). Gastronomía de nuestros cantones. https://prefecturaloja.gob.ec/turismo/gastronomia-de-nuestros-cantones/"
         },
         {
-          "tipo": "atribucion",
-          "referencia_apa": "GAD Municipal de Celica. (s.f.). Datos turísticos. https://gadcelica.gob.ec/datos-turisticos/"
+          "tipo": "web",
+          "referencia_apa": "GAD del Cantón Celica. (s. f.). Datos turísticos. https://gadcelica.gob.ec/datos-turisticos/"
         }
       ],
       "portador": {
@@ -477,14 +1894,18 @@
         "consentimiento": false
       },
       "validacion": {
-        "estado": "pendiente",
+        "estado": "en_revision",
         "revisor": null,
         "rol": null,
         "fecha": null
       },
       "establecimientos": [],
-      "contenido_ejemplo": true,
-      "traduccion_revisada": false
+      "contenido_ejemplo": false,
+      "traduccion_revisada": false,
+      "acompanamientos": {
+        "es": "Mote (con cáscara o pelado), yuca cocida y un vaso de chicha de maíz (GAD de Celica, s. f.; Prefectura de Loja, s. f.).",
+        "en": ""
+      }
     },
     {
       "id": "molloco",
@@ -499,20 +1920,139 @@
         "desayuno"
       ],
       "descripcion": {
-        "es": "",
+        "es": "Masa de plátano cocido y majado con maní molido y sal, moldeada en bola o rollo; se sirve con huevo frito y queso fresco.",
         "en": ""
       },
       "historia": {
-        "es": "",
+        "es": "La Prefectura de Loja (s. f.) lo describe como un plato heredado de la cocina familiar de Chaguarpamba. En el restaurante Delvais, que inició la madre de Jenny Seraquive Abad, el maní es el ingrediente «indispensable» (Diario Crónica, 2023). En Olmedo se considera un plato básico y económico porque el maní abunda y el guineo se cultiva en los huertos (Productos del Cantón Olmedo, s. f.).",
         "en": ""
       },
-      "porciones": 4,
+      "porciones": null,
       "tiempo_min": null,
-      "dificultad": null,
-      "ingredientes": [],
-      "pasos": [],
-      "consejos": [],
-      "alergenos": [],
+      "dificultad": "facil",
+      "ingredientes": [
+        {
+          "nombre": {
+            "es": "plátano verde",
+            "en": "green plantain"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "platano-verde",
+          "sustitutos": [
+            {
+              "clave": "",
+              "nombre": {
+                "es": "guineo seda (Diario Crónica, 2023)",
+                "en": ""
+              },
+              "nota": {
+                "es": "",
+                "en": ""
+              }
+            }
+          ],
+          "detalle": {
+            "es": "plátano barraganete (maduro según la Prefectura; verde según otras fuentes)",
+            "en": "plantain"
+          }
+        },
+        {
+          "nombre": {
+            "es": "maní",
+            "en": "peanut"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "mani",
+          "sustitutos": [],
+          "detalle": {
+            "es": "pasta de maní (maní tostado y molido)",
+            "en": "peanut paste"
+          }
+        },
+        {
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "cantidad": null,
+          "unidad": "al gusto",
+          "clave": "sal",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "queso fresco",
+            "en": "fresh cheese"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "queso-fresco",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "huevo",
+            "en": "egg"
+          },
+          "cantidad": 1,
+          "unidad": "unidad por plato",
+          "clave": "huevo",
+          "sustitutos": [],
+          "detalle": {
+            "es": "huevo (para servir)",
+            "en": "egg"
+          }
+        }
+      ],
+      "pasos": [
+        {
+          "texto": {
+            "es": "Cocinar el plátano con cáscara.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Pelarlo y majarlo (en batea o con piedra).",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Añadir la sal y la pasta de maní poco a poco, mezclando hasta lograr una masa homogénea y sin grumos.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Moldear en forma de bola (o rellenar con queso al centro, enrollar y cortar en rodajas).",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Servir con huevo frito y queso fresco.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        }
+      ],
+      "consejos": [
+        {
+          "es": "La proporción de maní y sal se ajusta probando (Productos del Cantón Olmedo, s. f.).",
+          "en": ""
+        }
+      ],
+      "alergenos": [
+        "maní",
+        "lácteos (si se rellena con queso)"
+      ],
       "imagen": {
         "src": "assets/img/recetas/molloco.webp",
         "alt": {
@@ -525,8 +2065,24 @@
       },
       "fuentes": [
         {
-          "tipo": "atribucion",
-          "referencia_apa": "Prefectura de Loja. (s.f.). Gastronomía de nuestros cantones. https://prefecturaloja.gob.ec/turismo/gastronomia-de-nuestros-cantones/"
+          "tipo": "web",
+          "referencia_apa": "Prefectura de Loja. (s. f.). Gastronomía de nuestros cantones. https://prefecturaloja.gob.ec/turismo/gastronomia-de-nuestros-cantones/"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "Diario Crónica. (2023, 4 de diciembre). Gastronomía de Chaguarpamba, una delicia para el paladar. https://cronica.com.ec/2023/12/04/gastronomia-de-chaguarpamba-una-delicia-para-el-paladar/"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "Infocentro Chaguarpamba. (s. f.). Gastronomía. https://chaguarpamba.wixsite.com/infocentros/gastronomia"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "Productos del Cantón Olmedo. (s. f.). Molloco. https://olmedoloja.wordpress.com/molloco/"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "GAD Municipal del Cantón Paltas. (2024). Cantón Paltas [Guía turística]. https://alcaldiadepaltas.gob.ec/wp-content/uploads/2024/11/PALTAS-FINAL.pdf"
         }
       ],
       "portador": {
@@ -535,14 +2091,18 @@
         "consentimiento": false
       },
       "validacion": {
-        "estado": "pendiente",
+        "estado": "en_revision",
         "revisor": null,
         "rol": null,
         "fecha": null
       },
       "establecimientos": [],
-      "contenido_ejemplo": true,
-      "traduccion_revisada": false
+      "contenido_ejemplo": false,
+      "traduccion_revisada": false,
+      "acompanamientos": {
+        "es": "Huevo frito, queso fresco, gallina criolla, carne, chuleta o cecina, y café (Diario Crónica, 2023; Prefectura de Loja, s. f.).",
+        "en": ""
+      }
     },
     {
       "id": "yuca-cuadrada",
@@ -557,18 +2117,122 @@
         "almuerzo"
       ],
       "descripcion": {
-        "es": "",
+        "es": "Yuca en trozos grandes cocida en el caldo de la carne (de chancho o de res) con aliños y achiote, que le da su color.",
         "en": ""
       },
       "historia": {
-        "es": "",
+        "es": "Nació en las mingas de El Airo: los dueños de los terrenos la daban a los peones. Después pasó a las fiestas de la Santa Cruz (mayo), donde se cocinaron unos 30 quintales de yuca y 20 de carne para unas 2.000 personas; también se sirve en las fiestas de la Virgen de Guadalupe y San Francisco. Testimonio de Gloria Abad Jiménez, vocal del GAD parroquial de El Airo (Diario Crónica, 2026). También es tradicional en Tundurama (Chamba, 2025).",
         "en": ""
       },
-      "porciones": 4,
+      "porciones": null,
       "tiempo_min": null,
-      "dificultad": null,
-      "ingredientes": [],
-      "pasos": [],
+      "dificultad": "media",
+      "ingredientes": [
+        {
+          "nombre": {
+            "es": "yuca",
+            "en": "cassava"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "yuca",
+          "sustitutos": [],
+          "detalle": {
+            "es": "yuca pelada en trozos grandes y parejos",
+            "en": "cassava"
+          }
+        },
+        {
+          "nombre": {
+            "es": "carne de cerdo",
+            "en": "pork"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "carne-de-cerdo",
+          "sustitutos": [
+            {
+              "clave": "",
+              "nombre": {
+                "es": "carne de res",
+                "en": ""
+              },
+              "nota": {
+                "es": "",
+                "en": ""
+              }
+            }
+          ],
+          "detalle": {
+            "es": "carne de chancho o de res",
+            "en": "pork or beef"
+          }
+        },
+        {
+          "nombre": {
+            "es": "aliño",
+            "en": "seasoning paste"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "alino",
+          "sustitutos": [],
+          "detalle": {
+            "es": "aliños tradicionales",
+            "en": "traditional seasoning"
+          }
+        },
+        {
+          "nombre": {
+            "es": "achiote",
+            "en": "achiote"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "achiote",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "cantidad": null,
+          "unidad": "al gusto",
+          "clave": "sal",
+          "sustitutos": []
+        }
+      ],
+      "pasos": [
+        {
+          "texto": {
+            "es": "Un día antes: trocear y condimentar la carne.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Pelar la yuca y cortarla en trozos uniformes para que se cocine pareja.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Cocinar la carne en una paila grande con los aliños.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "En el caldo resultante cocinar la yuca con aliños y achiote, junto con la carne.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        }
+      ],
       "consejos": [],
       "alergenos": [],
       "imagen": {
@@ -583,8 +2247,12 @@
       },
       "fuentes": [
         {
-          "tipo": "por_confirmar",
-          "referencia_apa": ""
+          "tipo": "web",
+          "referencia_apa": "Diario Crónica. (2026, 12 de junio). La yuca cuadrada, una herencia culinaria que desafía el tiempo en El Airo. https://cronica.com.ec/2026/06/12/la-yuca-cuadrada-una-herencia-culinaria-que-desafia-el-tiempo-en-el-airo/"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "Chamba H., L. (2025, 21 de junio). Recursos turísticos de la provincia de Loja: cantón Espíndola. Diario Crónica. https://cronica.com.ec/2025/06/21/recursos-turisticos-de-la-provincia-de-loja-canton-espindola-2/"
         }
       ],
       "portador": {
@@ -593,14 +2261,18 @@
         "consentimiento": false
       },
       "validacion": {
-        "estado": "pendiente",
+        "estado": "en_revision",
         "revisor": null,
         "rol": null,
         "fecha": null
       },
       "establecimientos": [],
-      "contenido_ejemplo": true,
-      "traduccion_revisada": false
+      "contenido_ejemplo": false,
+      "traduccion_revisada": false,
+      "acompanamientos": {
+        "es": "Se sirve con la carne con la que se cocinó.",
+        "en": ""
+      }
     },
     {
       "id": "sango-con-huevo-frito",
@@ -615,20 +2287,187 @@
         "desayuno"
       ],
       "descripcion": {
-        "es": "",
+        "es": "Harina de maíz tostado cocida en agua con refrito de manteca, achiote y cebolla hasta espesar, con quesillo; se sirve con huevo frito y aguacate.",
         "en": ""
       },
       "historia": {
-        "es": "",
+        "es": "Rocío Cueva aprendió la receta de su abuela Rosa Cueva y hoy la enseña a sus hijos. En Gonzanamá la presentación tradicional lleva huevo frito y aguacate, con café lojano (Diario Crónica, 2026).",
         "en": ""
       },
       "porciones": 4,
-      "tiempo_min": null,
-      "dificultad": null,
-      "ingredientes": [],
-      "pasos": [],
-      "consejos": [],
-      "alergenos": [],
+      "tiempo_min": 25,
+      "dificultad": "facil",
+      "ingredientes": [
+        {
+          "nombre": {
+            "es": "harina de maíz",
+            "en": "toasted corn flour"
+          },
+          "cantidad": 1.5,
+          "unidad": "taza (de 1 a 2)",
+          "clave": "harina-de-maiz",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "huevo",
+            "en": "egg"
+          },
+          "cantidad": 4,
+          "unidad": "unidad",
+          "clave": "huevo",
+          "sustitutos": [],
+          "detalle": {
+            "es": "huevos",
+            "en": "eggs"
+          }
+        },
+        {
+          "nombre": {
+            "es": "manteca de cerdo",
+            "en": "pork lard"
+          },
+          "cantidad": 1.5,
+          "unidad": "cucharada (de 1 a 2)",
+          "clave": "manteca-de-cerdo",
+          "sustitutos": [],
+          "detalle": {
+            "es": "manteca de chancho",
+            "en": "pork lard"
+          }
+        },
+        {
+          "nombre": {
+            "es": "cebolla blanca",
+            "en": "white onion"
+          },
+          "cantidad": 2,
+          "unidad": "unidad",
+          "clave": "cebolla-blanca",
+          "sustitutos": [],
+          "detalle": {
+            "es": "cebolla blanca picada",
+            "en": "white onion"
+          }
+        },
+        {
+          "nombre": {
+            "es": "quesillo",
+            "en": "quesillo (fresh cheese)"
+          },
+          "cantidad": 4,
+          "unidad": "onza",
+          "clave": "quesillo",
+          "sustitutos": [
+            {
+              "clave": "",
+              "nombre": {
+                "es": "queso blanco",
+                "en": ""
+              },
+              "nota": {
+                "es": "",
+                "en": ""
+              }
+            }
+          ]
+        },
+        {
+          "nombre": {
+            "es": "achiote",
+            "en": "achiote"
+          },
+          "cantidad": 0.5,
+          "unidad": "cucharadita",
+          "clave": "achiote",
+          "sustitutos": [],
+          "detalle": {
+            "es": "pasta de achiote",
+            "en": "achiote paste"
+          }
+        },
+        {
+          "nombre": {
+            "es": "agua",
+            "en": "water"
+          },
+          "cantidad": 3,
+          "unidad": "taza",
+          "clave": "agua",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "cantidad": null,
+          "unidad": "al gusto",
+          "clave": "sal",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "aguacate",
+            "en": "avocado"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "aguacate",
+          "sustitutos": [],
+          "detalle": {
+            "es": "aguacate (para servir)",
+            "en": "avocado"
+          }
+        }
+      ],
+      "pasos": [
+        {
+          "texto": {
+            "es": "Calentar la manteca con el achiote en una olla mediana.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Hacer el refrito con la cebolla (incluida la parte verde); agregar el agua y la sal.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Cuando hierva, espolvorear la harina poco a poco, mezclando sin parar, hasta que la mezcla se despegue de la olla.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Agregar el quesillo.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Freír los huevos con poca manteca o aceite y servir el sango con huevo frito y aguacate.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Echar la harina de a poco para que no se formen grumos (Sisalima Pinta, s. f.).",
+          "en": ""
+        }
+      ],
+      "alergenos": [
+        "huevo",
+        "lácteos (quesillo)"
+      ],
       "imagen": {
         "src": "assets/img/recetas/sango-con-huevo-frito.webp",
         "alt": {
@@ -641,8 +2480,20 @@
       },
       "fuentes": [
         {
-          "tipo": "por_confirmar",
-          "referencia_apa": ""
+          "tipo": "web",
+          "referencia_apa": "Diario Crónica. (2026, 2 de junio). Sango con huevo frito, el sabor ancestral que identifica a Gonzanamá. https://cronica.com.ec/2026/06/02/sango-con-huevo-frito-el-sabor-ancestral-que-identifica-a-gonzanama/"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "GoRaymi. (s. f.). Sango de maíz. https://www.goraymi.com/es-ec/loja/recetas/sango-maiz-aviek2281"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "Sisalima Pinta, M. (s. f.). Sango [Receta]. Orígenes Ecuador. https://origenesecuador.com/sango-3/"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "GAD Municipal del Cantón Paltas. (2024). Cantón Paltas [Guía turística]. https://alcaldiadepaltas.gob.ec/wp-content/uploads/2024/11/PALTAS-FINAL.pdf"
         }
       ],
       "portador": {
@@ -651,14 +2502,18 @@
         "consentimiento": false
       },
       "validacion": {
-        "estado": "pendiente",
+        "estado": "en_revision",
         "revisor": null,
         "rol": null,
         "fecha": null
       },
       "establecimientos": [],
-      "contenido_ejemplo": true,
-      "traduccion_revisada": false
+      "contenido_ejemplo": false,
+      "traduccion_revisada": false,
+      "acompanamientos": {
+        "es": "Huevo frito, aguacate, quesillo y café lojano (Diario Crónica, 2026).",
+        "en": ""
+      }
     },
     {
       "id": "ceviche-de-carne",
@@ -673,18 +2528,173 @@
         "almuerzo"
       ],
       "descripcion": {
-        "es": "",
+        "es": "Ceviche fronterizo en el que la carne de res cocida reemplaza al pescado, curtida con limón, cebolla, rábano y cilantro.",
         "en": ""
       },
       "historia": {
-        "es": "",
+        "es": "En Macará se usa res en lugar de pescado o mariscos porque es más accesible en la zona (GAD Municipal del Cantón Macará, s. f.). Rosa Elena Rentería, de la cevichería Rosita, dice que se prepara «desde que tengo uso de razón»; para el Macará Beer Fest se anunció el ceviche de carne más grande del país (Diario Crónica, 2025).",
         "en": ""
       },
-      "porciones": 4,
-      "tiempo_min": null,
-      "dificultad": null,
-      "ingredientes": [],
-      "pasos": [],
+      "porciones": 5,
+      "tiempo_min": 135,
+      "dificultad": "facil",
+      "ingredientes": [
+        {
+          "nombre": {
+            "es": "carne de res",
+            "en": "beef"
+          },
+          "cantidad": 2,
+          "unidad": "libra",
+          "clave": "carne-de-res",
+          "sustitutos": [],
+          "detalle": {
+            "es": "carne suave de res, de preferencia lomo",
+            "en": "tender beef, preferably tenderloin"
+          }
+        },
+        {
+          "nombre": {
+            "es": "tomate",
+            "en": "tomato"
+          },
+          "cantidad": 2,
+          "unidad": "libra",
+          "clave": "tomate",
+          "sustitutos": [],
+          "detalle": {
+            "es": "tomate riñón",
+            "en": "tomato"
+          }
+        },
+        {
+          "nombre": {
+            "es": "cebolla colorada",
+            "en": "red onion"
+          },
+          "cantidad": 1,
+          "unidad": "libra",
+          "clave": "cebolla-colorada",
+          "sustitutos": [],
+          "detalle": {
+            "es": "cebolla",
+            "en": "onion"
+          }
+        },
+        {
+          "nombre": {
+            "es": "cilantro",
+            "en": "cilantro"
+          },
+          "cantidad": 1,
+          "unidad": "manojo",
+          "clave": "cilantro",
+          "sustitutos": [],
+          "detalle": {
+            "es": "culantro",
+            "en": "cilantro"
+          }
+        },
+        {
+          "nombre": {
+            "es": "pimienta",
+            "en": "pepper"
+          },
+          "cantidad": 1,
+          "unidad": "cucharadita",
+          "clave": "pimienta",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "limón",
+            "en": "lime"
+          },
+          "cantidad": 8,
+          "unidad": "unidad",
+          "clave": "limon",
+          "sustitutos": [],
+          "detalle": {
+            "es": "limones",
+            "en": "limes"
+          }
+        },
+        {
+          "nombre": {
+            "es": "ají",
+            "en": "hot pepper"
+          },
+          "cantidad": null,
+          "unidad": "al gusto",
+          "clave": "aji",
+          "sustitutos": [],
+          "detalle": {
+            "es": "ají picante",
+            "en": "hot pepper"
+          }
+        },
+        {
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "cantidad": null,
+          "unidad": "al gusto",
+          "clave": "sal",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "rábano",
+            "en": "radish"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "rabano",
+          "sustitutos": [],
+          "detalle": {
+            "es": "rábano (versión municipal, opcional)",
+            "en": "radish"
+          }
+        }
+      ],
+      "pasos": [
+        {
+          "texto": {
+            "es": "Cortar la carne en cuadritos muy pequeños y cocinarla unos 10 minutos.",
+            "en": ""
+          },
+          "temporizador_seg": 600
+        },
+        {
+          "texto": {
+            "es": "Dejarla enfriar en la misma agua.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Ya fría, agregar jugo de limón, pimienta y sal, y dejar macerar unas 2 horas.",
+            "en": ""
+          },
+          "temporizador_seg": 7200
+        },
+        {
+          "texto": {
+            "es": "Añadir la cebolla, el tomate y el culantro picados muy finos, y el ají.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Servir.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        }
+      ],
       "consejos": [],
       "alergenos": [],
       "imagen": {
@@ -699,12 +2709,20 @@
       },
       "fuentes": [
         {
-          "tipo": "atribucion",
-          "referencia_apa": "Prefectura de Loja. (s.f.). Gastronomía de nuestros cantones. https://prefecturaloja.gob.ec/turismo/gastronomia-de-nuestros-cantones/"
+          "tipo": "web",
+          "referencia_apa": "Las Delicias Lojanas. (s. f.). Ceviche de carne. https://lassdeliciaslojananas-com.webnode.es/products/ceviche-de-carne/"
         },
         {
-          "tipo": "atribucion",
-          "referencia_apa": "GAD Municipal del Cantón Macará. (s.f.). Nuestra gastronomía, nuestra tierra. https://www.municipiomacara.gob.ec/gadmacara/108-cat-macara/cat-macara-turismo/cat-macara-turismo-gastronomia"
+          "tipo": "web",
+          "referencia_apa": "GAD Municipal del Cantón Macará. (s. f.). Gastronomía. https://www.municipiomacara.gob.ec/gadmacara/joomla-pages-2/menup-macara-turismo/menup-turismo-gastronomia"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "Prefectura de Loja. (s. f.). Gastronomía de nuestros cantones. https://prefecturaloja.gob.ec/turismo/gastronomia-de-nuestros-cantones/"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "Diario Crónica. (2025, 19 de junio). Ceviche de carne, el plato estrella de Macará. https://cronica.com.ec/2025/06/19/ceviche-de-carne-el-plato-estrella-de-macara/"
         }
       ],
       "portador": {
@@ -713,14 +2731,18 @@
         "consentimiento": false
       },
       "validacion": {
-        "estado": "pendiente",
+        "estado": "en_revision",
         "revisor": null,
         "rol": null,
         "fecha": null
       },
       "establecimientos": [],
-      "contenido_ejemplo": true,
-      "traduccion_revisada": false
+      "contenido_ejemplo": false,
+      "traduccion_revisada": false,
+      "acompanamientos": {
+        "es": "Canguil, maíz tostado, chifles, yuca o camote; se toma con jugo de piña (Diario Crónica, 2025; Las Delicias Lojanas, s. f.).",
+        "en": ""
+      }
     },
     {
       "id": "tamal-de-guineo",
@@ -736,20 +2758,181 @@
         "merienda"
       ],
       "descripcion": {
-        "es": "",
+        "es": "Masa de guineo verde rallado con manteca de chancho y caldo, rellena de quesillo, envuelta en hoja y cocida en olla.",
         "en": ""
       },
       "historia": {
-        "es": "",
+        "es": "En Olmedo es un plato ocasional, ligado a fiestas, reuniones familiares y festividades religiosas; la receta se transmite de padres a hijos y su preparación sigue un proceso muy parecido al de antaño (Guillin Guillin, 2025). La Prefectura de Loja (s. f.) lo vincula con la producción de guineo del cantón.",
         "en": ""
       },
-      "porciones": 4,
-      "tiempo_min": null,
-      "dificultad": null,
-      "ingredientes": [],
-      "pasos": [],
-      "consejos": [],
-      "alergenos": [],
+      "porciones": 15,
+      "tiempo_min": 60,
+      "dificultad": "media",
+      "ingredientes": [
+        {
+          "nombre": {
+            "es": "guineo verde",
+            "en": "green banana"
+          },
+          "cantidad": 25,
+          "unidad": "unidad",
+          "clave": "guineo-verde",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "manteca de cerdo",
+            "en": "pork lard"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "manteca-de-cerdo",
+          "sustitutos": [],
+          "detalle": {
+            "es": "manteca de chancho",
+            "en": "pork lard"
+          }
+        },
+        {
+          "nombre": {
+            "es": "quesillo",
+            "en": "quesillo (fresh cheese)"
+          },
+          "cantidad": 1,
+          "unidad": "libra",
+          "clave": "quesillo",
+          "sustitutos": [
+            {
+              "clave": "",
+              "nombre": {
+                "es": "carne de chancho o pollo (Prefectura de Loja, s. f.)",
+                "en": ""
+              },
+              "nota": {
+                "es": "",
+                "en": ""
+              }
+            }
+          ]
+        },
+        {
+          "nombre": {
+            "es": "caldo",
+            "en": "broth"
+          },
+          "cantidad": null,
+          "unidad": "poco a poco",
+          "clave": "caldo",
+          "sustitutos": [],
+          "detalle": {
+            "es": "agua o caldo de pollo",
+            "en": "water or chicken broth"
+          }
+        },
+        {
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "cantidad": null,
+          "unidad": "al gusto",
+          "clave": "sal",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "hoja de guineo",
+            "en": "banana leaves"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "hoja-de-guineo",
+          "sustitutos": [
+            {
+              "clave": "",
+              "nombre": {
+                "es": "hoja de achira (Prefectura de Loja, s. f.)",
+                "en": ""
+              },
+              "nota": {
+                "es": "",
+                "en": ""
+              }
+            }
+          ],
+          "detalle": {
+            "es": "hojas de guineo",
+            "en": "banana leaves"
+          }
+        }
+      ],
+      "pasos": [
+        {
+          "texto": {
+            "es": "Pelar los guineos verdes y rallarlos bien.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "En un recipiente grande mezclar el guineo rallado con la manteca de chancho y la sal.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Verter el agua o caldo de pollo poco a poco, mezclando, hasta lograr una masa suave pero firme, que se pueda moldear.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Abrir porciones de masa, poner quesillo en el centro y cerrar en forma cilíndrica alargada.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Lavar las hojas de guineo, pasarlas por el fuego para ablandarlas y cortarlas en rectángulos.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Envolver cada tamal en la hoja y doblar los extremos para cerrarlo bien.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Poner trozos de tronco de guineo en el fondo de la olla, acomodar los tamales, cubrirlos con agua hirviendo y cocinar a fuego medio 30 minutos.",
+            "en": ""
+          },
+          "temporizador_seg": 1800
+        },
+        {
+          "texto": {
+            "es": "Sacarlos, dejar que se enfríen un poco y servir con café.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Los trozos de tronco de guineo en el fondo evitan que los tamales se peguen (Guillin Guillin, 2025).",
+          "en": ""
+        }
+      ],
+      "alergenos": [
+        "lácteos (quesillo)"
+      ],
       "imagen": {
         "src": "assets/img/recetas/tamal-de-guineo.webp",
         "alt": {
@@ -762,8 +2945,16 @@
       },
       "fuentes": [
         {
-          "tipo": "atribucion",
-          "referencia_apa": "Prefectura de Loja. (s.f.). Gastronomía de nuestros cantones. https://prefecturaloja.gob.ec/turismo/gastronomia-de-nuestros-cantones/"
+          "tipo": "web",
+          "referencia_apa": "Guillin Guillin, A. M. (2025). La gastronomía como potencial turístico del cantón Olmedo, provincia de Loja [Trabajo de integración curricular, Universidad Nacional de Loja]. https://dspace.unl.edu.ec/server/api/core/bitstreams/11a42b77-790c-4b2d-a5f7-a9754d3fbc30/content"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "Prefectura de Loja. (s. f.). Gastronomía de nuestros cantones. https://prefecturaloja.gob.ec/turismo/gastronomia-de-nuestros-cantones/"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "Comida Típica de Chaguarpamba. (2019, 4 de septiembre). Tamal de guineo preparado de guineo [Entrada de blog]. https://miblogaris.blogspot.com/2019/09/tamal-de-guineo-preparado-de-guineo.html"
         }
       ],
       "portador": {
@@ -772,14 +2963,18 @@
         "consentimiento": false
       },
       "validacion": {
-        "estado": "pendiente",
+        "estado": "en_revision",
         "revisor": null,
         "rol": null,
         "fecha": null
       },
       "establecimientos": [],
-      "contenido_ejemplo": true,
-      "traduccion_revisada": false
+      "contenido_ejemplo": false,
+      "traduccion_revisada": false,
+      "acompanamientos": {
+        "es": "Una taza de café; en Chaguarpamba también con longaniza.",
+        "en": ""
+      }
     },
     {
       "id": "yuca-con-salsa-de-mani",
@@ -794,20 +2989,253 @@
         "almuerzo"
       ],
       "descripcion": {
-        "es": "",
+        "es": "Yuca cocida bañada con refrito de maní (pepián de maní): maní molido disuelto en agua con aliños, cocido hasta quedar semiespeso.",
         "en": ""
       },
       "historia": {
-        "es": "",
+        "es": "La guía turística del cantón Paltas registra el «refrito de maní», también llamado pepián de maní, que se sirve con guineo seda, yuca o camote (GAD Municipal del Cantón Paltas, 2024). En la zona de Catacocha el maní es un cultivo muy extendido.",
         "en": ""
       },
-      "porciones": 4,
-      "tiempo_min": null,
-      "dificultad": null,
-      "ingredientes": [],
-      "pasos": [],
-      "consejos": [],
-      "alergenos": [],
+      "porciones": null,
+      "tiempo_min": 15,
+      "dificultad": "facil",
+      "ingredientes": [
+        {
+          "nombre": {
+            "es": "yuca",
+            "en": "cassava"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "yuca",
+          "sustitutos": [
+            {
+              "clave": "",
+              "nombre": {
+                "es": "guineo seda o camote (GAD Paltas, 2024)",
+                "en": ""
+              },
+              "nota": {
+                "es": "",
+                "en": ""
+              }
+            }
+          ],
+          "detalle": {
+            "es": "yuca cocida",
+            "en": "boiled cassava"
+          }
+        },
+        {
+          "nombre": {
+            "es": "maní",
+            "en": "peanut"
+          },
+          "cantidad": 0.75,
+          "unidad": "taza",
+          "clave": "mani",
+          "sustitutos": [],
+          "detalle": {
+            "es": "pasta de maní sin azúcar (tradicionalmente maní tostado y molido)",
+            "en": "unsweetened peanut paste"
+          }
+        },
+        {
+          "nombre": {
+            "es": "leche",
+            "en": "milk"
+          },
+          "cantidad": 1,
+          "unidad": "taza",
+          "clave": "leche",
+          "sustitutos": [
+            {
+              "clave": "",
+              "nombre": {
+                "es": "agua con aliños (GAD Paltas, 2024)",
+                "en": ""
+              },
+              "nota": {
+                "es": "",
+                "en": ""
+              }
+            }
+          ]
+        },
+        {
+          "nombre": {
+            "es": "cebolla blanca",
+            "en": "white onion"
+          },
+          "cantidad": 0.5,
+          "unidad": "taza",
+          "clave": "cebolla-blanca",
+          "sustitutos": [],
+          "detalle": {
+            "es": "cebolla blanca picada fina",
+            "en": "white onion"
+          }
+        },
+        {
+          "nombre": {
+            "es": "comino",
+            "en": "cumin"
+          },
+          "cantidad": 1,
+          "unidad": "cucharadita",
+          "clave": "comino",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "achiote",
+            "en": "achiote"
+          },
+          "cantidad": 1,
+          "unidad": "cucharadita",
+          "clave": "achiote",
+          "sustitutos": [],
+          "detalle": {
+            "es": "achiote molido",
+            "en": "ground achiote"
+          }
+        },
+        {
+          "nombre": {
+            "es": "aceite",
+            "en": "oil"
+          },
+          "cantidad": 2,
+          "unidad": "cucharada",
+          "clave": "aceite",
+          "sustitutos": [],
+          "detalle": {
+            "es": "aceite o mantequilla",
+            "en": "oil or butter"
+          }
+        },
+        {
+          "nombre": {
+            "es": "cilantro",
+            "en": "cilantro"
+          },
+          "cantidad": 1,
+          "unidad": "cucharada",
+          "clave": "cilantro",
+          "sustitutos": [],
+          "detalle": {
+            "es": "cilantro picado",
+            "en": "cilantro"
+          }
+        },
+        {
+          "nombre": {
+            "es": "cebolla blanca",
+            "en": "white onion"
+          },
+          "cantidad": 3,
+          "unidad": "cucharada",
+          "clave": "cebolla-blanca",
+          "sustitutos": [],
+          "detalle": {
+            "es": "cebolla blanca picada (al final)",
+            "en": "white onion"
+          }
+        },
+        {
+          "nombre": {
+            "es": "huevo",
+            "en": "egg"
+          },
+          "cantidad": 1,
+          "unidad": "unidad",
+          "clave": "huevo",
+          "sustitutos": [],
+          "detalle": {
+            "es": "huevo duro picado (opcional)",
+            "en": "hard-boiled egg"
+          }
+        },
+        {
+          "nombre": {
+            "es": "ají",
+            "en": "hot pepper"
+          },
+          "cantidad": 1,
+          "unidad": "unidad",
+          "clave": "aji",
+          "sustitutos": [],
+          "detalle": {
+            "es": "ají picado (opcional)",
+            "en": "hot pepper"
+          }
+        },
+        {
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "cantidad": null,
+          "unidad": "al gusto",
+          "clave": "sal",
+          "sustitutos": []
+        }
+      ],
+      "pasos": [
+        {
+          "texto": {
+            "es": "Disolver la pasta de maní en media taza de leche.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Calentar la grasa y hacer un refrito con la cebolla, el achiote, el comino y la sal, hasta que la cebolla esté blanda.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Agregar la mezcla de maní y la otra media taza de leche.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Revolver bien y cocinar a fuego suave unos 10 minutos.",
+            "en": ""
+          },
+          "temporizador_seg": 600
+        },
+        {
+          "texto": {
+            "es": "Añadir el huevo, el cilantro, el ají y la cebolla picada.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Cortar la yuca cocida en trozos, bañarla con la salsa tibia y calentar unos minutos.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Se puede terminar con quesillo desmenuzado (Pujol, 2008).",
+          "en": ""
+        }
+      ],
+      "alergenos": [
+        "maní",
+        "lácteos (leche)",
+        "huevo (opcional)"
+      ],
       "imagen": {
         "src": "assets/img/recetas/yuca-con-salsa-de-mani.webp",
         "alt": {
@@ -820,8 +3248,12 @@
       },
       "fuentes": [
         {
-          "tipo": "por_confirmar",
-          "referencia_apa": ""
+          "tipo": "web",
+          "referencia_apa": "GAD Municipal del Cantón Paltas. (2024). Cantón Paltas [Guía turística]. https://alcaldiadepaltas.gob.ec/wp-content/uploads/2024/11/PALTAS-FINAL.pdf"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "Pujol, L. (2008, 7 de abril). Salsa de maní or peanut sauce. Laylita's Recipes. https://www.laylita.com/recipes/salsa-de-mani-or-peanut-sauce"
         }
       ],
       "portador": {
@@ -830,14 +3262,18 @@
         "consentimiento": false
       },
       "validacion": {
-        "estado": "pendiente",
+        "estado": "en_revision",
         "revisor": null,
         "rol": null,
         "fecha": null
       },
       "establecimientos": [],
-      "contenido_ejemplo": true,
-      "traduccion_revisada": false
+      "contenido_ejemplo": false,
+      "traduccion_revisada": false,
+      "acompanamientos": {
+        "es": "Quesillo o queso fresco.",
+        "en": ""
+      }
     },
     {
       "id": "humitas-de-maiz",
@@ -853,20 +3289,186 @@
         "merienda"
       ],
       "descripcion": {
-        "es": "",
+        "es": "Choclo tierno molido con azúcar, sal y huevo, relleno de quesillo, envuelto en hojas de choclo y cocido al vapor.",
         "en": ""
       },
       "historia": {
-        "es": "",
+        "es": "Pindal es la «capital maicera» del Ecuador; sus humitas reflejan esa tradición (Prefectura de Loja, s. f.). En la provincia también se les dice «humas».",
         "en": ""
       },
-      "porciones": 4,
-      "tiempo_min": null,
-      "dificultad": null,
-      "ingredientes": [],
-      "pasos": [],
+      "porciones": null,
+      "tiempo_min": 60,
+      "dificultad": "media",
+      "ingredientes": [
+        {
+          "nombre": {
+            "es": "choclo",
+            "en": "fresh corn"
+          },
+          "cantidad": 5,
+          "unidad": "libra",
+          "clave": "choclo",
+          "sustitutos": [],
+          "detalle": {
+            "es": "choclo tierno",
+            "en": "fresh corn"
+          }
+        },
+        {
+          "nombre": {
+            "es": "huevo",
+            "en": "egg"
+          },
+          "cantidad": 6,
+          "unidad": "unidad",
+          "clave": "huevo",
+          "sustitutos": [],
+          "detalle": {
+            "es": "huevos",
+            "en": "eggs"
+          }
+        },
+        {
+          "nombre": {
+            "es": "azúcar",
+            "en": "sugar"
+          },
+          "cantidad": 1,
+          "unidad": "taza",
+          "clave": "azucar",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "cantidad": 1,
+          "unidad": "cucharada",
+          "clave": "sal",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "polvo de hornear",
+            "en": "baking powder"
+          },
+          "cantidad": 2,
+          "unidad": "cucharada",
+          "clave": "polvo-de-hornear",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "mantequilla",
+            "en": "butter"
+          },
+          "cantidad": 0.5,
+          "unidad": "libra",
+          "clave": "mantequilla",
+          "sustitutos": [
+            {
+              "clave": "",
+              "nombre": {
+                "es": "manteca de chancho (GAD Paltas, 2024)",
+                "en": ""
+              },
+              "nota": {
+                "es": "",
+                "en": ""
+              }
+            }
+          ],
+          "detalle": {
+            "es": "mantequilla derretida",
+            "en": "melted butter"
+          }
+        },
+        {
+          "nombre": {
+            "es": "anís",
+            "en": "anise"
+          },
+          "cantidad": 1,
+          "unidad": "cucharada",
+          "clave": "anis",
+          "sustitutos": [],
+          "detalle": {
+            "es": "anís de planta",
+            "en": "fresh anise"
+          }
+        },
+        {
+          "nombre": {
+            "es": "quesillo",
+            "en": "quesillo (fresh cheese)"
+          },
+          "cantidad": 1,
+          "unidad": "libra",
+          "clave": "quesillo",
+          "sustitutos": [],
+          "detalle": {
+            "es": "queso o quesillo rallado",
+            "en": "grated quesillo"
+          }
+        },
+        {
+          "nombre": {
+            "es": "hoja de choclo",
+            "en": "corn husks"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "hoja-de-choclo",
+          "sustitutos": [],
+          "detalle": {
+            "es": "hojas de choclo",
+            "en": "corn husks"
+          }
+        }
+      ],
+      "pasos": [
+        {
+          "texto": {
+            "es": "Moler el choclo en molino junto con las ramas de anís.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "En una batea, mezclar el choclo molido con azúcar, sal, polvo de hornear y huevos, batiendo hasta integrar.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Rallar el quesillo.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Poner la masa sobre las hojas de choclo, quesillo en el centro, envolver y amarrar con tiritas finas de hoja.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Cocinar en olla tamalera de 45 minutos a una hora.",
+            "en": ""
+          },
+          "temporizador_seg": 2700
+        }
+      ],
       "consejos": [],
-      "alergenos": [],
+      "alergenos": [
+        "huevo",
+        "lácteos (mantequilla, quesillo)"
+      ],
       "imagen": {
         "src": "assets/img/recetas/humitas-de-maiz.webp",
         "alt": {
@@ -879,8 +3481,20 @@
       },
       "fuentes": [
         {
-          "tipo": "atribucion",
-          "referencia_apa": "Prefectura de Loja. (s.f.). Gastronomía de nuestros cantones. https://prefecturaloja.gob.ec/turismo/gastronomia-de-nuestros-cantones/"
+          "tipo": "web",
+          "referencia_apa": "Prefectura de Loja. (s. f.). Gastronomía de nuestros cantones. https://prefecturaloja.gob.ec/turismo/gastronomia-de-nuestros-cantones/"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "Sisalima Pinta, M. (s. f.). Humas [Receta]. Orígenes Ecuador. https://origenesecuador.com/humas"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "Yupangui, A. (s. f.). Humas [Receta]. Orígenes Ecuador. https://origenesecuador.com/?p=13330"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "GAD Municipal del Cantón Paltas. (2024). Cantón Paltas [Guía turística]. https://alcaldiadepaltas.gob.ec/wp-content/uploads/2024/11/PALTAS-FINAL.pdf"
         }
       ],
       "portador": {
@@ -889,14 +3503,18 @@
         "consentimiento": false
       },
       "validacion": {
-        "estado": "pendiente",
+        "estado": "en_revision",
         "revisor": null,
         "rol": null,
         "fecha": null
       },
       "establecimientos": [],
-      "contenido_ejemplo": true,
-      "traduccion_revisada": false
+      "contenido_ejemplo": false,
+      "traduccion_revisada": false,
+      "acompanamientos": {
+        "es": "Una buena taza de café (GAD Paltas, 2024).",
+        "en": ""
+      }
     },
     {
       "id": "longaniza",
@@ -911,18 +3529,158 @@
         "almuerzo"
       ],
       "descripcion": {
-        "es": "",
+        "es": "Embutido artesanal de carne de chancho picada y condimentada, oreado al aire libre y luego frito o asado; con mote, yuca y maduro frito.",
         "en": ""
       },
       "historia": {
-        "es": "",
+        "es": "La Prefectura de Loja (s. f.) atribuye su sabor característico al secado al aire libre durante varios días. En Paltas la elaboran amas de casa de forma artesanal (GAD Paltas, 2024).",
         "en": ""
       },
-      "porciones": 4,
+      "porciones": null,
       "tiempo_min": null,
-      "dificultad": null,
-      "ingredientes": [],
-      "pasos": [],
+      "dificultad": "dificil",
+      "ingredientes": [
+        {
+          "nombre": {
+            "es": "carne de cerdo",
+            "en": "pork"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "carne-de-cerdo",
+          "sustitutos": [],
+          "detalle": {
+            "es": "carne de chancho molida o picada muy fina",
+            "en": "ground pork"
+          }
+        },
+        {
+          "nombre": {
+            "es": "tripa de cerdo",
+            "en": "pork casing"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "tripa-de-cerdo",
+          "sustitutos": [],
+          "detalle": {
+            "es": "tripa de chancho limpia",
+            "en": "pork casing"
+          }
+        },
+        {
+          "nombre": {
+            "es": "cebolla blanca",
+            "en": "white onion"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "cebolla-blanca",
+          "sustitutos": [],
+          "detalle": {
+            "es": "cebolla",
+            "en": "onion"
+          }
+        },
+        {
+          "nombre": {
+            "es": "ajo",
+            "en": "garlic"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "ajo",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "comino",
+            "en": "cumin"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "comino",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "pimienta",
+            "en": "pepper"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "pimienta",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "achiote",
+            "en": "achiote"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "achiote",
+          "sustitutos": [],
+          "detalle": {
+            "es": "achiote o «color»",
+            "en": "achiote"
+          }
+        },
+        {
+          "nombre": {
+            "es": "manteca de cerdo",
+            "en": "pork lard"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "manteca-de-cerdo",
+          "sustitutos": [],
+          "detalle": {
+            "es": "manteca",
+            "en": "lard"
+          }
+        },
+        {
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "sal",
+          "sustitutos": []
+        }
+      ],
+      "pasos": [
+        {
+          "texto": {
+            "es": "Condimentar la carne picada con los aliños.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Llenar las tripas de cerdo con la carne y atar las longanizas.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Colgarlas al aire libre varios días para que se sequen.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Freírlas (o asarlas a la parrilla) y servir.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        }
+      ],
       "consejos": [],
       "alergenos": [],
       "imagen": {
@@ -937,8 +3695,20 @@
       },
       "fuentes": [
         {
-          "tipo": "atribucion",
-          "referencia_apa": "Prefectura de Loja. (s.f.). Gastronomía de nuestros cantones. https://prefecturaloja.gob.ec/turismo/gastronomia-de-nuestros-cantones/"
+          "tipo": "web",
+          "referencia_apa": "Prefectura de Loja. (s. f.). Gastronomía de nuestros cantones. https://prefecturaloja.gob.ec/turismo/gastronomia-de-nuestros-cantones/"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "GAD Municipal del Cantón Paltas. (2024). Cantón Paltas [Guía turística]. https://alcaldiadepaltas.gob.ec/wp-content/uploads/2024/11/PALTAS-FINAL.pdf"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "GoRaymi. (s. f.). Puyango. https://www.goraymi.com/es-ec/loja/puyango/ciudades/puyango-a18d51922"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "ViajandoX. (s. f.). Puyango. https://ec.viajandox.com/loja/puyango-C108"
         }
       ],
       "portador": {
@@ -947,14 +3717,18 @@
         "consentimiento": false
       },
       "validacion": {
-        "estado": "pendiente",
+        "estado": "en_revision",
         "revisor": null,
         "rol": null,
         "fecha": null
       },
       "establecimientos": [],
-      "contenido_ejemplo": true,
-      "traduccion_revisada": false
+      "contenido_ejemplo": false,
+      "traduccion_revisada": false,
+      "acompanamientos": {
+        "es": "Arroz, yuca, ensalada, mote, maduro frito, camote frito o huevo frito (Prefectura de Loja, s. f.; GoRaymi, s. f.; ViajandoX, s. f.).",
+        "en": ""
+      }
     },
     {
       "id": "seco-de-gallina-criolla",
@@ -969,19 +3743,204 @@
         "almuerzo"
       ],
       "descripcion": {
-        "es": "",
+        "es": "Gallina de campo cocida con un refrito licuado de cebolla, ajo, pimiento, culantro, orégano y comino en manteca de chancho; con yuca, plátano o arroz.",
         "en": ""
       },
       "historia": {
-        "es": "",
+        "es": "En Quilanga la gallina se marina con ajo, comino, achiote y sal, se dora en manteca de chancho y se termina con cilantro y maduro frito, combinando la producción agrícola local con la tradición (Prefectura de Loja, s. f.). En Paltas se usan gallinas criadas en casa y alimentadas con maíz (GAD Paltas, 2024).",
         "en": ""
       },
-      "porciones": 4,
-      "tiempo_min": null,
-      "dificultad": null,
-      "ingredientes": [],
-      "pasos": [],
-      "consejos": [],
+      "porciones": null,
+      "tiempo_min": 60,
+      "dificultad": "media",
+      "ingredientes": [
+        {
+          "nombre": {
+            "es": "gallina criolla",
+            "en": "free-range hen"
+          },
+          "cantidad": 2,
+          "unidad": "libra",
+          "clave": "gallina-criolla",
+          "sustitutos": [],
+          "detalle": {
+            "es": "gallina criolla en presas",
+            "en": "free-range hen"
+          }
+        },
+        {
+          "nombre": {
+            "es": "tomate",
+            "en": "tomato"
+          },
+          "cantidad": 2,
+          "unidad": "unidad",
+          "clave": "tomate",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "ajo",
+            "en": "garlic"
+          },
+          "cantidad": 2,
+          "unidad": "cucharada",
+          "clave": "ajo",
+          "sustitutos": [],
+          "detalle": {
+            "es": "pasta de ajo",
+            "en": "garlic paste"
+          }
+        },
+        {
+          "nombre": {
+            "es": "cebolla colorada",
+            "en": "red onion"
+          },
+          "cantidad": 0.5,
+          "unidad": "taza",
+          "clave": "cebolla-colorada",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "cebolla blanca",
+            "en": "white onion"
+          },
+          "cantidad": 0.5,
+          "unidad": "taza",
+          "clave": "cebolla-blanca",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "cilantro",
+            "en": "cilantro"
+          },
+          "cantidad": 2,
+          "unidad": "cucharada",
+          "clave": "cilantro",
+          "sustitutos": [],
+          "detalle": {
+            "es": "culantro picado",
+            "en": "cilantro"
+          }
+        },
+        {
+          "nombre": {
+            "es": "pimiento",
+            "en": "bell pepper"
+          },
+          "cantidad": 1,
+          "unidad": "unidad",
+          "clave": "pimiento",
+          "sustitutos": [],
+          "detalle": {
+            "es": "pimiento verde",
+            "en": "green pepper"
+          }
+        },
+        {
+          "nombre": {
+            "es": "orégano",
+            "en": "oregano"
+          },
+          "cantidad": 1,
+          "unidad": "cucharada",
+          "clave": "oregano",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "manteca de cerdo",
+            "en": "pork lard"
+          },
+          "cantidad": 2,
+          "unidad": "cucharada",
+          "clave": "manteca-de-cerdo",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "agua",
+            "en": "water"
+          },
+          "cantidad": 2,
+          "unidad": "taza",
+          "clave": "agua",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "cantidad": 2,
+          "unidad": "cucharada",
+          "clave": "sal",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "comino",
+            "en": "cumin"
+          },
+          "cantidad": 1,
+          "unidad": "cucharada",
+          "clave": "comino",
+          "sustitutos": []
+        }
+      ],
+      "pasos": [
+        {
+          "texto": {
+            "es": "Licuar la cebolla, el ajo, el pimiento, el culantro, el orégano y el comino.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Poner la mezcla en una olla con la manteca de chancho, cebolla y pimiento, y sofreír 2 minutos.",
+            "en": ""
+          },
+          "temporizador_seg": 120
+        },
+        {
+          "texto": {
+            "es": "Añadir las presas y sofreír 10 minutos.",
+            "en": ""
+          },
+          "temporizador_seg": 600
+        },
+        {
+          "texto": {
+            "es": "Incorporar el agua y cocinar de 30 a 45 minutos.",
+            "en": ""
+          },
+          "temporizador_seg": 2700
+        },
+        {
+          "texto": {
+            "es": "Rectificar la sal y el comino.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Agregar culantro picado y servir con ensalada de tomate, yuca o plátano.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Si la gallina es más dura, la cocción puede llegar a unas 2 horas (Benavides Criollo, s. f.).",
+          "en": ""
+        }
+      ],
       "alergenos": [],
       "imagen": {
         "src": "assets/img/recetas/seco-de-gallina-criolla.webp",
@@ -995,8 +3954,20 @@
       },
       "fuentes": [
         {
-          "tipo": "atribucion",
-          "referencia_apa": "Prefectura de Loja. (s.f.). Gastronomía de nuestros cantones. https://prefecturaloja.gob.ec/turismo/gastronomia-de-nuestros-cantones/"
+          "tipo": "web",
+          "referencia_apa": "Prefectura de Loja. (s. f.). Gastronomía de nuestros cantones. https://prefecturaloja.gob.ec/turismo/gastronomia-de-nuestros-cantones/"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "Medina, V. (s. f.). Seco de gallina criolla [Receta]. Orígenes Ecuador. https://origenesecuador.com/seco-de-gallina-criolla-7/"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "Benavides Criollo, L. I. (s. f.). Seco de gallina criolla [Receta]. Orígenes Ecuador. https://origenesecuador.com/seco-de-gallina-criolla-10/"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "GAD Municipal del Cantón Paltas. (2024). Cantón Paltas [Guía turística]. https://alcaldiadepaltas.gob.ec/wp-content/uploads/2024/11/PALTAS-FINAL.pdf"
         }
       ],
       "portador": {
@@ -1005,14 +3976,18 @@
         "consentimiento": false
       },
       "validacion": {
-        "estado": "pendiente",
+        "estado": "en_revision",
         "revisor": null,
         "rol": null,
         "fecha": null
       },
       "establecimientos": [],
-      "contenido_ejemplo": true,
-      "traduccion_revisada": false
+      "contenido_ejemplo": false,
+      "traduccion_revisada": false,
+      "acompanamientos": {
+        "es": "Ensalada de tomate, yuca, plátano maduro frito o arroz.",
+        "en": ""
+      }
     },
     {
       "id": "cuy-con-papas",
@@ -1028,20 +4003,232 @@
         "festividad_religiosa"
       ],
       "descripcion": {
-        "es": "",
+        "es": "Cuy aliñado con ajo, comino y achiote, asado en palo sobre brasa; se sirve sobre lechuga con papas en refrito y salsa de maní.",
         "en": ""
       },
       "historia": {
-        "es": "",
+        "es": "Primicias menciona haber visto asar el cuy así a Purificación Cartuchi en Saraguro (Medina, 2023), pero no se encontró una receta publicada de Saraguro.",
         "en": ""
       },
-      "porciones": 4,
+      "porciones": null,
       "tiempo_min": null,
-      "dificultad": null,
-      "ingredientes": [],
-      "pasos": [],
+      "dificultad": "dificil",
+      "ingredientes": [
+        {
+          "nombre": {
+            "es": "cuy",
+            "en": "guinea pig"
+          },
+          "cantidad": 1,
+          "unidad": "unidad",
+          "clave": "cuy",
+          "sustitutos": [],
+          "detalle": {
+            "es": "cuy pelado",
+            "en": "guinea pig, cleaned"
+          }
+        },
+        {
+          "nombre": {
+            "es": "papa",
+            "en": "potato"
+          },
+          "cantidad": 2,
+          "unidad": "libra",
+          "clave": "papa",
+          "sustitutos": [],
+          "detalle": {
+            "es": "papa chola",
+            "en": "potato"
+          }
+        },
+        {
+          "nombre": {
+            "es": "manteca de cerdo",
+            "en": "pork lard"
+          },
+          "cantidad": 1,
+          "unidad": "cucharada",
+          "clave": "manteca-de-cerdo",
+          "sustitutos": [],
+          "detalle": {
+            "es": "manteca de chancho",
+            "en": "pork lard"
+          }
+        },
+        {
+          "nombre": {
+            "es": "ajo",
+            "en": "garlic"
+          },
+          "cantidad": 4,
+          "unidad": "diente",
+          "clave": "ajo",
+          "sustitutos": [],
+          "detalle": {
+            "es": "ajo machacado",
+            "en": "garlic"
+          }
+        },
+        {
+          "nombre": {
+            "es": "cebolla blanca",
+            "en": "white onion"
+          },
+          "cantidad": 2,
+          "unidad": "rama",
+          "clave": "cebolla-blanca",
+          "sustitutos": [],
+          "detalle": {
+            "es": "cebolla blanca picada",
+            "en": "white onion"
+          }
+        },
+        {
+          "nombre": {
+            "es": "cebolla colorada",
+            "en": "red onion"
+          },
+          "cantidad": 1,
+          "unidad": "unidad",
+          "clave": "cebolla-colorada",
+          "sustitutos": [],
+          "detalle": {
+            "es": "cebolla colorada picada",
+            "en": "red onion"
+          }
+        },
+        {
+          "nombre": {
+            "es": "cilantro",
+            "en": "cilantro"
+          },
+          "cantidad": 1,
+          "unidad": "rama",
+          "clave": "cilantro",
+          "sustitutos": [],
+          "detalle": {
+            "es": "culantro",
+            "en": "cilantro"
+          }
+        },
+        {
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "cantidad": 1,
+          "unidad": "cucharada",
+          "clave": "sal",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "comino",
+            "en": "cumin"
+          },
+          "cantidad": 1,
+          "unidad": "cucharada",
+          "clave": "comino",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "pimienta",
+            "en": "pepper"
+          },
+          "cantidad": 1,
+          "unidad": "cucharada",
+          "clave": "pimienta",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "achiote",
+            "en": "achiote"
+          },
+          "cantidad": 1,
+          "unidad": "cucharada",
+          "clave": "achiote",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "lechuga",
+            "en": "lettuce"
+          },
+          "cantidad": 1,
+          "unidad": "unidad",
+          "clave": "lechuga",
+          "sustitutos": [],
+          "detalle": {
+            "es": "hojas de lechuga",
+            "en": "lettuce leaves"
+          }
+        },
+        {
+          "nombre": {
+            "es": "maní",
+            "en": "peanut"
+          },
+          "cantidad": 1,
+          "unidad": "taza",
+          "clave": "mani",
+          "sustitutos": [],
+          "detalle": {
+            "es": "salsa de maní",
+            "en": "peanut sauce"
+          }
+        }
+      ],
+      "pasos": [
+        {
+          "texto": {
+            "es": "Pelar el cuy y aliñarlo con ajo, comino y sal.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Antes de asarlo, adobarlo con achiote y cebolla blanca.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Atravesarlo con un palo de la cabeza a las patas y hacerlo girar sobre brasa de carbón de 10 a 15 minutos, según su tamaño.",
+            "en": ""
+          },
+          "temporizador_seg": 900
+        },
+        {
+          "texto": {
+            "es": "En otra olla, hacer un refrito con manteca, cebolla colorada, culantro, sal, comino, ajo y pimienta.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Poner las papas peladas en esa olla con agua suficiente y cocinarlas a fuego lento hasta que estén suaves.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Servir el cuy sobre una hoja de lechuga con las papas y bañar con salsa de maní.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        }
+      ],
       "consejos": [],
-      "alergenos": [],
+      "alergenos": [
+        "maní (salsa)"
+      ],
       "imagen": {
         "src": "assets/img/recetas/cuy-con-papas.webp",
         "alt": {
@@ -1054,6 +4241,14 @@
       },
       "fuentes": [
         {
+          "tipo": "web",
+          "referencia_apa": "Uyaguary, M. (s. f.). Cuy asado [Receta]. Orígenes Ecuador. https://origenesecuador.com/?p=12850"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "Medina, I. (2023, 25 de febrero). No se pierdan estas dos exquisitas cocinas populares en Cuenca. Primicias. https://www.primicias.ec/noticias/el-chat/cocinas-populares-restaurantes-cuy-cuenca/"
+        },
+        {
           "tipo": "atribucion",
           "referencia_apa": "La Hora. (s.f.). La gastronomía de Saraguro una de las más apetecidas por extranjeros. https://lahora.com.ec/loja/noticia/1102311205/la-gastronomia-de-saraguro-una-de-las-mas-apetecidas-por-extranjeros-"
         }
@@ -1064,14 +4259,18 @@
         "consentimiento": false
       },
       "validacion": {
-        "estado": "pendiente",
+        "estado": "en_revision",
         "revisor": null,
         "rol": null,
         "fecha": null
       },
       "establecimientos": [],
-      "contenido_ejemplo": true,
-      "traduccion_revisada": false
+      "contenido_ejemplo": false,
+      "traduccion_revisada": false,
+      "acompanamientos": {
+        "es": "Papas en refrito, lechuga y salsa de maní; ají de maní aparte.",
+        "en": ""
+      }
     },
     {
       "id": "hornado-de-gallina-criolla",
@@ -1087,20 +4286,103 @@
         "fiesta"
       ],
       "descripcion": {
-        "es": "",
+        "es": "Gallina criolla adobada, hervida en olla de barro a leña y luego horneada en horno de leña; con tallarín cocido en su caldo, arroz y ensalada.",
         "en": ""
       },
       "historia": {
-        "es": "",
+        "es": "Plato típico de Sozoranga según la Prefectura de Loja (s. f.). En Macará se conserva la costumbre de criar gallinas y existe un «hornado» parecido, aunque allí se cocina en olla (GAD Municipal del Cantón Macará, s. f.).",
         "en": ""
       },
-      "porciones": 4,
+      "porciones": null,
       "tiempo_min": null,
-      "dificultad": null,
-      "ingredientes": [],
-      "pasos": [],
+      "dificultad": "dificil",
+      "ingredientes": [
+        {
+          "nombre": {
+            "es": "gallina criolla",
+            "en": "free-range hen"
+          },
+          "cantidad": 1,
+          "unidad": "unidad",
+          "clave": "gallina-criolla",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "especias",
+            "en": "spices"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "especias",
+          "sustitutos": [],
+          "detalle": {
+            "es": "especias locales (en Macará: comino, ajo, tomate, cebolla y perejil)",
+            "en": "local spices"
+          }
+        },
+        {
+          "nombre": {
+            "es": "tallarín",
+            "en": "noodles"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "tallarin",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "agua",
+            "en": "water"
+          },
+          "cantidad": null,
+          "unidad": "por confirmar",
+          "clave": "agua",
+          "sustitutos": []
+        }
+      ],
+      "pasos": [
+        {
+          "texto": {
+            "es": "Adobar la gallina con las especias.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Hervirla en olla de barro a leña hasta que la carne esté suave.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Cocinar el tallarín en el agua de cocción de la gallina.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Hornear la gallina en horno de leña durante 45 minutos.",
+            "en": ""
+          },
+          "temporizador_seg": 2700
+        },
+        {
+          "texto": {
+            "es": "Servir con arroz, tallarín y ensalada.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        }
+      ],
       "consejos": [],
-      "alergenos": [],
+      "alergenos": [
+        "gluten (tallarín)"
+      ],
       "imagen": {
         "src": "assets/img/recetas/hornado-de-gallina-criolla.webp",
         "alt": {
@@ -1113,8 +4395,12 @@
       },
       "fuentes": [
         {
-          "tipo": "atribucion",
-          "referencia_apa": "Prefectura de Loja. (s.f.). Gastronomía de nuestros cantones. https://prefecturaloja.gob.ec/turismo/gastronomia-de-nuestros-cantones/"
+          "tipo": "web",
+          "referencia_apa": "Prefectura de Loja. (s. f.). Gastronomía de nuestros cantones. https://prefecturaloja.gob.ec/turismo/gastronomia-de-nuestros-cantones/"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "GAD Municipal del Cantón Macará. (s. f.). Gastronomía. https://www.municipiomacara.gob.ec/gadmacara/joomla-pages-2/menup-macara-turismo/menup-turismo-gastronomia"
         }
       ],
       "portador": {
@@ -1123,14 +4409,18 @@
         "consentimiento": false
       },
       "validacion": {
-        "estado": "pendiente",
+        "estado": "en_revision",
         "revisor": null,
         "rol": null,
         "fecha": null
       },
       "establecimientos": [],
-      "contenido_ejemplo": true,
-      "traduccion_revisada": false
+      "contenido_ejemplo": false,
+      "traduccion_revisada": false,
+      "acompanamientos": {
+        "es": "Arroz, tallarín, yuca o guineo y ensalada.",
+        "en": ""
+      }
     },
     {
       "id": "chivo-al-hueco",
@@ -1146,20 +4436,225 @@
         "fiesta"
       ],
       "descripcion": {
-        "es": "",
+        "es": "Carne de chivo adobada de un día para otro y cocida en una olla enterrada sobre brasas de leña, tapada con zinc y tierra.",
         "en": ""
       },
       "historia": {
-        "es": "",
+        "es": "Se prepara «desde hace años» en Zapotillo, cantón de bosque seco conocido por sus guayacanes (Expreso, 2017). Mercy Meca Córdova, de Mangahurco, lo cocina con su familia; Vanessa Castro, del negocio Sabores y Tradiciones, lo aprendió de su padre y dice que su secreto es el vinagre casero (Expreso, 2017; Turisec, 2022). Estudiantes de Turismo de la UNL crearon una versión con cerdo (Diario Crónica, 2025).",
         "en": ""
       },
-      "porciones": 4,
-      "tiempo_min": null,
-      "dificultad": null,
-      "ingredientes": [],
-      "pasos": [],
-      "consejos": [],
-      "alergenos": [],
+      "porciones": null,
+      "tiempo_min": 120,
+      "dificultad": "dificil",
+      "ingredientes": [
+        {
+          "nombre": {
+            "es": "carne de chivo",
+            "en": "goat meat"
+          },
+          "cantidad": 2,
+          "unidad": "libra",
+          "clave": "carne-de-chivo",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "ají",
+            "en": "hot pepper"
+          },
+          "cantidad": 2,
+          "unidad": "unidad",
+          "clave": "aji",
+          "sustitutos": [],
+          "detalle": {
+            "es": "ají escabeche (2 o 3, al gusto)",
+            "en": "yellow pepper (2 or 3, to taste)"
+          }
+        },
+        {
+          "nombre": {
+            "es": "camote",
+            "en": "sweet potato"
+          },
+          "cantidad": 1,
+          "unidad": "libra",
+          "clave": "camote",
+          "sustitutos": [],
+          "detalle": {
+            "es": "camote (opcional)",
+            "en": "sweet potato"
+          }
+        },
+        {
+          "nombre": {
+            "es": "ajo",
+            "en": "garlic"
+          },
+          "cantidad": 5,
+          "unidad": "diente",
+          "clave": "ajo",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "cebolla colorada",
+            "en": "red onion"
+          },
+          "cantidad": 2,
+          "unidad": "unidad",
+          "clave": "cebolla-colorada",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "cebolla blanca",
+            "en": "white onion"
+          },
+          "cantidad": 2,
+          "unidad": "unidad",
+          "clave": "cebolla-blanca",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "cilantro",
+            "en": "cilantro"
+          },
+          "cantidad": 3,
+          "unidad": "rama",
+          "clave": "cilantro",
+          "sustitutos": [],
+          "detalle": {
+            "es": "culantro",
+            "en": "cilantro"
+          }
+        },
+        {
+          "nombre": {
+            "es": "pimiento",
+            "en": "bell pepper"
+          },
+          "cantidad": 2,
+          "unidad": "unidad",
+          "clave": "pimiento",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "aceite",
+            "en": "oil"
+          },
+          "cantidad": 1,
+          "unidad": "taza",
+          "clave": "aceite",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "cerveza",
+            "en": "beer"
+          },
+          "cantidad": 1,
+          "unidad": "unidad",
+          "clave": "cerveza",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "cantidad": 1,
+          "unidad": "cucharada",
+          "clave": "sal",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "comino",
+            "en": "cumin"
+          },
+          "cantidad": 1,
+          "unidad": "cucharada",
+          "clave": "comino",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "tomate",
+            "en": "tomato"
+          },
+          "cantidad": 2,
+          "unidad": "unidad",
+          "clave": "tomate",
+          "sustitutos": [],
+          "detalle": {
+            "es": "lechuga o tomate (para la ensalada)",
+            "en": "lettuce or tomato"
+          }
+        }
+      ],
+      "pasos": [
+        {
+          "texto": {
+            "es": "Preparar un adobo con ajo, cebolla, culantro, ají escabeche, pimiento, sal y comino.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Adobar la carne y dejarla reposar toda la noche.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Cavar un hueco en tierra seca y hacer brasas con leña de palo santo.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Colocar la olla con la carne y agregar la cerveza.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Tapar con hojas de zinc y cubrir totalmente con tierra.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Cocinar 2 horas.",
+            "en": ""
+          },
+          "temporizador_seg": 7200
+        }
+      ],
+      "consejos": [
+        {
+          "es": "El terreno debe estar seco, sin filtraciones de agua; el hueco mide unos 80 cm (Expreso, 2017).",
+          "en": ""
+        },
+        {
+          "es": "No se le pone agua (Expreso, 2017).",
+          "en": ""
+        },
+        {
+          "es": "Un chivo tierno está en 1 hora; uno viejo, en 2 (Expreso, 2017).",
+          "en": ""
+        }
+      ],
+      "alergenos": [
+        "gluten (cerveza)"
+      ],
       "imagen": {
         "src": "assets/img/recetas/chivo-al-hueco.webp",
         "alt": {
@@ -1172,8 +4667,24 @@
       },
       "fuentes": [
         {
-          "tipo": "atribucion",
-          "referencia_apa": "Prefectura de Loja. (s.f.). Gastronomía de nuestros cantones. https://prefecturaloja.gob.ec/turismo/gastronomia-de-nuestros-cantones/"
+          "tipo": "web",
+          "referencia_apa": "Ruiz, D. A. (s. f.). Chivo al hueco [Receta]. Orígenes Ecuador. https://origenesecuador.com/chivo-al-hueco-8"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "Expreso. (2017, 29 de enero). El «chivo al hueco», un platillo tradicional en Zapotillo que llama la atención a los visitantes. https://www.expreso.ec/actualidad/lsquo-chivo-hueco-rsquo-platillo-tradicional-zapotillo-llama-atencion-visitantes-57932.html"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "Turisec. (2022, 15 de julio). El «chivo al hueco», una exquisitez de Zapotillo y Vanessa Castro es una de las emprendedoras que lo prepara. https://www.turisec.com/el-chivo-al-hueco-una-exquisitez-de-zapotillo/"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "Diario Crónica. (2025, 20 de diciembre). El chivo al hueco de Zapotillo se reinventa sin perder su esencia. https://cronica.com.ec/2025/12/20/el-chivo-al-hueco-de-zapotillo-se-reinventa-sin-perder-su-esencia/"
+        },
+        {
+          "tipo": "web",
+          "referencia_apa": "Prefectura de Loja. (s. f.). Gastronomía de nuestros cantones. https://prefecturaloja.gob.ec/turismo/gastronomia-de-nuestros-cantones/"
         }
       ],
       "portador": {
@@ -1182,14 +4693,19 @@
         "consentimiento": false
       },
       "validacion": {
-        "estado": "pendiente",
+        "estado": "en_revision",
         "revisor": null,
         "rol": null,
         "fecha": null
       },
       "establecimientos": [],
-      "contenido_ejemplo": true,
-      "traduccion_revisada": false
+      "contenido_ejemplo": false,
+      "traduccion_revisada": false,
+      "acompanamientos": {
+        "es": "Arroz, yuca o camote, ensalada de lechuga o tomate, chifles y ají casero (Turisec, 2022).",
+        "en": ""
+      }
     }
-  ]
+  ],
+  "nota_investigacion": "Desde el 04-dic-2026, 19 recetas tienen ingredientes y pasos tomados de fuentes publicadas (ver fuentes de cada receta). Siguen «en_revision» hasta su validación con portadores del saber."
 }

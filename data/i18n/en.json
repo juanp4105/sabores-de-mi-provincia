@@ -106,5 +106,20 @@
   "ficha.op.elija": "Choose…",
   "ficha.op.texto": "Your comment (max. 300 characters)",
   "ficha.op.enviar": "Post opinion",
-  "titulo.receta": "Recipe · Sabores de mi provincia"
+  "titulo.receta": "Recipe · Sabores de mi provincia",
+  "ficha.porciones": "Servings",
+  "ficha.tiempo": "Total time",
+  "ficha.dificultad": "Difficulty",
+  "ficha.dificultad.facil": "Easy",
+  "ficha.dificultad.media": "Medium",
+  "ficha.dificultad.dificil": "Hard",
+  "ficha.medida.gusto": "to taste",
+  "ficha.medida.confirmar": "amount to be confirmed",
+  "ficha.medida.pizca": "a pinch",
+  "ficha.sustituto": "or",
+  "ficha.alergenos": "Contains",
+  "ficha.consejos": "Serving suggestions and tips",
+  "ficha.acompanamientos": "Serve with",
+  "ficha.historia": "History and context",
+  "ficha.sintraduccion": "The steps are shown in Spanish until the English translation is reviewed."
 }

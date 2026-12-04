@@ -424,3 +424,13 @@ ul { margin: 0; padding: 0; list-style: none; }
 .campo select, .campo textarea { font: inherit; padding: .55rem .7rem; border: 1.5px solid var(--color-borde); border-radius: 10px; background: var(--color-superficie); color: var(--color-texto); }
 .opiniones__form .boton { justify-self: start; cursor: pointer; }
 .chips .chip { width: 100%; box-sizing: border-box; }
+
+/* ---------- Ficha con receta cargada (04-dic) ---------- */
+.ficha__descripcion { font-size: 1.1rem; margin: .5rem 0 0; }
+.ficha__datos { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1rem 0 0; }
+.ficha__datos div { background: var(--color-superficie); border: 1.5px solid var(--color-borde-suave); border-radius: 12px; padding: .45rem .85rem; }
+.ficha__datos dt { font-size: .85rem; color: var(--color-texto-suave); }
+.ficha__datos dd { margin: 0; font-weight: 700; }
+.ingredientes, .pasos { display: grid; gap: .45rem; padding-left: 1.4rem; }
+.ingrediente__sust { color: var(--color-texto-suave); font-size: .95rem; }
+.paso__tiempo { font-weight: 700; color: var(--color-primario); white-space: nowrap; }
