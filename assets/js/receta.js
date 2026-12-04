@@ -90,7 +90,7 @@ function medida(i) {
 }
 
 function ingredienteItem(i) {
-  const sust = (i.sustitutos || []).map((s) => enIdioma(s.nombre)).filter(Boolean);
+  const sust = (i.sustitutos || []).map((s) => sinCitas(enIdioma(s.nombre))).filter(Boolean);
   return h('li', {}, medida(i),
     sust.length ? h('span', { class: 'ingrediente__sust' }, ` · ${t('ficha.sustituto')}: ${sust.join('; ')}`) : null);
 }
@@ -217,7 +217,7 @@ export function renderizar() {
     (enIdioma(receta.acompanamientos) || (receta.consejos || []).length) && seccion('consejos',
       enIdioma(receta.acompanamientos) && h('p', {}, h('strong', {}, `${t('ficha.acompanamientos')}: `), sinCitas(enIdioma(receta.acompanamientos))),
       (receta.consejos || []).length ? h('ul', {}, receta.consejos.map((c) => h('li', {}, sinCitas(enIdioma(c))))) : null),
-    enIdioma(receta.historia) && seccion('historia', h('p', {}, enIdioma(receta.historia))),
+    enIdioma(receta.historia) && seccion('historia', h('p', {}, sinCitas(enIdioma(receta.historia)))),
     seccion('fuente',
       fuentes.length
         ? h('ul', { class: 'fuentes' }, fuentes.map((f) => h('li', {}, citaCorta(f.referencia_apa))))
