@@ -57,9 +57,9 @@ python herramientas/verificar-datos.py
 python herramientas/contraste.py
 ```
 
-Pruebas del recomendador: con el servidor local abierto, en la consola del navegador ejecute `(await import('/herramientas/probar-recomendador.js')).default()`.
-
 La primera revisa que los datos cumplan el esquema; la segunda calcula los contrastes de color (WCAG 2.2 AA).
+
+Pruebas del recomendador: con el servidor local abierto, en la consola del navegador ejecute `(await import('/herramientas/probar-recomendador.js')).default()`.
 
 ## Decisiones principales
 
