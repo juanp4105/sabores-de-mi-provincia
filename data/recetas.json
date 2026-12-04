@@ -387,17 +387,21 @@
         },
         {
           "nombre": {
-            "es": "ceniza (para pelar el maíz)",
+            "es": "ceniza",
             "en": "wood ash"
           },
           "cantidad": 1,
           "unidad": "libra",
           "clave": "ceniza",
-          "sustitutos": []
+          "sustitutos": [],
+          "detalle": {
+            "es": "ceniza (para pelar el maíz)",
+            "en": "wood ash"
+          }
         },
         {
           "nombre": {
-            "es": "hojas de tucumbe o achira",
+            "es": "hoja de achira",
             "en": "achira leaves"
           },
           "cantidad": 10,
@@ -415,11 +419,15 @@
                 "en": ""
               }
             }
-          ]
+          ],
+          "detalle": {
+            "es": "hojas de tucumbe o achira",
+            "en": "achira leaves"
+          }
         },
         {
           "nombre": {
-            "es": "pollo en presas",
+            "es": "pollo",
             "en": "chicken"
           },
           "cantidad": 2,
@@ -437,7 +445,11 @@
                 "en": ""
               }
             }
-          ]
+          ],
+          "detalle": {
+            "es": "pollo en presas",
+            "en": "chicken"
+          }
         },
         {
           "nombre": {
@@ -521,23 +533,31 @@
         },
         {
           "nombre": {
-            "es": "manteca de chancho",
+            "es": "manteca de cerdo",
             "en": "pork lard"
           },
           "cantidad": 2,
           "unidad": "cucharada",
           "clave": "manteca-de-cerdo",
-          "sustitutos": []
+          "sustitutos": [],
+          "detalle": {
+            "es": "manteca de chancho",
+            "en": "pork lard"
+          }
         },
         {
           "nombre": {
-            "es": "polvo de hornear («royal»)",
+            "es": "polvo de hornear",
             "en": "baking powder"
           },
           "cantidad": null,
           "unidad": "por confirmar",
           "clave": "polvo-de-hornear",
-          "sustitutos": []
+          "sustitutos": [],
+          "detalle": {
+            "es": "polvo de hornear («royal»)",
+            "en": "baking powder"
+          }
         },
         {
           "nombre": {
