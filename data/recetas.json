@@ -1483,7 +1483,7 @@
         "fecha": null
       },
       "establecimientos": [],
-      "contenido_ejemplo": false,
+      "contenido_ejemplo": true,
       "traduccion_revisada": false,
       "acompanamientos": {
         "es": "Se sirve sola, decorada con perejil.",

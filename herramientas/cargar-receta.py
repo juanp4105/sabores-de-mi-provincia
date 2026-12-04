@@ -37,6 +37,9 @@ def main():
             continue
         for i in r.get("ingredientes", []):
             comun.setdefault(i["clave"], i["nombre"])
+    # Si la clave solo existe en esta receta, se conserva el nombre que ya tenía
+    for i in receta.get("ingredientes", []):
+        comun.setdefault(i["clave"], i["nombre"])
 
     for ing in nuevo.get("ingredientes", []):
         base = comun.get(ing["clave"])
