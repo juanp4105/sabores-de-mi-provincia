@@ -41,7 +41,7 @@ La terminal mostrará una dirección parecida a `http://192.168.x.x:8080`; escr�
 | `index.html` | Portada |
 | `recetas.html` | Catálogo de recetas agrupado por cantón |
 | `acerca.html` | Propósito del proyecto y vínculo con el trabajo de titulación |
-| `recomendador.html` | Página «Próximamente» (se construye en una etapa posterior) |
+| `recomendador.html` | Recomendador basado en contenido: sugiere hasta 3 recetas según ingredientes, cantón, ocasión, tiempo y nivel, y explica por qué |
 | `assets/css/styles.css` | Colores, tipografía y estilos |
 | `assets/js/` | Código que arma las páginas a partir de los datos y cambia el idioma |
 | `data/` | Recetas, cantones, contornos del mapa (OpenStreetMap), establecimientos y textos de la interfaz (JSON) |
@@ -56,6 +56,8 @@ La terminal mostrará una dirección parecida a `http://192.168.x.x:8080`; escr�
 python herramientas/verificar-datos.py
 python herramientas/contraste.py
 ```
+
+Pruebas del recomendador: con el servidor local abierto, en la consola del navegador ejecute `(await import('/herramientas/probar-recomendador.js')).default()`.
 
 La primera revisa que los datos cumplan el esquema; la segunda calcula los contrastes de color (WCAG 2.2 AA).
 

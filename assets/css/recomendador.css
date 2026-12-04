@@ -1,0 +1,60 @@
+/* Página del recomendador. Usa los tokens de color y tipografía de styles.css. */
+
+.reco { padding-block: 2rem 3rem; max-width: 60rem; }
+.reco__intro { font-size: 1.1rem; max-width: 44rem; }
+
+.reco__form { display: grid; gap: 1.25rem; margin-top: 1.5rem; }
+.reco__grupo {
+  border: 1.5px solid var(--color-borde); border-radius: 14px;
+  padding: 1rem 1rem 1.25rem; margin: 0; background: var(--color-superficie);
+  display: grid; gap: .9rem; min-width: 0;
+}
+.reco__grupo legend { font-weight: 700; font-size: 1.1rem; padding-inline: .35rem; }
+
+.campo input[type="search"] {
+  font: inherit; padding: .55rem .7rem; border: 1.5px solid var(--color-borde);
+  border-radius: 10px; background: var(--color-fondo); color: var(--color-texto); width: 100%;
+}
+.campo--check { display: flex; align-items: flex-start; gap: .6rem; }
+.campo--check input, .reco__ingredientes input { width: 1.4rem; height: 1.4rem; flex: none; margin: .1rem 0 0; accent-color: var(--color-primario); }
+
+.reco__ingredientes {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+  gap: .35rem .9rem; max-height: 20rem; overflow-y: auto; padding: .25rem;
+}
+.reco__ingredientes li { display: flex; align-items: flex-start; gap: .5rem; min-height: 2.75rem; padding-block: .3rem; }
+.reco__ingredientes label { cursor: pointer; }
+
+.reco__acciones-lista { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; }
+.reco__acciones-lista p { margin: 0; }
+
+.boton--secundario {
+  background: transparent; color: var(--color-primario);
+  border: 2px solid var(--color-primario);
+}
+
+.reco__opciones { grid-template-columns: 1fr; }
+.reco__form > .boton { justify-self: start; }
+
+.reco__salida { margin-top: 2rem; }
+.reco__resultados { display: grid; gap: 1rem; margin-top: 1rem; }
+.reco__resultado {
+  display: grid; background: var(--color-superficie); border: 1.5px solid var(--color-borde);
+  border-radius: 14px; overflow: hidden;
+}
+.reco__resultado img { width: 100%; aspect-ratio: 2 / 1; object-fit: cover; display: block; }
+.reco__cuerpo { padding: 1rem 1.1rem 1.2rem; }
+.reco__nombre { margin: .2rem 0; font-size: 1.3rem; }
+.reco__puntaje { font-weight: 700; margin: .25rem 0 .5rem; }
+.reco__porque { list-style: disc; padding-left: 1.3rem; display: grid; gap: .3rem; }
+
+.reco__como { margin-top: 2.5rem; border-top: 1.5px solid var(--color-borde); padding-top: 1rem; }
+.reco__como summary { cursor: pointer; font-weight: 700; min-height: 2.75rem; display: flex; align-items: center; }
+.reco__como p { max-width: 46rem; }
+
+@media (min-width: 48rem) {
+  .reco__opciones { grid-template-columns: 1fr 1fr; }
+  .reco__opciones legend { grid-column: 1 / -1; }
+  .reco__resultado { grid-template-columns: 16rem 1fr; }
+  .reco__resultado img { height: 100%; aspect-ratio: auto; }
+}

@@ -6,6 +6,7 @@ const MODULOS = {
   inicio: './portada.js',
   recetas: './catalogo.js',
   receta: './receta.js',
+  recomendador: './recomendador.js',
 };
 
 async function arrancar() {
