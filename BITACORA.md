@@ -98,7 +98,8 @@ Registro de sesiones de trabajo con Claude Code. Sirve como declaración del uso
 
 ### 2026-11-11 (cambios del día, parte 2)
 - Paltas: el plato típico pasa a ser **Yuca con salsa de maní** (antes «Miel con quesillo»); fuente por confirmar. La portada la destaca en lugar de la miel.
-- Se quitó de las tarjetas la etiqueta de tipo de plato (desayuno, plato fuerte, postre, entrada, bebida, sopa). El dato sigue en ecetas.json para el recomendador de la etapa 3.
+- Se quitó de las tarjetas la etiqueta de tipo de plato (desayuno, plato fuerte, postre, entrada, bebida, sopa). El dato sigue en 
+ecetas.json para el recomendador de la etapa 3.
 - Se subieron 9 fotos más (yuca con salsa de maní, tamal de guineo, ceviche de carne, humitas, longaniza, cuy, seco de gallina, chivo al hueco, hornado): 20 de 20 recetas ya tienen foto. **Pendiente:** declarar autor/origen/licencia de las fotos y confirmar con validadores las recetas.
 
 
@@ -139,6 +140,6 @@ Registro de sesiones de trabajo con Claude Code. Sirve como declaración del uso
 ### 2026-12-04 (recomendador de recetas, etapa 3)
 - *Lo que pidió la autora:* construir el recomendador.
 - *Lo que hizo Claude Code:* recomendador basado en contenido en el navegador (`recomendador.html`, `assets/js/recomendar.js` para el cálculo y `assets/js/recomendador.js` para la pantalla). La persona marca ingredientes (con buscador y la opción «Tengo lo básico de cocina») y, si quiere, cantón, ocasión, tiempo y nivel. Puntaje = 0,75 × cobertura de ingredientes (un sustituto vale 0,6) + 0,15 si coincide el cantón + 0,10 si coincide la ocasión; tiempo y nivel descartan; muestra las 3 mejores, o las más cercanas si ninguna llega a 0,3. Cada resultado explica cuántos ingredientes tiene, qué le falta, qué puede reemplazar y si coincide cantón u ocasión. Preferencias guardadas solo en el dispositivo. Sección «¿Cómo funciona?» que aclara que no es IA generativa (fase 2).
-- *Decisión de Claude Code a confirmar con la autora:* la casilla «Tengo lo básico de cocina» (sal, agua, aceite, ajo, cebollas, comino, pimienta, achiote), marcada por defecto, para no obligar a marcar la despensa; sube el puntaje de todas las recetas por igual.
+- *Decisión confirmada por la autora (4-dic):* la casilla «Tengo lo básico de cocina» (sal, agua, aceite, ajo, cebollas, comino, pimienta, achiote), marcada por defecto, para no obligar a marcar la despensa; sube el puntaje de todas las recetas por igual.
 - *Verificación:* 7 pruebas del cálculo (`herramientas/probar-recomendador.js`, en el navegador porque no hay Node.js) sin fallas; auditorías de estructura y contraste sin fallos en claro y oscuro; 360 px sin desborde; foco al título de resultados y anuncio para lectores de pantalla; español e inglés.
 - *Pendientes:* los sustitutos cargados en las recetas aún no tienen clave, así que todavía no suman puntaje (sí se ven en la ficha); «Guineos fritos con huevo» no participa hasta tener ingredientes. Recetas similares en la ficha y asistente guiado: siguientes pasos.
