@@ -145,3 +145,6 @@ ecetas.json para el recomendador de la etapa 3.
 - *Pendientes:* los sustitutos cargados en las recetas aún no tienen clave, así que todavía no suman puntaje (sí se ven en la ficha); «Guineos fritos con huevo» no participa hasta tener ingredientes. Recetas similares en la ficha y asistente guiado: siguientes pasos.
 
 - Tamal lojano: se comparó la versión de la autora con la cargada; ingredientes, cantidades y pasos ya coincidían (el sitio muestra el «detalle» de cada ingrediente, con su misma redacción). Único cambio: vuelve a marcarse «Contenido de ejemplo». La fuente Vizhco y Sacta (2022), que no venía en su versión, se quitó por decisión de la autora (4-dic).
+
+- Fuentes en la ficha (decisión de la autora, 4-dic): en pantalla cada fuente se muestra solo como «Autor (año)»; los acompañamientos y consejos se muestran sin las citas entre paréntesis. La referencia APA completa sigue guardada en `data/recetas.json` para el informe. Aplica a las 20 recetas.
+- Repe lojano: se comparó la versión de la autora con la cargada; ya coincidía. Único cambio: vuelve a marcarse «Contenido de ejemplo». Nueva herramienta `herramientas/cargar-receta.py` para cargar las próximas recetas de la autora (muestra qué cambia antes de guardar y conserva el nombre común de cada ingrediente).

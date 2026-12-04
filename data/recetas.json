@@ -343,7 +343,7 @@
       "establecimientos": [
         "ejemplo-1"
       ],
-      "contenido_ejemplo": false,
+      "contenido_ejemplo": true,
       "traduccion_revisada": false,
       "acompanamientos": {
         "es": "Aguacate, quesillo o queso fresco y ají.",

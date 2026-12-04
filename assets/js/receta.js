@@ -35,6 +35,29 @@ function elemento(x) {
   return enIdioma(x.texto || x.nombre || x);
 }
 
+// ---------- Citas en pantalla (los datos guardan la referencia APA completa) ----------
+// Quita citas entre paréntesis como «(Pujol, 2011)» o «(Pujol, 2011; Manzaba, 2026)».
+// Solo las que terminan en un año o «s. f.», para no tocar paréntesis como «(para servir)».
+export function sinCitas(texto) {
+  return (texto || '')
+    .replace(/\s*\([^()]*?\b(?:\d{4}[a-z]?|s\.\s?f\.)\)/g, '')
+    .replace(/\s+([.,;:])/g, '$1')
+    .trim();
+}
+
+// «Martínez, J. (2026). Título…» → «Martínez (2026)»; «Vizhco Vizhco, E. M., y Sacta Caguana, A. D. (2022)…»
+// → «Vizhco Vizhco y Sacta Caguana (2022)»; organizaciones sin coma quedan completas.
+export function citaCorta(referencia) {
+  const m = (referencia || '').match(/^(.+?)\s*\((\d{4}|s\.\s?f\.)[^)]*\)/);
+  if (!m) return referencia;
+  const autores = m[1].replace(/\.$/, '')
+    .split(/,?\s+(?:y|&)\s+/)
+    .map((a) => (/,/.test(a) ? a.split(',')[0] : a).trim())
+    .filter(Boolean);
+  const lista = autores.length > 2 ? `${autores[0]} et al.` : autores.join(' y ');
+  return `${lista} (${m[2]})`;
+}
+
 // ---------- Medidas legibles: «2 tazas de agua», «sal, al gusto» ----------
 const FRACCIONES = { 0.25: '¼', 0.5: '½', 0.75: '¾', 1.5: '1 ½', 2.5: '2 ½' };
 const UNIDADES = {
@@ -192,12 +215,12 @@ export function renderizar() {
         : pendiente('ficha.pasos.vacio'),
       pasos.length > 0 && idiomaActual() === 'en' && !receta.traduccion_revisada ? h('p', { class: 'nota-suave' }, t('ficha.sintraduccion')) : null),
     (enIdioma(receta.acompanamientos) || (receta.consejos || []).length) && seccion('consejos',
-      enIdioma(receta.acompanamientos) && h('p', {}, h('strong', {}, `${t('ficha.acompanamientos')}: `), enIdioma(receta.acompanamientos)),
-      (receta.consejos || []).length ? h('ul', {}, receta.consejos.map((c) => h('li', {}, enIdioma(c)))) : null),
+      enIdioma(receta.acompanamientos) && h('p', {}, h('strong', {}, `${t('ficha.acompanamientos')}: `), sinCitas(enIdioma(receta.acompanamientos))),
+      (receta.consejos || []).length ? h('ul', {}, receta.consejos.map((c) => h('li', {}, sinCitas(enIdioma(c))))) : null),
     enIdioma(receta.historia) && seccion('historia', h('p', {}, enIdioma(receta.historia))),
     seccion('fuente',
       fuentes.length
-        ? h('ul', { class: 'fuentes' }, fuentes.map((f) => h('li', {}, f.referencia_apa)))
+        ? h('ul', { class: 'fuentes' }, fuentes.map((f) => h('li', {}, citaCorta(f.referencia_apa))))
         : pendiente('ficha.fuente.vacio'),
       h('p', { class: 'nota-suave' },
         val.estado === 'validada' ? `${t('insignia.validada')}: ${[val.revisor, val.rol].filter(Boolean).join(', ')}` : t('ficha.validacion.pendiente'))),
