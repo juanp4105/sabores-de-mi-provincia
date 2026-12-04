@@ -150,3 +150,4 @@ ecetas.json para el recomendador de la etapa 3.
 - Repe lojano: se comparó la versión de la autora con la cargada; ya coincidía. Único cambio: vuelve a marcarse «Contenido de ejemplo». Nueva herramienta `herramientas/cargar-receta.py` para cargar las próximas recetas de la autora (muestra qué cambia antes de guardar y conserva el nombre común de cada ingrediente).
 - A pedido de la autora (4-dic), también los sustitutos y la historia se muestran sin citas entre paréntesis; las citas quedan solo en la sección «Fuente» (Autor, año) y completas en los datos.
 - Gallina cuyada: la versión de la autora ya coincidía con la cargada. Cambios: vuelve a marcarse «Contenido de ejemplo» y se quitó la fuente Lima Campoverde (2017), que no venía en su versión, por decisión de la autora (4-dic).
+- Fritada lojana: la versión de la autora ya coincidía con la cargada. Único cambio: vuelve a marcarse «Contenido de ejemplo» (4-dic).
