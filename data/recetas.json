@@ -889,10 +889,6 @@
         {
           "tipo": "web",
           "referencia_apa": "Loja Ecuador. (s. f.). Los 3 mejores lugares para comer cuy y gallina cuyada en Loja 2025. https://lojaecuador.com.ec/los-3-mejores-lugares-para-comer-cuy-y-gallina-cuyada-en-loja-2025/"
-        },
-        {
-          "tipo": "atribucion",
-          "referencia_apa": "Lima Campoverde, L. A. (2017). Estudio gastronómico del cantón Loja, recopilación de recetas tradicionales y ruta gastronómica [Trabajo de titulación, Universidad Internacional del Ecuador]. https://repositorio.uide.edu.ec/handle/37000/1896"
         }
       ],
       "portador": {
@@ -909,7 +905,7 @@
       "establecimientos": [
         "ejemplo-1"
       ],
-      "contenido_ejemplo": false,
+      "contenido_ejemplo": true,
       "traduccion_revisada": false,
       "acompanamientos": {
         "es": "Papas (papa chola) en refrito, arroz, ensalada y ají (Mikhuna Raymi, 2019; Recetas de Comida Ecuatoriana, 2025).",
