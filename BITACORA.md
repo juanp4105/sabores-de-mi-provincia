@@ -172,3 +172,4 @@ ecetas.json para el recomendador de la etapa 3.
 - Cuy asado con papas: la versión de la autora ya coincidía con la cargada. Se quitó de los datos la fuente La Hora (s. f.), que no venía en su versión, por decisión de la autora (7-dic).
 - Hornado de gallina criolla: la versión de la autora ya coincidía con la cargada; se guardó tal cual (7-dic).
 - Chivo al hueco: la versión de la autora ya coincidía con la cargada; se guardó tal cual (7-dic).
+- Guineos fritos con huevo: la autora entregó la receta (2 porciones, 5 ingredientes, 4 pasos) y se cargó con su redacción; los rangos («de 3 a 4» guineos, «de 2 a 3» huevos) se muestran tal cual, y lo opcional (cebolla, tomate o queso fresco) va en «Se acompaña con». La descripción y los alérgenos se derivaron de su texto. Sin fuente publicada, tiempo ni dificultad. Ya participa en el recomendador. La autora indicó que cecina, chanfaina y yuca cuadrada ya estaban cargadas (7-dic).

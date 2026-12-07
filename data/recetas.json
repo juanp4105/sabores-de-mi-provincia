@@ -1127,20 +1127,115 @@
         "desayuno"
       ],
       "descripcion": {
-        "es": "",
+        "es": "Guineo verde en rodajas o cubitos, frito hasta quedar dorado por fuera y tierno por dentro, servido con huevos fritos o revueltos.",
         "en": ""
       },
       "historia": {
         "es": "",
         "en": ""
       },
-      "porciones": 4,
+      "porciones": 2,
       "tiempo_min": null,
       "dificultad": null,
-      "ingredientes": [],
-      "pasos": [],
+      "ingredientes": [
+        {
+          "nombre": {
+            "es": "guineo verde",
+            "en": "green banana"
+          },
+          "cantidad": null,
+          "unidad": "de 3 a 4",
+          "clave": "guineo-verde",
+          "sustitutos": [],
+          "detalle": {
+            "es": "guineos verdes, pelados y cortados en rodajas o cubitos",
+            "en": "green bananas, peeled and cut into slices or cubes"
+          }
+        },
+        {
+          "nombre": {
+            "es": "huevo",
+            "en": "egg"
+          },
+          "cantidad": null,
+          "unidad": "de 2 a 3",
+          "clave": "huevo",
+          "sustitutos": [],
+          "detalle": {
+            "es": "huevos",
+            "en": "eggs"
+          }
+        },
+        {
+          "nombre": {
+            "es": "aceite",
+            "en": "oil"
+          },
+          "cantidad": null,
+          "unidad": "para freír",
+          "clave": "aceite",
+          "sustitutos": [],
+          "detalle": {
+            "es": "aceite o mantequilla",
+            "en": "oil or butter"
+          }
+        },
+        {
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "cantidad": null,
+          "unidad": "al gusto",
+          "clave": "sal",
+          "sustitutos": []
+        },
+        {
+          "nombre": {
+            "es": "pimienta",
+            "en": "pepper"
+          },
+          "cantidad": null,
+          "unidad": "al gusto",
+          "clave": "pimienta",
+          "sustitutos": []
+        }
+      ],
+      "pasos": [
+        {
+          "texto": {
+            "es": "Pela y corta: pela los guineos verdes (puedes hacerlo bajo agua fría para evitar que manche o pegue) y córtalos en rodajas o cubitos.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Fríe los guineos: calienta un poco de aceite o mantequilla a fuego medio. Agrega los guineos, sazona con sal y fríe hasta que estén tiernos por dentro y dorados por fuera. Retíralos sobre papel absorbente.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Prepara los huevos: en el mismo sartén o en otro aparte, fríe los huevos al gusto (estrellados o revueltos) con una pizca de sal y pimienta.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        },
+        {
+          "texto": {
+            "es": "Sirve: coloca los guineos fritos en el plato y acompáñalos con los huevos calientes y, si quieres, con queso o un poco de refrito de cebolla y tomate.",
+            "en": ""
+          },
+          "temporizador_seg": null
+        }
+      ],
       "consejos": [],
-      "alergenos": [],
+      "alergenos": [
+        "huevo",
+        "lácteos (si se usa mantequilla o queso)"
+      ],
       "imagen": {
         "src": "assets/img/recetas/guineos-fritos-con-huevo.webp",
         "alt": {
@@ -1172,7 +1267,11 @@
         "ejemplo-3"
       ],
       "contenido_ejemplo": true,
-      "traduccion_revisada": false
+      "traduccion_revisada": false,
+      "acompanamientos": {
+        "es": "Cebolla, tomate o queso fresco (opcional).",
+        "en": ""
+      }
     },
     {
       "id": "madre-olla",
