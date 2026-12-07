@@ -1,4 +1,4 @@
-// Ficha de receta (receta.html?id=...): foto, estado, ingredientes, preparación, fuente,
+// Ficha de receta (receta.html?id=...): foto, estado, ingredientes, preparación,
 // «Dónde probar este plato» (establecimientos de ejemplo) y opiniones de quienes la prepararon.
 // Las opiniones se guardan solo en este dispositivo (sin cuentas ni datos personales).
 
@@ -189,8 +189,6 @@ export function renderizar() {
 
   const ingr = receta.ingredientes || [];
   const pasos = receta.pasos || [];
-  const fuentes = (receta.fuentes || []).filter((f) => f.referencia_apa); // «por confirmar» sin texto no se lista
-  const val = receta.validacion || {};
 
   // Los bloques opcionales que no aplican quedan en false y se descartan.
   cont.replaceChildren(...[
@@ -217,11 +215,6 @@ export function renderizar() {
       enIdioma(receta.acompanamientos) && h('p', {}, h('strong', {}, `${t('ficha.acompanamientos')}: `), sinCitas(enIdioma(receta.acompanamientos))),
       (receta.consejos || []).length ? h('ul', {}, receta.consejos.map((c) => h('li', {}, sinCitas(enIdioma(c))))) : null),
     enIdioma(receta.historia) && seccion('historia', h('p', {}, sinCitas(enIdioma(receta.historia)))),
-    seccion('fuente',
-      fuentes.length
-        ? h('ul', { class: 'fuentes' }, fuentes.map((f) => h('li', {}, citaCorta(f.referencia_apa))))
-        : pendiente('ficha.fuente.vacio'),
-      val.estado === 'validada' ? h('p', { class: 'nota-suave' }, `${t('insignia.validada')}: ${[val.revisor, val.rol].filter(Boolean).join(', ')}`) : null),
     bloqueEstablecimientos(),
     bloqueOpiniones()].filter(Boolean));
 }
