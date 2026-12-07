@@ -161,3 +161,4 @@ ecetas.json para el recomendador de la etapa 3.
 - *Verificación:* verificador de datos sin errores; auditorías de estructura y contraste sin fallos (mínimo 5,18:1); sin errores en la consola; 20 tarjetas con la etiqueta «Receta».
 - Página «Acerca» (a pedido de la autora): se quitó la frase de que las recetas son de ejemplo hasta su validación (ahora: «cada receta muestra sus fuentes y los establecimientos de ejemplo están rotulados como ficticios») y «El prototipo está en construcción» y «la validación» de la nota final. El recomendador ya no figura «en construcción», porque está terminado; se describe con sus criterios reales.
 - Sango con huevo frito: la versión de la autora ya coincidía con la cargada; se guardó tal cual (7-dic).
+- Ceviche de carne: la versión de la autora ya coincidía con la cargada; se guardó tal cual (7-dic).
