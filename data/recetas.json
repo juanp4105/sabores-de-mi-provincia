@@ -4239,10 +4239,6 @@
         {
           "tipo": "web",
           "referencia_apa": "Medina, I. (2023, 25 de febrero). No se pierdan estas dos exquisitas cocinas populares en Cuenca. Primicias. https://www.primicias.ec/noticias/el-chat/cocinas-populares-restaurantes-cuy-cuenca/"
-        },
-        {
-          "tipo": "atribucion",
-          "referencia_apa": "La Hora. (s.f.). La gastronomía de Saraguro una de las más apetecidas por extranjeros. https://lahora.com.ec/loja/noticia/1102311205/la-gastronomia-de-saraguro-una-de-las-mas-apetecidas-por-extranjeros-"
         }
       ],
       "portador": {
@@ -4257,7 +4253,7 @@
         "fecha": null
       },
       "establecimientos": [],
-      "contenido_ejemplo": false,
+      "contenido_ejemplo": true,
       "traduccion_revisada": false,
       "acompanamientos": {
         "es": "Papas en refrito, lechuga y salsa de maní; ají de maní aparte.",

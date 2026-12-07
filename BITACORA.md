@@ -169,3 +169,4 @@ ecetas.json para el recomendador de la etapa 3.
 - Humitas de maíz: la versión de la autora ya coincidía con la cargada; se guardó tal cual (7-dic).
 - Longaniza: la versión de la autora ya coincidía con la cargada; se guardó tal cual (7-dic).
 - Seco de gallina criolla: la versión de la autora ya coincidía con la cargada; se guardó tal cual (7-dic).
+- Cuy asado con papas: la versión de la autora ya coincidía con la cargada. Se quitó de los datos la fuente La Hora (s. f.), que no venía en su versión, por decisión de la autora (7-dic).
