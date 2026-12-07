@@ -3501,7 +3501,7 @@
         "fecha": null
       },
       "establecimientos": [],
-      "contenido_ejemplo": false,
+      "contenido_ejemplo": true,
       "traduccion_revisada": false,
       "acompanamientos": {
         "es": "Una buena taza de café (GAD Paltas, 2024).",
