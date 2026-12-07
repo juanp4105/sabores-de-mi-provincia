@@ -168,3 +168,4 @@ ecetas.json para el recomendador de la etapa 3.
 - Yuca con salsa de maní: la versión de la autora ya coincidía con la cargada; se guardó tal cual (7-dic).
 - Humitas de maíz: la versión de la autora ya coincidía con la cargada; se guardó tal cual (7-dic).
 - Longaniza: la versión de la autora ya coincidía con la cargada; se guardó tal cual (7-dic).
+- Seco de gallina criolla: la versión de la autora ya coincidía con la cargada; se guardó tal cual (7-dic).
