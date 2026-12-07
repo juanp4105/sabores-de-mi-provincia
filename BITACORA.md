@@ -185,3 +185,4 @@ ecetas.json para el recomendador de la etapa 3.
 ### 2026-12-07 (inicio: sin «Próximamente»)
 - *Lo que pidió la autora:* quitar la etiqueta «Próximamente» del recomendador en la página de inicio, porque ya funciona.
 - Se eliminó la etiqueta de `index.html` y el texto `insignia.proximamente` en español e inglés.
+- El botón del recomendador en el inicio pasa de «Saber más» a «Usar el recomendador» («Use the recommender»).
