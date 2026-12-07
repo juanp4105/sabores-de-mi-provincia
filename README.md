@@ -4,7 +4,7 @@
 
 Es el instrumento de validación del proyecto de titulación (examen complexivo) de la Maestría en Gestión Empresarial, EDES – UTPL: *Modelo de negocio digital escalable para la difusión de la gastronomía tradicional lojana*.
 
-> **Estado: prototipo en construcción (etapa 1 de 6).** Las recetas todavía no están completas ni validadas; se muestran con la insignia «Contenido de ejemplo». Los establecimientos serán ficticios y estarán rotulados como tales.
+> **Estado: prototipo en construcción (etapa 1 de 6).** Las recetas se muestran con la etiqueta «Receta» y sus fuentes. Los establecimientos serán ficticios y estarán rotulados como tales.
 
 ## Sitio publicado (GitHub Pages)
 

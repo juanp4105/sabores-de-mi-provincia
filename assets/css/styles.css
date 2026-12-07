@@ -223,7 +223,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .insignia--revision { background: var(--color-revision-fondo); color: var(--color-revision-texto); border-color: var(--color-borde); }
 .insignia--ejemplo { background: var(--color-aviso-fondo); color: var(--color-aviso-texto); border-color: var(--color-aviso-borde); }
 .insignia--imagen { background: transparent; color: var(--color-texto-suave); border: 1.5px dashed var(--color-borde); }
-.insignia--validada { background: var(--color-secundario); color: var(--color-fondo); }
+.insignia--receta, .insignia--validada { background: var(--color-secundario); color: var(--color-fondo); }
 .insignia--proximamente { background: var(--color-acento); color: var(--color-sobre-acento); }
 
 .aviso {

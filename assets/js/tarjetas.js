@@ -11,18 +11,12 @@ import { ilustracion } from './ilustraciones.js';
 export function insignias(receta) {
   const lista = [];
 
+  lista.push(h('li', { class: 'insignia insignia--receta' }, t('insignia.receta')));
+
   if (receta.validacion?.estado === 'validada') {
     const quien = [receta.validacion.revisor, receta.validacion.rol].filter(Boolean).join(', ');
     lista.push(h('li', { class: 'insignia insignia--validada' },
       quien ? `${t('insignia.validada')}: ${quien}` : t('insignia.validada')));
-  } else {
-    lista.push(h('li', { class: 'insignia insignia--revision' }, t('insignia.revision')));
-  }
-
-  if (receta.contenido_ejemplo) {
-    lista.push(h('li', { class: 'insignia insignia--ejemplo' },
-      t('insignia.ejemplo'),
-      h('span', { class: 'solo-lectores' }, t('insignia.ejemplo.extra'))));
   }
 
   if (receta.imagen?.provisional) {

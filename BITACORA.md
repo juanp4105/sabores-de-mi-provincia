@@ -152,3 +152,10 @@ ecetas.json para el recomendador de la etapa 3.
 - Gallina cuyada: la versión de la autora ya coincidía con la cargada. Cambios: vuelve a marcarse «Contenido de ejemplo» y se quitó la fuente Lima Campoverde (2017), que no venía en su versión, por decisión de la autora (4-dic).
 - Fritada lojana: la versión de la autora ya coincidía con la cargada. Único cambio: vuelve a marcarse «Contenido de ejemplo» (4-dic).
 - Madre olla: la versión de la autora ya coincidía con la cargada (los ingredientes se muestran con su misma redacción). Único cambio: vuelve a marcarse «Contenido de ejemplo» (4-dic). `cargar-receta.py` ahora conserva también el nombre de los ingredientes que solo aparecen en la receta que se carga.
+
+### 2026-12-07 (presentación de las recetas)
+- *Lo que pidió la autora:* que todas las recetas muestren la etiqueta «Receta» y quitar todo lo que hable de revisión o falta de validación, para que el prototipo se vea más armado y usable.
+- *Lo que hizo Claude Code:* las tarjetas y la ficha muestran ahora una sola etiqueta, «Receta» («Recipe» en inglés); se quitaron las insignias «En revisión» y «Contenido de ejemplo», el aviso «Esta ficha es una vista de ejemplo…», la línea «Estado: en revisión. Aún sin validación de un portador del saber.» y el aviso «Prototipo en construcción…» de la portada y el catálogo. La sección «Fuente y validación» se llama ahora «Fuente». Si en el futuro una receta se marca como validada, se mostrará además «Validada: quién».
+- Los datos no cambian: `validacion` y `contenido_ejemplo` siguen guardados en `data/recetas.json` para el informe; solo cambia lo que se ve. Se mantienen los rótulos de establecimientos ficticios.
+- Molloco: la versión de la autora ya coincidía con la cargada; se guardó tal cual.
+- *Verificación:* verificador de datos sin errores; auditorías de estructura y contraste sin fallos (mínimo 5,18:1); sin errores en la consola; 20 tarjetas con la etiqueta «Receta».

@@ -200,7 +200,6 @@ export function renderizar() {
       h('h1', {}, enIdioma(receta.nombre)),
       h('ul', { class: 'insignias', 'aria-label': t('insignias.etiqueta') }, insignias(receta))),
     receta.imagen?.src && h('img', { class: 'ficha__foto', src: receta.imagen.src, alt: enIdioma(receta.imagen.alt), width: '1536', height: '1024' }),
-    receta.contenido_ejemplo && h('div', { class: 'aviso', role: 'note' }, h('p', {}, h('strong', {}, `${t('insignia.ejemplo')}. `), t('ficha.aviso'))),
     enIdioma(receta.descripcion) && h('p', { class: 'ficha__descripcion' }, enIdioma(receta.descripcion)),
     datosRapidos(),
     seccion('ingredientes',
@@ -222,8 +221,7 @@ export function renderizar() {
       fuentes.length
         ? h('ul', { class: 'fuentes' }, fuentes.map((f) => h('li', {}, citaCorta(f.referencia_apa))))
         : pendiente('ficha.fuente.vacio'),
-      h('p', { class: 'nota-suave' },
-        val.estado === 'validada' ? `${t('insignia.validada')}: ${[val.revisor, val.rol].filter(Boolean).join(', ')}` : t('ficha.validacion.pendiente'))),
+      val.estado === 'validada' ? h('p', { class: 'nota-suave' }, `${t('insignia.validada')}: ${[val.revisor, val.rol].filter(Boolean).join(', ')}`) : null),
     bloqueEstablecimientos(),
     bloqueOpiniones()].filter(Boolean));
 }
