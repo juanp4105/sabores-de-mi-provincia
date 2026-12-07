@@ -181,3 +181,7 @@ ecetas.json para el recomendador de la etapa 3.
 - Datos en `data/ideas.json` (generado por `herramientas/ideas_datos.py`): cada ingrediente conserva el texto de la fuente y usa la misma clave que las 20 recetas; los pasos se resumen fielmente; cada idea guarda autor, lugar, medio, enlace y referencia APA.
 - Recomendador: la lista de ingredientes pasa de 63 a 82 (70 visibles con «Tengo lo básico»). Debajo de las recetas aparece «Otras ideas con lo que tiene en casa»: hasta 3 ideas con al menos 30 % de coincidencia, calculada solo por ingredientes, con lo que falta, ingredientes y preparación desplegables y el crédito con enlace a la fuente. Se quitó el aviso «Contenido en proceso de validación» de los resultados.
 - *Verificación:* ejemplo con pollo, fideo, papa, tomate, pimiento y cilantro: seco de pollo 91 %, sopa de pollo con fideo o arroz 82 %, estofado de pollo 80 %. 7 pruebas del cálculo sin fallas; auditorías de estructura y contraste sin fallos; 375 px sin desborde; español e inglés; sin errores en la consola.
+
+### 2026-12-07 (inicio: sin «Próximamente»)
+- *Lo que pidió la autora:* quitar la etiqueta «Próximamente» del recomendador en la página de inicio, porque ya funciona.
+- Se eliminó la etiqueta de `index.html` y el texto `insignia.proximamente` en español e inglés.
