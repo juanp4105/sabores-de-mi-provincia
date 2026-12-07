@@ -41,7 +41,7 @@ La terminal mostrará una dirección parecida a `http://192.168.x.x:8080`; escr�
 | `index.html` | Portada |
 | `recetas.html` | Catálogo de recetas agrupado por cantón |
 | `acerca.html` | Propósito del proyecto y vínculo con el trabajo de titulación |
-| `recomendador.html` | Recomendador basado en contenido: sugiere hasta 3 recetas según ingredientes, cantón, ocasión, tiempo y nivel, y explica por qué |
+| `recomendador.html` | Recomendador basado en contenido: sugiere hasta 3 recetas según ingredientes, cantón, ocasión, tiempo y nivel, y explica por qué; debajo, «Otras ideas con lo que tiene en casa» (`data/ideas.json`, 17 platos caseros con fuente, generados con `herramientas/ideas_datos.py`) |
 | `assets/css/styles.css` | Colores, tipografía y estilos |
 | `assets/js/` | Código que arma las páginas a partir de los datos y cambia el idioma |
 | `data/` | Recetas, cantones, contornos del mapa (OpenStreetMap), establecimientos y textos de la interfaz (JSON) |

@@ -58,3 +58,15 @@
   .reco__resultado { grid-template-columns: 16rem 1fr; }
   .reco__resultado img { height: 100%; aspect-ratio: auto; }
 }
+
+/* Otras ideas con lo que tiene en casa (sin foto, con detalle desplegable) */
+.reco__ideas { margin-top: 2rem; padding-top: 1.2rem; border-top: 1.5px solid var(--color-borde); }
+.reco__ideas > h3 { margin: 0 0 .3rem; }
+.reco__resultado.reco__idea { grid-template-columns: 1fr; }
+.reco__idea .reco__nombre { font-size: 1.2rem; }
+.reco__detalle { margin-top: .8rem; }
+.reco__detalle summary { cursor: pointer; font-weight: 700; min-height: 24px; }
+.reco__detalle h5 { margin: .9rem 0 .3rem; font-size: 1rem; }
+.reco__detalle ul { list-style: disc; padding-left: 1.3rem; }
+.reco__detalle ol { padding-left: 1.3rem; display: grid; gap: .3rem; }
+.reco__detalle a { overflow-wrap: anywhere; }

@@ -1,0 +1,2663 @@
+{
+  "version": 1,
+  "ideas": [
+    {
+      "id": "seco-de-pollo",
+      "nombre": {
+        "es": "Seco de pollo",
+        "en": "Chicken stew (seco de pollo)"
+      },
+      "ingredientes": [
+        {
+          "clave": "pollo",
+          "nombre": {
+            "es": "pollo",
+            "en": "chicken"
+          },
+          "texto": {
+            "es": "2 lb de pollo",
+            "en": ""
+          }
+        },
+        {
+          "clave": "tomate",
+          "nombre": {
+            "es": "tomate",
+            "en": "tomato"
+          },
+          "texto": {
+            "es": "4 tomates",
+            "en": ""
+          }
+        },
+        {
+          "clave": "pimiento",
+          "nombre": {
+            "es": "pimiento",
+            "en": "bell pepper"
+          },
+          "texto": {
+            "es": "2 pimientos verdes picados en cuadritos",
+            "en": ""
+          }
+        },
+        {
+          "clave": "cebolla-colorada",
+          "nombre": {
+            "es": "cebolla colorada",
+            "en": "red onion"
+          },
+          "texto": {
+            "es": "1 cebolla colorada picada en cuadritos",
+            "en": ""
+          }
+        },
+        {
+          "clave": "ajo",
+          "nombre": {
+            "es": "ajo",
+            "en": "garlic"
+          },
+          "texto": {
+            "es": "3 dientes de ajo picados",
+            "en": ""
+          }
+        },
+        {
+          "clave": "cilantro",
+          "nombre": {
+            "es": "cilantro",
+            "en": "cilantro"
+          },
+          "texto": {
+            "es": "2 ramitas de culantro",
+            "en": ""
+          }
+        },
+        {
+          "clave": "agua",
+          "nombre": {
+            "es": "agua",
+            "en": "water"
+          },
+          "texto": {
+            "es": "½ litro de agua",
+            "en": ""
+          }
+        },
+        {
+          "clave": "manteca-de-cerdo",
+          "nombre": {
+            "es": "manteca de cerdo",
+            "en": "pork lard"
+          },
+          "texto": {
+            "es": "2 cucharadas de manteca de chancho",
+            "en": ""
+          }
+        },
+        {
+          "clave": "sal",
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "texto": {
+            "es": "1 cucharada de sal",
+            "en": ""
+          }
+        },
+        {
+          "clave": "comino",
+          "nombre": {
+            "es": "comino",
+            "en": "cumin"
+          },
+          "texto": {
+            "es": "1 cucharada de comino",
+            "en": ""
+          }
+        },
+        {
+          "clave": "achiote",
+          "nombre": {
+            "es": "achiote",
+            "en": "achiote"
+          },
+          "texto": {
+            "es": "1 cucharada de achiote",
+            "en": ""
+          }
+        }
+      ],
+      "pasos": [
+        {
+          "es": "Hacer un refrito en una olla con manteca de chancho, ajo, cebolla, pimiento, sal y comino.",
+          "en": ""
+        },
+        {
+          "es": "Dorar las presas de pollo, retirarlas y reservar.",
+          "en": ""
+        },
+        {
+          "es": "Agregar el agua, dejar hervir, incorporar las presas y revolver.",
+          "en": ""
+        },
+        {
+          "es": "Cocinar 30 minutos.",
+          "en": ""
+        },
+        {
+          "es": "Agregar el culantro picado y cocinar a fuego alto 5 minutos.",
+          "en": ""
+        }
+      ],
+      "acompanamientos": {
+        "es": "Arroz, yuca o plátano cocido y ensalada.",
+        "en": ""
+      },
+      "fuente": {
+        "autor": "Johana Eudalia Flores Castillo",
+        "lugar": "Loja",
+        "medio": "Orígenes Ecuador",
+        "url": "https://origenesecuador.com/seco-de-pollo-2/",
+        "apa": "Flores Castillo, J. E. (s. f.). Seco de pollo [Receta]. Orígenes Ecuador. https://origenesecuador.com/seco-de-pollo-2/"
+      }
+    },
+    {
+      "id": "sopa-de-fideo",
+      "nombre": {
+        "es": "Sopa de fideo con quesillo",
+        "en": "Noodle soup with quesillo"
+      },
+      "ingredientes": [
+        {
+          "clave": "papa",
+          "nombre": {
+            "es": "papa",
+            "en": "potato"
+          },
+          "texto": {
+            "es": "1 lb de papa",
+            "en": ""
+          }
+        },
+        {
+          "clave": "fideo",
+          "nombre": {
+            "es": "fideo",
+            "en": "noodles"
+          },
+          "texto": {
+            "es": "½ libra de fideo",
+            "en": ""
+          }
+        },
+        {
+          "clave": "agua",
+          "nombre": {
+            "es": "agua",
+            "en": "water"
+          },
+          "texto": {
+            "es": "2 litros de agua",
+            "en": ""
+          }
+        },
+        {
+          "clave": "cebolla-blanca",
+          "nombre": {
+            "es": "cebolla blanca",
+            "en": "white onion"
+          },
+          "texto": {
+            "es": "1 taza de cebolla picada",
+            "en": ""
+          }
+        },
+        {
+          "clave": "cilantro",
+          "nombre": {
+            "es": "cilantro",
+            "en": "cilantro"
+          },
+          "texto": {
+            "es": "culantro picado",
+            "en": ""
+          }
+        },
+        {
+          "clave": "quesillo",
+          "nombre": {
+            "es": "quesillo",
+            "en": "quesillo (fresh cheese)"
+          },
+          "texto": {
+            "es": "½ de quesillo",
+            "en": ""
+          }
+        },
+        {
+          "clave": "leche",
+          "nombre": {
+            "es": "leche",
+            "en": "milk"
+          },
+          "texto": {
+            "es": "1 litro de leche",
+            "en": ""
+          }
+        },
+        {
+          "clave": "aceite",
+          "nombre": {
+            "es": "aceite",
+            "en": "oil"
+          },
+          "texto": {
+            "es": "2 cucharadas de aceite",
+            "en": ""
+          }
+        },
+        {
+          "clave": "comino",
+          "nombre": {
+            "es": "comino",
+            "en": "cumin"
+          },
+          "texto": {
+            "es": "½ cucharada de comino",
+            "en": ""
+          }
+        },
+        {
+          "clave": "sal",
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "texto": {
+            "es": "1 cucharada de sal",
+            "en": ""
+          }
+        }
+      ],
+      "pasos": [
+        {
+          "es": "Pelar la papa y cortarla en cuadros pequeños.",
+          "en": ""
+        },
+        {
+          "es": "Sofreír la cebolla con aceite, sal y comino; agregar la papa y el agua, y cocinar 15 minutos.",
+          "en": ""
+        },
+        {
+          "es": "Freír el fideo en aceite hasta que se dore.",
+          "en": ""
+        },
+        {
+          "es": "Agregar el fideo a la olla y cocinar 10 minutos más.",
+          "en": ""
+        },
+        {
+          "es": "Incorporar la leche y el quesillo y, al final, el culantro picado.",
+          "en": ""
+        }
+      ],
+      "acompanamientos": {
+        "es": "",
+        "en": ""
+      },
+      "fuente": {
+        "autor": "María Herrera",
+        "lugar": "Loja",
+        "medio": "Orígenes Ecuador",
+        "url": "https://origenesecuador.com/caldo-de-gallina-criolla-17/",
+        "apa": "Herrera, M. (s. f.). Sopa de fideo [Receta]. Orígenes Ecuador. https://origenesecuador.com/caldo-de-gallina-criolla-17/"
+      }
+    },
+    {
+      "id": "sopa-de-pollo-criollo",
+      "nombre": {
+        "es": "Sopa de pollo con fideo o arroz",
+        "en": "Chicken soup with noodles or rice"
+      },
+      "ingredientes": [
+        {
+          "clave": "zanahoria",
+          "nombre": {
+            "es": "zanahoria",
+            "en": "carrot"
+          },
+          "texto": {
+            "es": "1 zanahoria",
+            "en": ""
+          }
+        },
+        {
+          "clave": "pollo",
+          "nombre": {
+            "es": "pollo",
+            "en": "chicken"
+          },
+          "texto": {
+            "es": "3 libras de pollo criollo",
+            "en": ""
+          }
+        },
+        {
+          "clave": "cebolla-colorada",
+          "nombre": {
+            "es": "cebolla colorada",
+            "en": "red onion"
+          },
+          "texto": {
+            "es": "1 cebolla colorada",
+            "en": ""
+          }
+        },
+        {
+          "clave": "pimiento",
+          "nombre": {
+            "es": "pimiento",
+            "en": "bell pepper"
+          },
+          "texto": {
+            "es": "1 pimiento",
+            "en": ""
+          }
+        },
+        {
+          "clave": "ajo",
+          "nombre": {
+            "es": "ajo",
+            "en": "garlic"
+          },
+          "texto": {
+            "es": "2 cabezas de ajo",
+            "en": ""
+          }
+        },
+        {
+          "clave": "papa",
+          "nombre": {
+            "es": "papa",
+            "en": "potato"
+          },
+          "texto": {
+            "es": "1 papa",
+            "en": ""
+          }
+        },
+        {
+          "clave": "platano-verde",
+          "nombre": {
+            "es": "plátano verde",
+            "en": "green plantain"
+          },
+          "texto": {
+            "es": "1 verde",
+            "en": ""
+          }
+        },
+        {
+          "clave": "fideo",
+          "nombre": {
+            "es": "fideo",
+            "en": "noodles"
+          },
+          "texto": {
+            "es": "¼ de fideos o 1 taza de arroz",
+            "en": ""
+          }
+        },
+        {
+          "clave": "cilantro",
+          "nombre": {
+            "es": "cilantro",
+            "en": "cilantro"
+          },
+          "texto": {
+            "es": "1 ramita de hierbita",
+            "en": ""
+          }
+        },
+        {
+          "clave": "agua",
+          "nombre": {
+            "es": "agua",
+            "en": "water"
+          },
+          "texto": {
+            "es": "agua",
+            "en": ""
+          }
+        },
+        {
+          "clave": "sal",
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "texto": {
+            "es": "sal al gusto",
+            "en": ""
+          }
+        }
+      ],
+      "pasos": [
+        {
+          "es": "Poner a hervir el agua; pelar la zanahoria, la papa y el verde.",
+          "en": ""
+        },
+        {
+          "es": "Picar la zanahoria con la cebolla colorada y agregarlas al agua hirviendo con el pollo.",
+          "en": ""
+        },
+        {
+          "es": "Agregar el ajo, el verde picado y la papa; hervir unos 10 minutos.",
+          "en": ""
+        },
+        {
+          "es": "Agregar el fideo o el arroz y, al final, la hierbita picada y sal al gusto.",
+          "en": ""
+        }
+      ],
+      "acompanamientos": {
+        "es": "",
+        "en": ""
+      },
+      "fuente": {
+        "autor": "Kerlly José Quimí y Keyra José Quimí",
+        "lugar": "Comuna Sacachún (Santa Elena)",
+        "medio": "Orígenes Ecuador",
+        "url": "https://origenesecuador.com/sopa-de-pollo-criollo/",
+        "apa": "José Quimí, K. y José Quimí, K. (s. f.). Sopa de pollo criollo [Receta]. Orígenes Ecuador. https://origenesecuador.com/sopa-de-pollo-criollo/"
+      }
+    },
+    {
+      "id": "locro-de-papa",
+      "nombre": {
+        "es": "Locro de papa",
+        "en": "Potato soup (locro de papa)"
+      },
+      "ingredientes": [
+        {
+          "clave": "papa",
+          "nombre": {
+            "es": "papa",
+            "en": "potato"
+          },
+          "texto": {
+            "es": "2 libras de papa",
+            "en": ""
+          }
+        },
+        {
+          "clave": "cebolla-blanca",
+          "nombre": {
+            "es": "cebolla blanca",
+            "en": "white onion"
+          },
+          "texto": {
+            "es": "1 cebolla blanca",
+            "en": ""
+          }
+        },
+        {
+          "clave": "cebolla-colorada",
+          "nombre": {
+            "es": "cebolla colorada",
+            "en": "red onion"
+          },
+          "texto": {
+            "es": "1 cebolla colorada",
+            "en": ""
+          }
+        },
+        {
+          "clave": "ajo",
+          "nombre": {
+            "es": "ajo",
+            "en": "garlic"
+          },
+          "texto": {
+            "es": "2 dientes de ajo",
+            "en": ""
+          }
+        },
+        {
+          "clave": "comino",
+          "nombre": {
+            "es": "comino",
+            "en": "cumin"
+          },
+          "texto": {
+            "es": "½ cucharada de comino",
+            "en": ""
+          }
+        },
+        {
+          "clave": "achiote",
+          "nombre": {
+            "es": "achiote",
+            "en": "achiote"
+          },
+          "texto": {
+            "es": "1 cucharada de achiote",
+            "en": ""
+          }
+        },
+        {
+          "clave": "manteca-de-cerdo",
+          "nombre": {
+            "es": "manteca de cerdo",
+            "en": "pork lard"
+          },
+          "texto": {
+            "es": "1 cucharadita de manteca de cerdo",
+            "en": ""
+          }
+        },
+        {
+          "clave": "agua",
+          "nombre": {
+            "es": "agua",
+            "en": "water"
+          },
+          "texto": {
+            "es": "1 litro de agua",
+            "en": ""
+          }
+        },
+        {
+          "clave": "leche",
+          "nombre": {
+            "es": "leche",
+            "en": "milk"
+          },
+          "texto": {
+            "es": "1 litro de leche",
+            "en": ""
+          }
+        },
+        {
+          "clave": "crema-de-leche",
+          "nombre": {
+            "es": "crema de leche",
+            "en": "cream"
+          },
+          "texto": {
+            "es": "½ litro de crema de leche",
+            "en": ""
+          }
+        },
+        {
+          "clave": "mantequilla",
+          "nombre": {
+            "es": "mantequilla",
+            "en": "butter"
+          },
+          "texto": {
+            "es": "1 cucharadita de mantequilla",
+            "en": ""
+          }
+        },
+        {
+          "clave": "sal",
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "texto": {
+            "es": "sal al gusto",
+            "en": ""
+          }
+        }
+      ],
+      "pasos": [
+        {
+          "es": "Pelar las papas y cortarlas en cubitos; picar las cebollas.",
+          "en": ""
+        },
+        {
+          "es": "Calentar el achiote, la mantequilla y la manteca y sofreír las cebollas, el ajo y el comino.",
+          "en": ""
+        },
+        {
+          "es": "Incorporar las papas y agua hasta el ras de la papa; hervir hasta que se ablanden.",
+          "en": ""
+        },
+        {
+          "es": "Incorporar la leche, la sal y la crema de leche.",
+          "en": ""
+        }
+      ],
+      "acompanamientos": {
+        "es": "Aguacate, queso y ají.",
+        "en": ""
+      },
+      "fuente": {
+        "autor": "Consuelo Almeida",
+        "lugar": "Tambillo (Pichincha)",
+        "medio": "Orígenes Ecuador",
+        "url": "https://origenesecuador.com/locro-de-papa-tambillo/",
+        "apa": "Almeida, C. (s. f.). Locro de papa – Tambillo [Receta]. Orígenes Ecuador. https://origenesecuador.com/locro-de-papa-tambillo/"
+      }
+    },
+    {
+      "id": "llapingachos",
+      "nombre": {
+        "es": "Llapingachos (tortillas de papa)",
+        "en": "Potato patties (llapingachos)"
+      },
+      "ingredientes": [
+        {
+          "clave": "papa",
+          "nombre": {
+            "es": "papa",
+            "en": "potato"
+          },
+          "texto": {
+            "es": "2 lb de papa",
+            "en": ""
+          }
+        },
+        {
+          "clave": "huevo",
+          "nombre": {
+            "es": "huevo",
+            "en": "egg"
+          },
+          "texto": {
+            "es": "1 huevo",
+            "en": ""
+          }
+        },
+        {
+          "clave": "chorizo",
+          "nombre": {
+            "es": "chorizo",
+            "en": "chorizo"
+          },
+          "texto": {
+            "es": "5 chorizos",
+            "en": ""
+          }
+        },
+        {
+          "clave": "aguacate",
+          "nombre": {
+            "es": "aguacate",
+            "en": "avocado"
+          },
+          "texto": {
+            "es": "1 aguacate",
+            "en": ""
+          }
+        },
+        {
+          "clave": "ajo",
+          "nombre": {
+            "es": "ajo",
+            "en": "garlic"
+          },
+          "texto": {
+            "es": "3 dientes de ajo",
+            "en": ""
+          }
+        },
+        {
+          "clave": "lechuga",
+          "nombre": {
+            "es": "lechuga",
+            "en": "lettuce"
+          },
+          "texto": {
+            "es": "½ lechuga",
+            "en": ""
+          }
+        },
+        {
+          "clave": "cebolla-colorada",
+          "nombre": {
+            "es": "cebolla colorada",
+            "en": "red onion"
+          },
+          "texto": {
+            "es": "2 cebollas coloradas",
+            "en": ""
+          }
+        },
+        {
+          "clave": "tomate",
+          "nombre": {
+            "es": "tomate",
+            "en": "tomato"
+          },
+          "texto": {
+            "es": "2 tomates",
+            "en": ""
+          }
+        },
+        {
+          "clave": "cilantro",
+          "nombre": {
+            "es": "cilantro",
+            "en": "cilantro"
+          },
+          "texto": {
+            "es": "2 ramas de cilantro",
+            "en": ""
+          }
+        },
+        {
+          "clave": "limon",
+          "nombre": {
+            "es": "limón",
+            "en": "lime"
+          },
+          "texto": {
+            "es": "2 limones",
+            "en": ""
+          }
+        },
+        {
+          "clave": "sal",
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "texto": {
+            "es": "1 cucharada de sal",
+            "en": ""
+          }
+        },
+        {
+          "clave": "pimienta",
+          "nombre": {
+            "es": "pimienta",
+            "en": "pepper"
+          },
+          "texto": {
+            "es": "1 cucharada de pimienta",
+            "en": ""
+          }
+        }
+      ],
+      "pasos": [
+        {
+          "es": "Pelar las papas y cocinarlas en agua con sal.",
+          "en": ""
+        },
+        {
+          "es": "Hacer un puré, agregar el huevo, la sal y la pimienta hasta que no tenga grumos; formar tortillas y freírlas.",
+          "en": ""
+        },
+        {
+          "es": "Dorar el chorizo y freír los huevos.",
+          "en": ""
+        },
+        {
+          "es": "Preparar una salsa de tomate, cebolla y cilantro, sazonada con sal y pimienta.",
+          "en": ""
+        }
+      ],
+      "acompanamientos": {
+        "es": "Chorizo, huevo frito, aguacate y lechuga.",
+        "en": ""
+      },
+      "fuente": {
+        "autor": "Fernando Rodríguez",
+        "lugar": "Ambato (Tungurahua)",
+        "medio": "Orígenes Ecuador",
+        "url": "https://origenesecuador.com/llapingachos/",
+        "apa": "Rodríguez, F. (s. f.). Llapingachos [Receta]. Orígenes Ecuador. https://origenesecuador.com/llapingachos/"
+      }
+    },
+    {
+      "id": "estofado-de-pollo",
+      "nombre": {
+        "es": "Estofado de pollo",
+        "en": "Chicken stew (estofado)"
+      },
+      "ingredientes": [
+        {
+          "clave": "ajo",
+          "nombre": {
+            "es": "ajo",
+            "en": "garlic"
+          },
+          "texto": {
+            "es": "½ de ajo",
+            "en": ""
+          }
+        },
+        {
+          "clave": "cebolla-colorada",
+          "nombre": {
+            "es": "cebolla colorada",
+            "en": "red onion"
+          },
+          "texto": {
+            "es": "2 cebollas paiteñas",
+            "en": ""
+          }
+        },
+        {
+          "clave": "tomate",
+          "nombre": {
+            "es": "tomate",
+            "en": "tomato"
+          },
+          "texto": {
+            "es": "3 tomates riñón",
+            "en": ""
+          }
+        },
+        {
+          "clave": "pepa-de-zambo",
+          "nombre": {
+            "es": "pepa de zambo",
+            "en": "squash seeds"
+          },
+          "texto": {
+            "es": "¼ de pepa de zambo",
+            "en": ""
+          }
+        },
+        {
+          "clave": "achiote",
+          "nombre": {
+            "es": "achiote",
+            "en": "achiote"
+          },
+          "texto": {
+            "es": "1 cucharada de achiote",
+            "en": ""
+          }
+        },
+        {
+          "clave": "pimienta",
+          "nombre": {
+            "es": "pimienta",
+            "en": "pepper"
+          },
+          "texto": {
+            "es": "½ cucharada de pimienta molida",
+            "en": ""
+          }
+        },
+        {
+          "clave": "comino",
+          "nombre": {
+            "es": "comino",
+            "en": "cumin"
+          },
+          "texto": {
+            "es": "½ de comino",
+            "en": ""
+          }
+        },
+        {
+          "clave": "limon",
+          "nombre": {
+            "es": "limón",
+            "en": "lime"
+          },
+          "texto": {
+            "es": "1 limón",
+            "en": ""
+          }
+        },
+        {
+          "clave": "pollo",
+          "nombre": {
+            "es": "pollo",
+            "en": "chicken"
+          },
+          "texto": {
+            "es": "1 lb de pollo criollo",
+            "en": ""
+          }
+        },
+        {
+          "clave": "aceite",
+          "nombre": {
+            "es": "aceite",
+            "en": "oil"
+          },
+          "texto": {
+            "es": "aceite",
+            "en": ""
+          }
+        }
+      ],
+      "pasos": [
+        {
+          "es": "Refreír en aceite el achiote, el ajo, la cebolla, el tomate, el comino y la pimienta.",
+          "en": ""
+        },
+        {
+          "es": "Cocinar el pollo cerca de 1 hora; luego freír las presas en aceite hasta dorarlas.",
+          "en": ""
+        },
+        {
+          "es": "Agregar el refrito, un poco de caldo y la pepa de zambo licuada; cocinar 3 minutos más.",
+          "en": ""
+        },
+        {
+          "es": "Si se desea, agregar arveja, zanahoria amarilla picada y brócoli.",
+          "en": ""
+        }
+      ],
+      "acompanamientos": {
+        "es": "",
+        "en": ""
+      },
+      "fuente": {
+        "autor": "Cisne Beatriz de la Cruz Guandinango",
+        "lugar": "Imbabura",
+        "medio": "Orígenes Ecuador",
+        "url": "https://origenesecuador.com/estofado-de-pollo-de-campo/",
+        "apa": "de la Cruz Guandinango, C. B. (s. f.). Estofado de pollo de campo [Receta]. Orígenes Ecuador. https://origenesecuador.com/estofado-de-pollo-de-campo/"
+      }
+    },
+    {
+      "id": "patacones",
+      "nombre": {
+        "es": "Patacones",
+        "en": "Fried green plantain (patacones)"
+      },
+      "ingredientes": [
+        {
+          "clave": "platano-verde",
+          "nombre": {
+            "es": "plátano verde",
+            "en": "green plantain"
+          },
+          "texto": {
+            "es": "2 plátanos verdes",
+            "en": ""
+          }
+        },
+        {
+          "clave": "sal",
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "texto": {
+            "es": "2 cucharadas de sal",
+            "en": ""
+          }
+        },
+        {
+          "clave": "alino",
+          "nombre": {
+            "es": "aliño",
+            "en": "seasoning paste"
+          },
+          "texto": {
+            "es": "1 cucharada de aliño",
+            "en": ""
+          }
+        },
+        {
+          "clave": "aceite",
+          "nombre": {
+            "es": "aceite",
+            "en": "oil"
+          },
+          "texto": {
+            "es": "1 taza de aceite",
+            "en": ""
+          }
+        }
+      ],
+      "pasos": [
+        {
+          "es": "Pelar los plátanos y cortarlos en diagonal o rectos, 4 o 5 pedazos por plátano.",
+          "en": ""
+        },
+        {
+          "es": "Remojarlos 5 minutos en agua fría con sal y aliño, y escurrir bien.",
+          "en": ""
+        },
+        {
+          "es": "Calentar el aceite a fuego alto, poner los plátanos y bajar a fuego medio.",
+          "en": ""
+        }
+      ],
+      "acompanamientos": {
+        "es": "Huevo frito y queso rallado.",
+        "en": ""
+      },
+      "fuente": {
+        "autor": "Rosa Elena Peralta",
+        "lugar": "Loja",
+        "medio": "Orígenes Ecuador",
+        "url": "https://origenesecuador.com/patacon/",
+        "apa": "Peralta, R. E. (s. f.). Patacón [Receta]. Orígenes Ecuador. https://origenesecuador.com/patacon/"
+      }
+    },
+    {
+      "id": "tigrillo",
+      "nombre": {
+        "es": "Tigrillo",
+        "en": "Mashed plantain with egg and cheese (tigrillo)"
+      },
+      "ingredientes": [
+        {
+          "clave": "platano-verde",
+          "nombre": {
+            "es": "plátano verde",
+            "en": "green plantain"
+          },
+          "texto": {
+            "es": "6 plátanos",
+            "en": ""
+          }
+        },
+        {
+          "clave": "huevo",
+          "nombre": {
+            "es": "huevo",
+            "en": "egg"
+          },
+          "texto": {
+            "es": "4 huevos",
+            "en": ""
+          }
+        },
+        {
+          "clave": "queso-fresco",
+          "nombre": {
+            "es": "queso fresco",
+            "en": "fresh cheese"
+          },
+          "texto": {
+            "es": "1 lb de queso",
+            "en": ""
+          }
+        },
+        {
+          "clave": "cebolla-colorada",
+          "nombre": {
+            "es": "cebolla colorada",
+            "en": "red onion"
+          },
+          "texto": {
+            "es": "1 cebolla colorada picada finamente",
+            "en": ""
+          }
+        },
+        {
+          "clave": "cebolla-blanca",
+          "nombre": {
+            "es": "cebolla blanca",
+            "en": "white onion"
+          },
+          "texto": {
+            "es": "1 cebolla blanca picada finamente",
+            "en": ""
+          }
+        },
+        {
+          "clave": "ajo",
+          "nombre": {
+            "es": "ajo",
+            "en": "garlic"
+          },
+          "texto": {
+            "es": "1 cabeza de ajo picado",
+            "en": ""
+          }
+        },
+        {
+          "clave": "pimiento",
+          "nombre": {
+            "es": "pimiento",
+            "en": "bell pepper"
+          },
+          "texto": {
+            "es": "1 pimiento picado",
+            "en": ""
+          }
+        },
+        {
+          "clave": "manteca-de-cerdo",
+          "nombre": {
+            "es": "manteca de cerdo",
+            "en": "pork lard"
+          },
+          "texto": {
+            "es": "2 cucharadas de manteca de cerdo",
+            "en": ""
+          }
+        },
+        {
+          "clave": "achiote",
+          "nombre": {
+            "es": "achiote",
+            "en": "achiote"
+          },
+          "texto": {
+            "es": "2 cucharaditas de achiote",
+            "en": ""
+          }
+        },
+        {
+          "clave": "agua",
+          "nombre": {
+            "es": "agua",
+            "en": "water"
+          },
+          "texto": {
+            "es": "6 tazas de agua",
+            "en": ""
+          }
+        },
+        {
+          "clave": "sal",
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "texto": {
+            "es": "1 cucharada de sal",
+            "en": ""
+          }
+        },
+        {
+          "clave": "comino",
+          "nombre": {
+            "es": "comino",
+            "en": "cumin"
+          },
+          "texto": {
+            "es": "1 cucharada de comino, al gusto",
+            "en": ""
+          }
+        }
+      ],
+      "pasos": [
+        {
+          "es": "Poner el agua y el verde en una olla y cocinar 30 minutos desde que empieza a hervir.",
+          "en": ""
+        },
+        {
+          "es": "Sacar del fuego y aplastar el verde cocinado.",
+          "en": ""
+        },
+        {
+          "es": "En un sartén, poner la manteca, el achiote, la cebolla, el ajo y el pimiento; agregar los huevos y batir; añadir el verde majado con el queso amasado y volver a batir.",
+          "en": ""
+        },
+        {
+          "es": "Rectificar la sal y el comino. La cocción toma unos 20 minutos.",
+          "en": ""
+        }
+      ],
+      "acompanamientos": {
+        "es": "",
+        "en": ""
+      },
+      "fuente": {
+        "autor": "Marjorie Katherine Tigre Ponce",
+        "lugar": "Cazaderos, Zapotillo (Loja)",
+        "medio": "Orígenes Ecuador",
+        "url": "https://origenesecuador.com/tigrillo/",
+        "apa": "Tigre Ponce, M. K. (s. f.). Tigrillo [Receta]. Orígenes Ecuador. https://origenesecuador.com/tigrillo/"
+      }
+    },
+    {
+      "id": "bolon-de-verde",
+      "nombre": {
+        "es": "Bolón de verde",
+        "en": "Green plantain dumpling (bolón)"
+      },
+      "ingredientes": [
+        {
+          "clave": "platano-verde",
+          "nombre": {
+            "es": "plátano verde",
+            "en": "green plantain"
+          },
+          "texto": {
+            "es": "4 plátanos verdes",
+            "en": ""
+          }
+        },
+        {
+          "clave": "chicharron",
+          "nombre": {
+            "es": "chicharrón",
+            "en": "pork crackling"
+          },
+          "texto": {
+            "es": "½ de chicharrón",
+            "en": ""
+          }
+        },
+        {
+          "clave": "queso-fresco",
+          "nombre": {
+            "es": "queso fresco",
+            "en": "fresh cheese"
+          },
+          "texto": {
+            "es": "½ libra de queso",
+            "en": ""
+          }
+        },
+        {
+          "clave": "mantequilla",
+          "nombre": {
+            "es": "mantequilla",
+            "en": "butter"
+          },
+          "texto": {
+            "es": "1 cucharada de mantequilla",
+            "en": ""
+          }
+        },
+        {
+          "clave": "aceite",
+          "nombre": {
+            "es": "aceite",
+            "en": "oil"
+          },
+          "texto": {
+            "es": "2 cucharadas de aceite",
+            "en": ""
+          }
+        },
+        {
+          "clave": "sal",
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "texto": {
+            "es": "2 cucharadas de sal",
+            "en": ""
+          }
+        }
+      ],
+      "pasos": [
+        {
+          "es": "Pelar el verde y cortarlo en cubos.",
+          "en": ""
+        },
+        {
+          "es": "Freír los verdes cortados en un sartén.",
+          "en": ""
+        },
+        {
+          "es": "Majar el verde frito con un mazo.",
+          "en": ""
+        },
+        {
+          "es": "Añadir sal al gusto y la mantequilla.",
+          "en": ""
+        },
+        {
+          "es": "Agregar el chicharrón y el queso rallado y amasar hasta mezclar bien.",
+          "en": ""
+        },
+        {
+          "es": "Formar los bolones con las manos.",
+          "en": ""
+        }
+      ],
+      "acompanamientos": {
+        "es": "",
+        "en": ""
+      },
+      "fuente": {
+        "autor": "Jenny Guamán Durazno",
+        "lugar": "Loja",
+        "medio": "Orígenes Ecuador",
+        "url": "https://origenesecuador.com/bolon/",
+        "apa": "Guamán Durazno, J. (s. f.). Bolón [Receta]. Orígenes Ecuador. https://origenesecuador.com/bolon/"
+      }
+    },
+    {
+      "id": "sopa-de-quinua",
+      "nombre": {
+        "es": "Sopa de quinua",
+        "en": "Quinoa soup"
+      },
+      "ingredientes": [
+        {
+          "clave": "quinua",
+          "nombre": {
+            "es": "quinua",
+            "en": "quinoa"
+          },
+          "texto": {
+            "es": "1 libra de quinua",
+            "en": ""
+          }
+        },
+        {
+          "clave": "agua",
+          "nombre": {
+            "es": "agua",
+            "en": "water"
+          },
+          "texto": {
+            "es": "8 tazas de agua",
+            "en": ""
+          }
+        },
+        {
+          "clave": "papa",
+          "nombre": {
+            "es": "papa",
+            "en": "potato"
+          },
+          "texto": {
+            "es": "½ libra de papas",
+            "en": ""
+          }
+        },
+        {
+          "clave": "carne-de-cerdo",
+          "nombre": {
+            "es": "carne de cerdo",
+            "en": "pork"
+          },
+          "texto": {
+            "es": "1 libra de cerdo",
+            "en": ""
+          }
+        },
+        {
+          "clave": "manteca-de-cerdo",
+          "nombre": {
+            "es": "manteca de cerdo",
+            "en": "pork lard"
+          },
+          "texto": {
+            "es": "1 cucharada de manteca",
+            "en": ""
+          }
+        },
+        {
+          "clave": "cebolla-blanca",
+          "nombre": {
+            "es": "cebolla blanca",
+            "en": "white onion"
+          },
+          "texto": {
+            "es": "1 cebolla blanca",
+            "en": ""
+          }
+        },
+        {
+          "clave": "ajo",
+          "nombre": {
+            "es": "ajo",
+            "en": "garlic"
+          },
+          "texto": {
+            "es": "½ cucharada de ajo molido",
+            "en": ""
+          }
+        },
+        {
+          "clave": "sal",
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "texto": {
+            "es": "sal al gusto",
+            "en": ""
+          }
+        },
+        {
+          "clave": "comino",
+          "nombre": {
+            "es": "comino",
+            "en": "cumin"
+          },
+          "texto": {
+            "es": "1 cucharada de comino",
+            "en": ""
+          }
+        }
+      ],
+      "pasos": [
+        {
+          "es": "Remojar la quinua 1 hora, escurrirla y quitar las impurezas.",
+          "en": ""
+        },
+        {
+          "es": "Cocinar en una olla el agua, la quinua y la carne 20 minutos o hasta que la quinua esté blanda.",
+          "en": ""
+        },
+        {
+          "es": "Saltear la cebolla y el ajo en la manteca y sazonar con sal y comino.",
+          "en": ""
+        },
+        {
+          "es": "Agregar el refrito y las papas al caldo y cocinar hasta que las papas estén suaves.",
+          "en": ""
+        }
+      ],
+      "acompanamientos": {
+        "es": "",
+        "en": ""
+      },
+      "fuente": {
+        "autor": "Rosa Morocho",
+        "lugar": "Nabón (Azuay)",
+        "medio": "Orígenes Ecuador",
+        "url": "https://origenesecuador.com/sopa-de-quinua-nabon/",
+        "apa": "Morocho, R. (s. f.). Sopa de quinua – Nabón [Receta]. Orígenes Ecuador. https://origenesecuador.com/sopa-de-quinua-nabon/"
+      }
+    },
+    {
+      "id": "crema-de-zapallo",
+      "nombre": {
+        "es": "Crema de zapallo",
+        "en": "Squash cream soup"
+      },
+      "ingredientes": [
+        {
+          "clave": "zapallo",
+          "nombre": {
+            "es": "zapallo",
+            "en": "squash"
+          },
+          "texto": {
+            "es": "500 g de zapallo",
+            "en": ""
+          }
+        },
+        {
+          "clave": "tocino",
+          "nombre": {
+            "es": "tocino",
+            "en": "bacon"
+          },
+          "texto": {
+            "es": "2 lonjas de tocineta ahumada",
+            "en": ""
+          }
+        },
+        {
+          "clave": "quesillo",
+          "nombre": {
+            "es": "quesillo",
+            "en": "quesillo (fresh cheese)"
+          },
+          "texto": {
+            "es": "200 g de quesillo fresco",
+            "en": ""
+          }
+        },
+        {
+          "clave": "cebolla-blanca",
+          "nombre": {
+            "es": "cebolla blanca",
+            "en": "white onion"
+          },
+          "texto": {
+            "es": "1 ramita de cebolla blanca larga",
+            "en": ""
+          }
+        },
+        {
+          "clave": "mantequilla",
+          "nombre": {
+            "es": "mantequilla",
+            "en": "butter"
+          },
+          "texto": {
+            "es": "1 cucharada de mantequilla",
+            "en": ""
+          }
+        },
+        {
+          "clave": "harina-de-trigo",
+          "nombre": {
+            "es": "harina de trigo",
+            "en": "wheat flour"
+          },
+          "texto": {
+            "es": "1 cucharada de harina de trigo",
+            "en": ""
+          }
+        },
+        {
+          "clave": "leche",
+          "nombre": {
+            "es": "leche",
+            "en": "milk"
+          },
+          "texto": {
+            "es": "1 taza de leche",
+            "en": ""
+          }
+        },
+        {
+          "clave": "crema-de-leche",
+          "nombre": {
+            "es": "crema de leche",
+            "en": "cream"
+          },
+          "texto": {
+            "es": "2 cucharadas de nata de leche",
+            "en": ""
+          }
+        },
+        {
+          "clave": "sal",
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "texto": {
+            "es": "1 cucharadita de sal",
+            "en": ""
+          }
+        },
+        {
+          "clave": "ajo",
+          "nombre": {
+            "es": "ajo",
+            "en": "garlic"
+          },
+          "texto": {
+            "es": "1 cucharadita de ajo en polvo",
+            "en": ""
+          }
+        },
+        {
+          "clave": "pimienta",
+          "nombre": {
+            "es": "pimienta",
+            "en": "pepper"
+          },
+          "texto": {
+            "es": "pimienta al gusto",
+            "en": ""
+          }
+        }
+      ],
+      "pasos": [
+        {
+          "es": "Cortar el zapallo en cuadrados grandes, cocinarlo 10 minutos hasta que esté suave y dejar enfriar.",
+          "en": ""
+        },
+        {
+          "es": "Licuarlo con la leche, la cebolla, la nata y el ajo en polvo, y ponerlo en la olla.",
+          "en": ""
+        },
+        {
+          "es": "Sofreír la tocineta en cuadritos en un sartén y reservarla para decorar.",
+          "en": ""
+        },
+        {
+          "es": "En el mismo sartén, unir la mantequilla y la harina e ir agregando leche hasta espesar; pasar a la olla y sazonar con sal y pimienta.",
+          "en": ""
+        },
+        {
+          "es": "Hervir 10 minutos y servir con la tocineta y el quesillo en cubitos.",
+          "en": ""
+        }
+      ],
+      "acompanamientos": {
+        "es": "",
+        "en": ""
+      },
+      "fuente": {
+        "autor": "María Soledad Navas",
+        "lugar": "",
+        "medio": "Orígenes Ecuador",
+        "url": "https://origenesecuador.com/crema-de-zapallo/",
+        "apa": "Navas, M. S. (s. f.). Crema de zapallo [Receta]. Orígenes Ecuador. https://origenesecuador.com/crema-de-zapallo/"
+      }
+    },
+    {
+      "id": "sopa-de-arroz-de-cebada",
+      "nombre": {
+        "es": "Sopa de arroz de cebada",
+        "en": "Barley soup"
+      },
+      "ingredientes": [
+        {
+          "clave": "arroz-de-cebada",
+          "nombre": {
+            "es": "arroz de cebada",
+            "en": "barley grits"
+          },
+          "texto": {
+            "es": "1 lb de arroz de cebada",
+            "en": ""
+          }
+        },
+        {
+          "clave": "papa",
+          "nombre": {
+            "es": "papa",
+            "en": "potato"
+          },
+          "texto": {
+            "es": "3 papas picadas en cubos",
+            "en": ""
+          }
+        },
+        {
+          "clave": "carne-de-cerdo",
+          "nombre": {
+            "es": "carne de cerdo",
+            "en": "pork"
+          },
+          "texto": {
+            "es": "½ taza de carne de cerdo o res picada en cubos",
+            "en": ""
+          }
+        },
+        {
+          "clave": "caldo",
+          "nombre": {
+            "es": "caldo",
+            "en": "broth"
+          },
+          "texto": {
+            "es": "2 cubos de caldo de costilla",
+            "en": ""
+          }
+        },
+        {
+          "clave": "cebolla-blanca",
+          "nombre": {
+            "es": "cebolla blanca",
+            "en": "white onion"
+          },
+          "texto": {
+            "es": "1 cebolla blanca",
+            "en": ""
+          }
+        },
+        {
+          "clave": "sal",
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "texto": {
+            "es": "1 cucharada de sal",
+            "en": ""
+          }
+        },
+        {
+          "clave": "comino",
+          "nombre": {
+            "es": "comino",
+            "en": "cumin"
+          },
+          "texto": {
+            "es": "1 cucharada de comino",
+            "en": ""
+          }
+        },
+        {
+          "clave": "agua",
+          "nombre": {
+            "es": "agua",
+            "en": "water"
+          },
+          "texto": {
+            "es": "2 litros de agua",
+            "en": ""
+          }
+        },
+        {
+          "clave": "alino",
+          "nombre": {
+            "es": "aliño",
+            "en": "seasoning paste"
+          },
+          "texto": {
+            "es": "1 cucharada de aliño",
+            "en": ""
+          }
+        }
+      ],
+      "pasos": [
+        {
+          "es": "Remojar el arroz de cebada unas 2 horas.",
+          "en": ""
+        },
+        {
+          "es": "Poner el agua en una olla y, antes de que hierva, agregar la carne, la cebolla y la sal.",
+          "en": ""
+        },
+        {
+          "es": "Cuando la carne esté cocida, agregar las papas, los cubos de caldo, el aliño y el arroz de cebada.",
+          "en": ""
+        },
+        {
+          "es": "Cocinar 20 minutos.",
+          "en": ""
+        }
+      ],
+      "acompanamientos": {
+        "es": "",
+        "en": ""
+      },
+      "fuente": {
+        "autor": "José Luis Sisalima",
+        "lugar": "El Cisne, Loja",
+        "medio": "Orígenes Ecuador",
+        "url": "https://origenesecuador.com/sopa-de-arroz-de-cebada/",
+        "apa": "Sisalima, J. L. (s. f.). Sopa de arroz de cebada [Receta]. Orígenes Ecuador. https://origenesecuador.com/sopa-de-arroz-de-cebada/"
+      }
+    },
+    {
+      "id": "guatita",
+      "nombre": {
+        "es": "Guatita (guata)",
+        "en": "Tripe in peanut sauce (guatita)"
+      },
+      "ingredientes": [
+        {
+          "clave": "menudo-de-res",
+          "nombre": {
+            "es": "menudo de res",
+            "en": "beef tripe"
+          },
+          "texto": {
+            "es": "2 lb de menudo de res",
+            "en": ""
+          }
+        },
+        {
+          "clave": "mani",
+          "nombre": {
+            "es": "maní",
+            "en": "peanut"
+          },
+          "texto": {
+            "es": "½ lb de maní",
+            "en": ""
+          }
+        },
+        {
+          "clave": "leche",
+          "nombre": {
+            "es": "leche",
+            "en": "milk"
+          },
+          "texto": {
+            "es": "2 tazas de leche",
+            "en": ""
+          }
+        },
+        {
+          "clave": "cebolla-colorada",
+          "nombre": {
+            "es": "cebolla colorada",
+            "en": "red onion"
+          },
+          "texto": {
+            "es": "1 taza de cebolla colorada picada",
+            "en": ""
+          }
+        },
+        {
+          "clave": "cebolla-blanca",
+          "nombre": {
+            "es": "cebolla blanca",
+            "en": "white onion"
+          },
+          "texto": {
+            "es": "2 tazas de cebolla blanca picada",
+            "en": ""
+          }
+        },
+        {
+          "clave": "pimiento",
+          "nombre": {
+            "es": "pimiento",
+            "en": "bell pepper"
+          },
+          "texto": {
+            "es": "½ pimiento rojo o verde, picado",
+            "en": ""
+          }
+        },
+        {
+          "clave": "manteca-de-cerdo",
+          "nombre": {
+            "es": "manteca de cerdo",
+            "en": "pork lard"
+          },
+          "texto": {
+            "es": "2 cucharadas de manteca de chancho",
+            "en": ""
+          }
+        },
+        {
+          "clave": "ajo",
+          "nombre": {
+            "es": "ajo",
+            "en": "garlic"
+          },
+          "texto": {
+            "es": "4 dientes de ajo picaditos",
+            "en": ""
+          }
+        },
+        {
+          "clave": "achiote",
+          "nombre": {
+            "es": "achiote",
+            "en": "achiote"
+          },
+          "texto": {
+            "es": "2 cucharadas de achiote",
+            "en": ""
+          }
+        },
+        {
+          "clave": "comino",
+          "nombre": {
+            "es": "comino",
+            "en": "cumin"
+          },
+          "texto": {
+            "es": "1 cucharada de comino",
+            "en": ""
+          }
+        },
+        {
+          "clave": "oregano",
+          "nombre": {
+            "es": "orégano",
+            "en": "oregano"
+          },
+          "texto": {
+            "es": "1 cucharada de orégano seco",
+            "en": ""
+          }
+        },
+        {
+          "clave": "papa",
+          "nombre": {
+            "es": "papa",
+            "en": "potato"
+          },
+          "texto": {
+            "es": "4 papas blancas peladas y en cubitos",
+            "en": ""
+          }
+        },
+        {
+          "clave": "sal",
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "texto": {
+            "es": "1 cucharada de sal",
+            "en": ""
+          }
+        },
+        {
+          "clave": "cilantro",
+          "nombre": {
+            "es": "cilantro",
+            "en": "cilantro"
+          },
+          "texto": {
+            "es": "2 ramitas de culantro",
+            "en": ""
+          }
+        },
+        {
+          "clave": "agua",
+          "nombre": {
+            "es": "agua",
+            "en": "water"
+          },
+          "texto": {
+            "es": "10 tazas de agua",
+            "en": ""
+          }
+        }
+      ],
+      "pasos": [
+        {
+          "es": "Cocinar el menudo en olla de presión con las 10 tazas de agua, la rama de cebolla, el pimiento, el ajo y la sal, 30 minutos.",
+          "en": ""
+        },
+        {
+          "es": "Picar el menudo en cuadros pequeños y licuar el maní con 2 tazas de agua.",
+          "en": ""
+        },
+        {
+          "es": "Preparar un refrito con manteca, achiote, comino, sal, orégano, cebolla, pimiento y ajo.",
+          "en": ""
+        },
+        {
+          "es": "Añadir el menudo y el refrito a la olla y cocinar 5 minutos; luego agregar la papa.",
+          "en": ""
+        },
+        {
+          "es": "Incorporar el agua de cocción del menudo y el maní licuado; cocinar 30 minutos más y terminar con culantro picado.",
+          "en": ""
+        }
+      ],
+      "acompanamientos": {
+        "es": "Arroz, aguacate y ensalada.",
+        "en": ""
+      },
+      "fuente": {
+        "autor": "Andrea Fanny Herrera Granda",
+        "lugar": "Loja",
+        "medio": "Orígenes Ecuador",
+        "url": "https://origenesecuador.com/guata/",
+        "apa": "Herrera Granda, A. F. (s. f.). Guata [Receta]. Orígenes Ecuador. https://origenesecuador.com/guata/"
+      }
+    },
+    {
+      "id": "seco-de-carne",
+      "nombre": {
+        "es": "Seco de carne",
+        "en": "Beef stew (seco de carne)"
+      },
+      "ingredientes": [
+        {
+          "clave": "carne-de-res",
+          "nombre": {
+            "es": "carne de res",
+            "en": "beef"
+          },
+          "texto": {
+            "es": "1 lb de carne de res",
+            "en": ""
+          }
+        },
+        {
+          "clave": "cebolla-colorada",
+          "nombre": {
+            "es": "cebolla colorada",
+            "en": "red onion"
+          },
+          "texto": {
+            "es": "1 cebolla picada en cuadritos",
+            "en": ""
+          }
+        },
+        {
+          "clave": "pimiento",
+          "nombre": {
+            "es": "pimiento",
+            "en": "bell pepper"
+          },
+          "texto": {
+            "es": "1 pimiento picado en cuadros",
+            "en": ""
+          }
+        },
+        {
+          "clave": "ajo",
+          "nombre": {
+            "es": "ajo",
+            "en": "garlic"
+          },
+          "texto": {
+            "es": "1 cucharada de pasta de ajo",
+            "en": ""
+          }
+        },
+        {
+          "clave": "agua",
+          "nombre": {
+            "es": "agua",
+            "en": "water"
+          },
+          "texto": {
+            "es": "2 tazas de agua",
+            "en": ""
+          }
+        },
+        {
+          "clave": "manteca-de-cerdo",
+          "nombre": {
+            "es": "manteca de cerdo",
+            "en": "pork lard"
+          },
+          "texto": {
+            "es": "2 cucharadas de manteca de chancho",
+            "en": ""
+          }
+        },
+        {
+          "clave": "tomate",
+          "nombre": {
+            "es": "tomate",
+            "en": "tomato"
+          },
+          "texto": {
+            "es": "2 tomates picados",
+            "en": ""
+          }
+        },
+        {
+          "clave": "alino",
+          "nombre": {
+            "es": "aliño",
+            "en": "seasoning paste"
+          },
+          "texto": {
+            "es": "2 cucharadas de aliño",
+            "en": ""
+          }
+        },
+        {
+          "clave": "perejil",
+          "nombre": {
+            "es": "perejil",
+            "en": "parsley"
+          },
+          "texto": {
+            "es": "3 ramitas de perejil picado",
+            "en": ""
+          }
+        },
+        {
+          "clave": "cilantro",
+          "nombre": {
+            "es": "cilantro",
+            "en": "cilantro"
+          },
+          "texto": {
+            "es": "3 ramitas de culantro picado",
+            "en": ""
+          }
+        },
+        {
+          "clave": "sal",
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "texto": {
+            "es": "2 cucharadas de sal",
+            "en": ""
+          }
+        },
+        {
+          "clave": "comino",
+          "nombre": {
+            "es": "comino",
+            "en": "cumin"
+          },
+          "texto": {
+            "es": "1 cucharada de comino",
+            "en": ""
+          }
+        },
+        {
+          "clave": "achiote",
+          "nombre": {
+            "es": "achiote",
+            "en": "achiote"
+          },
+          "texto": {
+            "es": "1 cucharada de achiote",
+            "en": ""
+          }
+        }
+      ],
+      "pasos": [
+        {
+          "es": "Calentar la manteca con el achiote y sellar la carne poco a poco hasta dorarla.",
+          "en": ""
+        },
+        {
+          "es": "Agregar la cebolla, el pimiento, el ajo, el comino y la sal; cocinar a fuego lento 10 minutos.",
+          "en": ""
+        },
+        {
+          "es": "Añadir las 2 tazas de agua caliente y cocinar 20 minutos.",
+          "en": ""
+        },
+        {
+          "es": "Agregar el perejil y el culantro picados.",
+          "en": ""
+        }
+      ],
+      "acompanamientos": {
+        "es": "Arroz, yuca o plátano cocido y ensalada.",
+        "en": ""
+      },
+      "fuente": {
+        "autor": "Esmeralda Ortega Rodríguez",
+        "lugar": "Loja",
+        "medio": "Orígenes Ecuador",
+        "url": "https://origenesecuador.com/seco-de-carne/",
+        "apa": "Ortega Rodríguez, E. (s. f.). Seco de carne de res [Receta]. Orígenes Ecuador. https://origenesecuador.com/seco-de-carne/"
+      }
+    },
+    {
+      "id": "arroz-relleno",
+      "nombre": {
+        "es": "Arroz relleno",
+        "en": "Mixed rice with chicken and sausage"
+      },
+      "ingredientes": [
+        {
+          "clave": "arroz",
+          "nombre": {
+            "es": "arroz",
+            "en": "rice"
+          },
+          "texto": {
+            "es": "2 tazas de arroz",
+            "en": ""
+          }
+        },
+        {
+          "clave": "manteca-de-cerdo",
+          "nombre": {
+            "es": "manteca de cerdo",
+            "en": "pork lard"
+          },
+          "texto": {
+            "es": "1 cucharada de manteca de chancho",
+            "en": ""
+          }
+        },
+        {
+          "clave": "aceite",
+          "nombre": {
+            "es": "aceite",
+            "en": "oil"
+          },
+          "texto": {
+            "es": "½ taza de aceite",
+            "en": ""
+          }
+        },
+        {
+          "clave": "cebolla-blanca",
+          "nombre": {
+            "es": "cebolla blanca",
+            "en": "white onion"
+          },
+          "texto": {
+            "es": "½ cebolla blanca picada",
+            "en": ""
+          }
+        },
+        {
+          "clave": "cilantro",
+          "nombre": {
+            "es": "cilantro",
+            "en": "cilantro"
+          },
+          "texto": {
+            "es": "1 cucharada de culantro picado",
+            "en": ""
+          }
+        },
+        {
+          "clave": "pimiento",
+          "nombre": {
+            "es": "pimiento",
+            "en": "bell pepper"
+          },
+          "texto": {
+            "es": "1 pimiento rojo y 1 verde, picados en cubos",
+            "en": ""
+          }
+        },
+        {
+          "clave": "salchicha",
+          "nombre": {
+            "es": "salchicha",
+            "en": "sausage"
+          },
+          "texto": {
+            "es": "½ libra de salchicha picada en cubos",
+            "en": ""
+          }
+        },
+        {
+          "clave": "pollo",
+          "nombre": {
+            "es": "pollo",
+            "en": "chicken"
+          },
+          "texto": {
+            "es": "½ libra de carne de pollo desmenuzada",
+            "en": ""
+          }
+        },
+        {
+          "clave": "arveja",
+          "nombre": {
+            "es": "arveja",
+            "en": "peas"
+          },
+          "texto": {
+            "es": "1 taza de arvejas tiernas",
+            "en": ""
+          }
+        },
+        {
+          "clave": "agua",
+          "nombre": {
+            "es": "agua",
+            "en": "water"
+          },
+          "texto": {
+            "es": "4 tazas de agua",
+            "en": ""
+          }
+        },
+        {
+          "clave": "platano-maduro",
+          "nombre": {
+            "es": "plátano maduro",
+            "en": "ripe plantain"
+          },
+          "texto": {
+            "es": "2 plátanos fritos",
+            "en": ""
+          }
+        },
+        {
+          "clave": "sal",
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "texto": {
+            "es": "sal al gusto",
+            "en": ""
+          }
+        }
+      ],
+      "pasos": [
+        {
+          "es": "Lavar el arroz y dejarlo secar al ambiente.",
+          "en": ""
+        },
+        {
+          "es": "Sofreír el arroz y la cebolla en aceite; agregar los pimientos.",
+          "en": ""
+        },
+        {
+          "es": "Dorar la carne en otro sartén y añadirla; agregar la salchicha.",
+          "en": ""
+        },
+        {
+          "es": "Cuando esté dorada, incorporar 3 tazas de agua hirviendo, las arvejas y sal; tapar y cocinar a fuego lento hasta que se consuma el líquido.",
+          "en": ""
+        },
+        {
+          "es": "Mezclar suavemente, agregar otra taza de agua caliente y cocinar tapado hasta que el arroz esté cocido.",
+          "en": ""
+        }
+      ],
+      "acompanamientos": {
+        "es": "Plátanos fritos, mayonesa y salsa de tomate.",
+        "en": ""
+      },
+      "fuente": {
+        "autor": "Mónica Buri",
+        "lugar": "Chuquiribamba, Loja",
+        "medio": "Orígenes Ecuador",
+        "url": "https://origenesecuador.com/arroz-relleno/",
+        "apa": "Buri, M. (s. f.). Arroz relleno [Receta]. Orígenes Ecuador. https://origenesecuador.com/arroz-relleno/"
+      }
+    },
+    {
+      "id": "tallarin-con-pollo",
+      "nombre": {
+        "es": "Tallarín con pollo",
+        "en": "Noodles with chicken"
+      },
+      "ingredientes": [
+        {
+          "clave": "pollo",
+          "nombre": {
+            "es": "pollo",
+            "en": "chicken"
+          },
+          "texto": {
+            "es": "500 g de pechuga de pollo en tiras",
+            "en": ""
+          }
+        },
+        {
+          "clave": "ajo",
+          "nombre": {
+            "es": "ajo",
+            "en": "garlic"
+          },
+          "texto": {
+            "es": "3 dientes de ajo picados",
+            "en": ""
+          }
+        },
+        {
+          "clave": "cebolla-colorada",
+          "nombre": {
+            "es": "cebolla colorada",
+            "en": "red onion"
+          },
+          "texto": {
+            "es": "1 cebolla picada",
+            "en": ""
+          }
+        },
+        {
+          "clave": "pimiento",
+          "nombre": {
+            "es": "pimiento",
+            "en": "bell pepper"
+          },
+          "texto": {
+            "es": "1 pimiento rojo en tiras",
+            "en": ""
+          }
+        },
+        {
+          "clave": "tomate",
+          "nombre": {
+            "es": "tomate",
+            "en": "tomato"
+          },
+          "texto": {
+            "es": "2 tomates pelados y picados",
+            "en": ""
+          }
+        },
+        {
+          "clave": "salsa-de-soya",
+          "nombre": {
+            "es": "salsa de soya",
+            "en": "soy sauce"
+          },
+          "texto": {
+            "es": "¼ taza de salsa de soya",
+            "en": ""
+          }
+        },
+        {
+          "clave": "salsa-de-tomate",
+          "nombre": {
+            "es": "salsa de tomate",
+            "en": "ketchup"
+          },
+          "texto": {
+            "es": "¼ taza de salsa de tomate",
+            "en": ""
+          }
+        },
+        {
+          "clave": "comino",
+          "nombre": {
+            "es": "comino",
+            "en": "cumin"
+          },
+          "texto": {
+            "es": "1 cucharadita de comino",
+            "en": ""
+          }
+        },
+        {
+          "clave": "sal",
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "texto": {
+            "es": "sal y pimienta al gusto",
+            "en": ""
+          }
+        },
+        {
+          "clave": "aceite",
+          "nombre": {
+            "es": "aceite",
+            "en": "oil"
+          },
+          "texto": {
+            "es": "aceite vegetal",
+            "en": ""
+          }
+        },
+        {
+          "clave": "tallarin",
+          "nombre": {
+            "es": "tallarín",
+            "en": "noodles"
+          },
+          "texto": {
+            "es": "400 g de tallarines",
+            "en": ""
+          }
+        },
+        {
+          "clave": "cilantro",
+          "nombre": {
+            "es": "cilantro",
+            "en": "cilantro"
+          },
+          "texto": {
+            "es": "perejil o cilantro picado",
+            "en": ""
+          }
+        }
+      ],
+      "pasos": [
+        {
+          "es": "Cocinar los tallarines en agua con sal (8 a 10 minutos), escurrir y reservar.",
+          "en": ""
+        },
+        {
+          "es": "Sofreír el ajo y la cebolla en aceite hasta que la cebolla esté transparente.",
+          "en": ""
+        },
+        {
+          "es": "Añadir el pollo y dorarlo; incorporar el pimiento y los tomates.",
+          "en": ""
+        },
+        {
+          "es": "Agregar la salsa de soya, la salsa de tomate, el comino, sal y pimienta; cocinar 10 a 15 minutos.",
+          "en": ""
+        },
+        {
+          "es": "Mezclar con los tallarines, cocinar 5 minutos a fuego bajo y servir con perejil o cilantro.",
+          "en": ""
+        }
+      ],
+      "acompanamientos": {
+        "es": "",
+        "en": ""
+      },
+      "fuente": {
+        "autor": "Jenny Martínez",
+        "lugar": "",
+        "medio": "El Comercio",
+        "url": "https://www.elcomercio.com/sabores/tallarin-con-pollo-ecuatoriano-delicia-para-tu-mesa/",
+        "apa": "Martínez, J. (2024). Tallarín con pollo, una delicia para tu mesa. El Comercio. https://www.elcomercio.com/sabores/tallarin-con-pollo-ecuatoriano-delicia-para-tu-mesa/"
+      }
+    },
+    {
+      "id": "arroz-moro",
+      "nombre": {
+        "es": "Arroz moro de lenteja",
+        "en": "Rice with lentils (arroz moro)"
+      },
+      "ingredientes": [
+        {
+          "clave": "arroz",
+          "nombre": {
+            "es": "arroz",
+            "en": "rice"
+          },
+          "texto": {
+            "es": "2 tazas de arroz",
+            "en": ""
+          }
+        },
+        {
+          "clave": "lenteja",
+          "nombre": {
+            "es": "lenteja",
+            "en": "lentils"
+          },
+          "texto": {
+            "es": "1 taza de lentejas",
+            "en": ""
+          }
+        },
+        {
+          "clave": "cebolla-colorada",
+          "nombre": {
+            "es": "cebolla colorada",
+            "en": "red onion"
+          },
+          "texto": {
+            "es": "1 cebolla paiteña picada fina",
+            "en": ""
+          }
+        },
+        {
+          "clave": "ajo",
+          "nombre": {
+            "es": "ajo",
+            "en": "garlic"
+          },
+          "texto": {
+            "es": "3 dientes de ajo picados",
+            "en": ""
+          }
+        },
+        {
+          "clave": "pimiento",
+          "nombre": {
+            "es": "pimiento",
+            "en": "bell pepper"
+          },
+          "texto": {
+            "es": "1 pimiento verde picado",
+            "en": ""
+          }
+        },
+        {
+          "clave": "achiote",
+          "nombre": {
+            "es": "achiote",
+            "en": "achiote"
+          },
+          "texto": {
+            "es": "2 cucharadas de aceite con achiote",
+            "en": ""
+          }
+        },
+        {
+          "clave": "comino",
+          "nombre": {
+            "es": "comino",
+            "en": "cumin"
+          },
+          "texto": {
+            "es": "1 cucharadita de comino",
+            "en": ""
+          }
+        },
+        {
+          "clave": "oregano",
+          "nombre": {
+            "es": "orégano",
+            "en": "oregano"
+          },
+          "texto": {
+            "es": "½ cucharadita de orégano seco",
+            "en": ""
+          }
+        },
+        {
+          "clave": "agua",
+          "nombre": {
+            "es": "agua",
+            "en": "water"
+          },
+          "texto": {
+            "es": "4 tazas de agua o caldo",
+            "en": ""
+          }
+        },
+        {
+          "clave": "cilantro",
+          "nombre": {
+            "es": "cilantro",
+            "en": "cilantro"
+          },
+          "texto": {
+            "es": "2 cucharadas de cilantro picado",
+            "en": ""
+          }
+        },
+        {
+          "clave": "sal",
+          "nombre": {
+            "es": "sal",
+            "en": "salt"
+          },
+          "texto": {
+            "es": "sal y pimienta al gusto",
+            "en": ""
+          }
+        }
+      ],
+      "pasos": [
+        {
+          "es": "Cocinar las lentejas hasta que estén suaves pero firmes; escurrir y guardar parte del líquido.",
+          "en": ""
+        },
+        {
+          "es": "Sofreír la cebolla, el ajo y el pimiento en el aceite con achiote 5 minutos; añadir comino, orégano, sal y pimienta.",
+          "en": ""
+        },
+        {
+          "es": "Agregar el arroz lavado y sofreírlo 2 minutos.",
+          "en": ""
+        },
+        {
+          "es": "Verter el agua o caldo; al hervir, incorporar las lentejas.",
+          "en": ""
+        },
+        {
+          "es": "Tapar y cocinar hasta que se reduzca el líquido; bajar al mínimo y cocinar 15 a 18 minutos. Reposar 5 minutos.",
+          "en": ""
+        }
+      ],
+      "acompanamientos": {
+        "es": "Huevo frito, carne asada, maduro frito o ensalada.",
+        "en": ""
+      },
+      "fuente": {
+        "autor": "Jenny Martínez",
+        "lugar": "",
+        "medio": "El Comercio",
+        "url": "https://www.elcomercio.com/sabores/prepara-delicioso-arroz-moro-ecuatoriano-receta-facil/",
+        "apa": "Martínez, J. (2026). Prepara un delicioso arroz moro ecuatoriano con esta receta fácil. El Comercio. https://www.elcomercio.com/sabores/prepara-delicioso-arroz-moro-ecuatoriano-receta-facil/"
+      }
+    }
+  ]
+}

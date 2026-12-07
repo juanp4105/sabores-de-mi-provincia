@@ -12,7 +12,7 @@ const TEXTOS = {
   es: {
     titulo: 'Recomendador de recetas · Sabores de mi provincia',
     h1: 'Recomendador de recetas',
-    intro: 'Marque lo que tiene en su cocina y, si quiere, el cantón, la ocasión, el tiempo y su nivel. Le sugerimos hasta tres recetas y le explicamos por qué.',
+    intro: 'Marque lo que tiene en su cocina y, si quiere, el cantón, la ocasión, el tiempo y su nivel. Le sugerimos hasta tres recetas tradicionales de Loja y otras ideas caseras para cocinar con lo que tiene, y le explicamos por qué.',
     privacidad: 'Funciona en su propio navegador: no hay cuentas y sus respuestas se guardan solo en este dispositivo.',
     ingredientes: '¿Qué ingredientes tiene?',
     buscar: 'Buscar un ingrediente',
@@ -40,20 +40,26 @@ const TEXTOS = {
     coincidencia: (p) => `Coincidencia: ${p} %`,
     ver: 'Ver la receta',
     sinDatos: (n) => `${n === 1 ? '1 receta aún no participa' : `${n} recetas aún no participan`} en las recomendaciones porque todavía no tiene(n) sus ingredientes cargados.`,
-    estado: 'Contenido en proceso de validación: revise la ficha de cada receta.',
+    ideasTitulo: 'Otras ideas con lo que tiene en casa',
+    ideasIntro: 'Platos caseros ecuatorianos publicados por otras personas. No forman parte de las recetas tradicionales de Loja.',
+    ideasVer: 'Ver ingredientes y preparación',
+    ideasIngr: 'Ingredientes', ideasPasos: 'Preparación', ideasAcomp: 'Se acompaña con: ',
+    credito: (autor, lugar) => `Receta compartida por ${[autor, lugar].filter(Boolean).join(', ')} en `,
+    creditoMedio: 'Receta publicada en ',
+    abre: ' (se abre en otra página)',
     como: '¿Cómo funciona este recomendador?',
     comoTexto: [
       'Es un sistema de recomendación basado en contenido: compara lo que usted marca con los ingredientes y datos de cada receta del corpus. No usa inteligencia artificial generativa ni aprende de otras personas.',
       `Por cada receta calcula cuántos de sus ingredientes tiene usted (un ingrediente que puede reemplazar cuenta ${PESOS.sustituto * 100} %). Esa cobertura pesa ${PESOS.cobertura * 100} %; suma ${PESOS.canton * 100} puntos si la receta es del cantón elegido y ${PESOS.ocasion * 100} si es para la ocasión elegida.`,
       'Si fija un tiempo o un nivel, las recetas que lo superan se descartan. Se muestran las tres de mayor puntaje; si ninguna llega al 30 %, se lo dice y le muestra las más cercanas.',
-      'Solo recomienda recetas que existen en esta plataforma y siempre explica por qué. El asistente conversacional con IA generativa forma parte de la fase 2 del proyecto.',
+      'Primero muestra las recetas tradicionales de esta plataforma. Debajo, con el mismo cálculo de ingredientes, sugiere otras ideas caseras publicadas en otras fuentes, siempre con el crédito a quien las compartió. Siempre explica por qué. El asistente conversacional con IA generativa forma parte de la fase 2 del proyecto.',
     ],
     anunciado: (n) => (n ? `${n} recetas sugeridas.` : 'No hay recetas sugeridas.'),
   },
   en: {
     titulo: 'Recipe recommender · Sabores de mi provincia',
     h1: 'Recipe recommender',
-    intro: 'Tick what you have in your kitchen and, if you like, the canton, the occasion, the time and your level. We suggest up to three recipes and explain why.',
+    intro: 'Tick what you have in your kitchen and, if you like, the canton, the occasion, the time and your level. We suggest up to three traditional Loja recipes and other home-cooking ideas for what you have, and explain why.',
     privacidad: 'It runs in your own browser: there are no accounts and your answers are saved only on this device.',
     ingredientes: 'Which ingredients do you have?',
     buscar: 'Search for an ingredient',
@@ -81,13 +87,19 @@ const TEXTOS = {
     coincidencia: (p) => `Match: ${p}%`,
     ver: 'See the recipe',
     sinDatos: (n) => `${n === 1 ? '1 recipe does' : `${n} recipes do`} not take part in recommendations yet because the ingredients are not loaded.`,
-    estado: 'Content under validation: check each recipe page.',
+    ideasTitulo: 'Other ideas with what you have at home',
+    ideasIntro: 'Ecuadorian home dishes published by other people. They are not part of the traditional Loja recipes.',
+    ideasVer: 'See ingredients and method',
+    ideasIngr: 'Ingredients', ideasPasos: 'Method', ideasAcomp: 'Served with: ',
+    credito: (autor, lugar) => `Recipe shared by ${[autor, lugar].filter(Boolean).join(', ')} on `,
+    creditoMedio: 'Recipe published in ',
+    abre: ' (opens another page)',
     como: 'How does this recommender work?',
     comoTexto: [
       'It is a content-based recommender: it compares what you tick with the ingredients and data of each recipe in the collection. It does not use generative AI and does not learn from other people.',
       `For each recipe it works out how many ingredients you have (an ingredient you can replace counts ${PESOS.sustituto * 100}%). That coverage weighs ${PESOS.cobertura * 100}%; it adds ${PESOS.canton * 100} points if the recipe is from the chosen canton and ${PESOS.ocasion * 100} if it suits the chosen occasion.`,
       'If you set a time or a level, recipes above it are left out. The three highest scores are shown; if none reaches 30%, it says so and shows the closest ones.',
-      'It only recommends recipes that exist on this platform and always explains why. The conversational assistant with generative AI belongs to phase 2 of the project.',
+      'It first shows the traditional recipes on this platform. Below, using the same ingredient calculation, it suggests other home-cooking ideas published elsewhere, always crediting whoever shared them. It always explains why. The conversational assistant with generative AI belongs to phase 2 of the project.',
     ],
     anunciado: (n) => (n ? `${n} recipes suggested.` : 'No recipes suggested.'),
   },
@@ -95,10 +107,12 @@ const TEXTOS = {
 const tx = () => TEXTOS[idiomaActual()] || TEXTOS.es;
 
 let recetas = [];
+let ideas = [];
 let cantones = [];
 let vocab = [];
 let pref = { ingredientes: [], basicos: true, canton: '', ocasion: '', tiempoMax: 0, nivel: '' };
 let resultado = null; // se calcula al pulsar el botón
+let resultadoIdeas = null;
 let busqueda = '';
 
 export async function iniciar() {
@@ -109,7 +123,11 @@ export async function iniciar() {
     document.getElementById('reco').replaceChildren(h('p', { class: 'estado estado--error' }, 'No se pudieron cargar las recetas.'));
     return;
   }
-  vocab = vocabulario(recetas);
+  try {
+    const r = await fetch('data/ideas.json', { cache: 'no-cache' });
+    if (r.ok) ideas = (await r.json()).ideas || [];
+  } catch (error) { console.error(error); }
+  vocab = vocabulario([...recetas, ...ideas]);
   try {
     const guardadas = JSON.parse(leer('recomendador', 'null'));
     if (guardadas) pref = { ...pref, ...guardadas };
@@ -175,6 +193,39 @@ function tarjetaResultado(e) {
       explicacion(e)));
 }
 
+function tarjetaIdea(e) {
+  const t = tx();
+  const idea = e.receta;
+  const f = idea.fuente || {};
+  const quien = f.autor || f.lugar ? t.credito(f.autor, f.lugar) : t.creditoMedio;
+  const acomp = enIdioma(idea.acompanamientos);
+  return h('li', { class: 'reco__resultado reco__idea' },
+    h('div', { class: 'reco__cuerpo' },
+      h('h4', { class: 'reco__nombre' }, enIdioma(idea.nombre)),
+      h('p', { class: 'reco__puntaje' }, t.coincidencia(Math.round(e.cobertura * 100))),
+      h('ul', { class: 'reco__porque' },
+        h('li', {}, t.tieneN(e.tiene.length, e.total)),
+        h('li', {}, e.faltan.length ? t.faltan + e.faltan.map(nombreIng).join(', ') + '.' : t.nadaFalta)),
+      h('details', { class: 'reco__detalle' },
+        h('summary', {}, t.ideasVer),
+        h('h5', {}, t.ideasIngr),
+        h('ul', {}, idea.ingredientes.map((i) => h('li', {}, i.texto.es))),
+        h('h5', {}, t.ideasPasos),
+        h('ol', {}, idea.pasos.map((p) => h('li', {}, p.es))),
+        acomp ? h('p', {}, h('strong', {}, t.ideasAcomp), acomp) : null,
+        h('p', { class: 'nota-suave' }, quien,
+          h('a', { href: f.url, target: '_blank', rel: 'noopener' }, f.medio, h('span', { class: 'solo-lectores' }, t.abre)), '.'))));
+}
+
+function bloqueIdeas() {
+  if (!resultadoIdeas || !resultadoIdeas.recomendaciones.length) return null;
+  const t = tx();
+  return h('section', { class: 'reco__ideas', 'aria-labelledby': 'reco-ideas' },
+    h('h3', { id: 'reco-ideas' }, t.ideasTitulo),
+    h('p', { class: 'nota-suave' }, t.ideasIntro),
+    h('ul', { class: 'reco__resultados' }, resultadoIdeas.recomendaciones.map(tarjetaIdea)));
+}
+
 function bloqueResultados() {
   if (!resultado) return null;
   const t = tx();
@@ -185,8 +236,8 @@ function bloqueResultados() {
     lista.length
       ? h('ul', { class: 'reco__resultados' }, lista.map(tarjetaResultado))
       : h('p', {}, t.vacio),
-    h('p', { class: 'nota-suave' }, t.estado),
-    resultado.sinDatos.length > 0 ? h('p', { class: 'nota-suave' }, t.sinDatos(resultado.sinDatos.length)) : null);
+    resultado.sinDatos.length > 0 ? h('p', { class: 'nota-suave' }, t.sinDatos(resultado.sinDatos.length)) : null,
+    bloqueIdeas());
 }
 
 export function renderizar() {
@@ -239,11 +290,13 @@ export function renderizar() {
     pref.nivel = formulario.querySelector('#reco-nivel').value;
     guardar('recomendador', JSON.stringify(pref));
     resultado = recomendar(recetas, pref);
+    // Las ideas no tienen cantón, ocasión, tiempo ni nivel: se comparan solo por ingredientes.
+    resultadoIdeas = recomendar(ideas, { ingredientes: pref.ingredientes, basicos: pref.basicos }, 3);
     const salida = bloqueResultados();
     document.getElementById('reco-salida').replaceChildren(salida);
     document.getElementById('reco-res')?.focus();
     const zona = document.getElementById('anuncios');
-    if (zona) zona.textContent = t.anunciado((resultado.recomendaciones.length || resultado.cercanas.length));
+    if (zona) zona.textContent = t.anunciado((resultado.recomendaciones.length || resultado.cercanas.length) + (resultadoIdeas?.recomendaciones.length || 0));
   });
 
   raiz.replaceChildren(
