@@ -165,3 +165,4 @@ ecetas.json para el recomendador de la etapa 3.
 
 - Sección «Fuente» (decisión de la autora, 7-dic): se quitó de la ficha de todas las recetas. Las referencias APA completas siguen guardadas en `data/recetas.json` para el informe. Se ajustaron los textos que prometían fuentes visibles: portada («con su origen y su preparación paso a paso»), descripción de la página y «Acerca» («las recetas se basan en fuentes documentadas»).
 - Tamal de guineo: la versión de la autora ya coincidía con la cargada; se guardó tal cual.
+- Yuca con salsa de maní: la versión de la autora ya coincidía con la cargada; se guardó tal cual (7-dic).
