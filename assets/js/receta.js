@@ -67,7 +67,7 @@ const UNIDADES = {
   onza: ['onza', 'onzas', 'oz', 'oz'], g: ['g', 'g', 'g', 'g'], ml: ['ml', 'ml', 'ml', 'ml'],
   manojo: ['manojo', 'manojos', 'bunch', 'bunches'], cabeza: ['cabeza', 'cabezas', 'head', 'heads'],
 };
-const SIN_MEDIDA = { 'al gusto': 'ficha.medida.gusto', 'por confirmar': 'ficha.medida.confirmar', pizca: 'ficha.medida.pizca' };
+const SIN_MEDIDA = { 'al gusto': 'ficha.medida.gusto', pizca: 'ficha.medida.pizca' };
 
 function cantidadTexto(n) {
   return FRACCIONES[n] || String(n);
@@ -77,6 +77,8 @@ function medida(i) {
   const en = idiomaActual() === 'en';
   const nombre = enIdioma(i.detalle) || enIdioma(i.nombre);
   if (i.cantidad === null || i.cantidad === undefined) {
+    // Sin cantidad en la fuente: se muestra solo el ingrediente.
+    if (i.unidad === 'por confirmar') return nombre;
     const clave = SIN_MEDIDA[i.unidad];
     return clave ? `${nombre}, ${t(clave)}` : `${nombre} (${i.unidad})`;
   }

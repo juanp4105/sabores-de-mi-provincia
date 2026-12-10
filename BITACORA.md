@@ -186,3 +186,7 @@ ecetas.json para el recomendador de la etapa 3.
 - *Lo que pidió la autora:* quitar la etiqueta «Próximamente» del recomendador en la página de inicio, porque ya funciona.
 - Se eliminó la etiqueta de `index.html` y el texto `insignia.proximamente` en español e inglés.
 - El botón del recomendador en el inicio pasa de «Saber más» a «Usar el recomendador» («Use the recommender»).
+
+### 2026-12-10 (fichas: sin «cantidad por confirmar»)
+- *Lo que pidió la autora:* quitar de todas las recetas el texto «cantidad por confirmar».
+- Cuando la fuente no da la medida, la ficha muestra solo el nombre del ingrediente (en español e inglés). No se inventaron cantidades; los datos de `recetas.json` no cambian.
