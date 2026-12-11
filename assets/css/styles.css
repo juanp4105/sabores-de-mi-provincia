@@ -7,17 +7,17 @@
 
 /* ---------- 1. Tokens de diseño ---------- */
 :root {
-  --color-fondo: #FFF3D6;          /* crema quesillo */
+  --color-fondo: #FFE9A0;          /* crema quesillo */
   --color-superficie: #FFFFFF;     /* tarjetas */
   --color-texto: #2E1A12;          /* café tostado */
   --color-texto-suave: #6A4A38;
-  --color-primario: #C4321A;       /* terracota */
+  --color-primario: #B82D16;       /* terracota */
   --color-sobre-primario: #FFFFFF;
-  --color-secundario: #1E7B3C;     /* verde achira */
+  --color-secundario: #18703A;     /* verde achira */
   --color-acento: #FFC21A;         /* maíz: solo decoración y fondos con texto oscuro */
   --color-sobre-acento: #2E1A12;
 
-  --color-aviso-fondo: #FFE9A8;
+  --color-aviso-fondo: #FFF6D8;
   --color-aviso-texto: #4A3000;
   --color-aviso-borde: #8A5A00;
   --color-revision-fondo: #FFE2B8;
@@ -31,7 +31,7 @@
   --color-hero-fondo: #C13A12;
   --color-hero-texto: #FFFFFF;
   --color-pie-fondo: #2E1A12;
-  --color-pie-texto: #FFF3D6;
+  --color-pie-texto: #FFE9A0;
 
   /* Fondos y trazos de las ilustraciones provisionales (decorativas) */
   --ilu-a-fondo: #FFE08A; --ilu-a-trazo: #7A3A1F;   /* maíz */
@@ -49,23 +49,23 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --color-fondo: #2A1018;
-    --color-superficie: #3C1824;
+    --color-fondo: #3A0F2A;
+    --color-superficie: #54183B;
     --color-texto: #FFF1DC;
     --color-texto-suave: #E5C3AE;
     --color-primario: #FFB04D;
-    --color-sobre-primario: #2A1018;
+    --color-sobre-primario: #3A0F2A;
     --color-secundario: #8BE28F;
     --color-sobre-acento: #2E1A12;
 
     --color-aviso-fondo: #4A3510;
     --color-aviso-texto: #FFE9A8;
     --color-aviso-borde: #FFC21A;
-    --color-revision-fondo: #52202F;
+    --color-revision-fondo: #6A2548;
     --color-revision-texto: #FFE3CC;
 
     --color-borde: #B08A7A;
-    --color-borde-suave: #5A2A3A;
+    --color-borde-suave: #7A3556;
     --color-foco: #FFD166;
 
     --color-hero-fondo: #C13A12;
@@ -76,7 +76,7 @@
     --ilu-a-fondo: #5A4410; --ilu-a-trazo: #FFE08A;
     --ilu-b-fondo: #1F5A2B; --ilu-b-trazo: #C9F5BE;
     --ilu-c-fondo: #7A2A14; --ilu-c-trazo: #FFC2A8;
-    --mapa-d-fondo: #5A2A44;
+    --mapa-d-fondo: #6A2A55;
 
     --sombra: 0 1px 2px rgba(0, 0, 0, .5), 0 6px 16px rgba(0, 0, 0, .3);
   }

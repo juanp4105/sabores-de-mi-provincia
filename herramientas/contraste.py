@@ -24,28 +24,28 @@ def contraste(a, b):
 
 # Mismos valores que los tokens de assets/css/styles.css
 CLARO = {
-    "fondo": "#FFF3D6", "superficie": "#FFFFFF", "texto": "#2E1A12",
-    "suave": "#6A4A38", "primario": "#C4321A", "secundario": "#1E7B3C",
+    "fondo": "#FFE9A0", "superficie": "#FFFFFF", "texto": "#2E1A12",
+    "suave": "#6A4A38", "primario": "#B82D16", "secundario": "#18703A",
     "acento": "#FFC21A", "sobre_acento": "#2E1A12", "sobre_primario": "#FFFFFF",
-    "aviso_fondo": "#FFE9A8", "aviso_texto": "#4A3000", "aviso_borde": "#8A5A00",
+    "aviso_fondo": "#FFF6D8", "aviso_texto": "#4A3000", "aviso_borde": "#8A5A00",
     "revision_fondo": "#FFE2B8", "revision_texto": "#4D2A12",
     "borde": "#9A5F45", "foco": "#0B4F9C",
-    "pie_fondo": "#2E1A12", "pie_texto": "#FFF3D6", "foco_pie": "#FFD166",
+    "pie_fondo": "#2E1A12", "pie_texto": "#FFE9A0", "foco_pie": "#FFD166",
     "ilu_fondo": "#FFE08A", "ilu_trazo": "#7A3A1F",
     "hero_fondo": "#C13A12", "hero_texto": "#FFFFFF", "mapa_d": "#FFD3A1",
     "ilu_b_fondo": "#B9E8A8", "ilu_b_trazo": "#1B5A2B",
     "ilu_c_fondo": "#FFC4AE", "ilu_c_trazo": "#8A2A10",
 }
 OSCURO = {
-    "fondo": "#2A1018", "superficie": "#3C1824", "texto": "#FFF1DC",
+    "fondo": "#3A0F2A", "superficie": "#54183B", "texto": "#FFF1DC",
     "suave": "#E5C3AE", "primario": "#FFB04D", "secundario": "#8BE28F",
-    "acento": "#FFC21A", "sobre_acento": "#2E1A12", "sobre_primario": "#2A1018",
+    "acento": "#FFC21A", "sobre_acento": "#2E1A12", "sobre_primario": "#3A0F2A",
     "aviso_fondo": "#4A3510", "aviso_texto": "#FFE9A8", "aviso_borde": "#FFC21A",
-    "revision_fondo": "#52202F", "revision_texto": "#FFE3CC",
+    "revision_fondo": "#6A2548", "revision_texto": "#FFE3CC",
     "borde": "#B08A7A", "foco": "#FFD166",
     "pie_fondo": "#170709", "pie_texto": "#FFF1DC", "foco_pie": "#FFD166",
     "ilu_fondo": "#5A4410", "ilu_trazo": "#FFE08A",
-    "hero_fondo": "#C13A12", "hero_texto": "#FFFFFF", "mapa_d": "#5A2A44",
+    "hero_fondo": "#C13A12", "hero_texto": "#FFFFFF", "mapa_d": "#6A2A55",
     "ilu_b_fondo": "#1F5A2B", "ilu_b_trazo": "#C9F5BE",
     "ilu_c_fondo": "#7A2A14", "ilu_c_trazo": "#FFC2A8",
 }

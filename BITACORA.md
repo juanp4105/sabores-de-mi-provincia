@@ -203,3 +203,8 @@ ecetas.json para el recomendador de la etapa 3.
 - *Paleta nueva:* rojo ají/achiote `#C4321A` (títulos, botones y portada), amarillo maíz `#FFC21A` (acentos y botones), verde hoja de achira `#1E7B3C` (cantones y etiquetas) y fondo crema maíz `#FFF3D6`. En modo oscuro: fondo vino de mora `#2A1018`, naranja `#FFB04D`, verde claro `#8BE28F` y maíz.
 - Cambios visibles: portada en degradado rojo ají; franja roja-amarilla-verde bajo la cabecera; mapa y cantones con colores vivos (maíz, verde, coral y durazno); recuadro del recomendador con borde amarillo; tarjetas de cantón con borde verde.
 - *Verificación:* `herramientas/contraste.py` (valores actualizados) y las auditorías de contraste y estructura cumplen WCAG 2.2 AA en modo claro y oscuro, en las 5 páginas; 375 px sin desborde. No se tocaron fotos ni textos.
+
+### 2026-12-11 (diseño: fondo más colorido)
+- *Lo que pidió la autora:* un fondo más colorido.
+- Modo claro: el fondo pasa de crema a amarillo maíz `#FFE9A0` (rojo y verde de los textos algo más profundos: `#B82D16` y `#18703A`, para que se lean bien). Modo oscuro: de marrón a vino de mora más saturado `#3A0F2A`, con tarjetas `#54183B`.
+- Contrastes y auditorías sin fallos en las 5 páginas, en modo claro y oscuro.
