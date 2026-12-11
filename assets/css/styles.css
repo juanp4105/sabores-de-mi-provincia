@@ -7,37 +7,37 @@
 
 /* ---------- 1. Tokens de diseño ---------- */
 :root {
-  --color-fondo: #FBF6EC;          /* crema quesillo */
+  --color-fondo: #FFF3D6;          /* crema quesillo */
   --color-superficie: #FFFFFF;     /* tarjetas */
-  --color-texto: #3B2A20;          /* café tostado */
-  --color-texto-suave: #6B5444;
-  --color-primario: #A4502E;       /* terracota */
+  --color-texto: #2E1A12;          /* café tostado */
+  --color-texto-suave: #6A4A38;
+  --color-primario: #C4321A;       /* terracota */
   --color-sobre-primario: #FFFFFF;
-  --color-secundario: #3F6B3A;     /* verde achira */
-  --color-acento: #E8B638;         /* maíz: solo decoración y fondos con texto oscuro */
-  --color-sobre-acento: #3B2A20;
+  --color-secundario: #1E7B3C;     /* verde achira */
+  --color-acento: #FFC21A;         /* maíz: solo decoración y fondos con texto oscuro */
+  --color-sobre-acento: #2E1A12;
 
-  --color-aviso-fondo: #FFF0C2;
+  --color-aviso-fondo: #FFE9A8;
   --color-aviso-texto: #4A3000;
   --color-aviso-borde: #8A5A00;
-  --color-revision-fondo: #F0E3D2;
-  --color-revision-texto: #4D3320;
+  --color-revision-fondo: #FFE2B8;
+  --color-revision-texto: #4D2A12;
 
-  --color-borde: #8C7664;          /* bordes de controles (≥ 3:1) */
-  --color-borde-suave: #E4D8C4;    /* solo decorativo */
+  --color-borde: #9A5F45;          /* bordes de controles (≥ 3:1) */
+  --color-borde-suave: #F2C98A;    /* solo decorativo */
   --color-foco: #0B4F9C;
   --color-foco-pie: #FFD166;
 
-  --color-hero-fondo: #A4502E;
+  --color-hero-fondo: #C13A12;
   --color-hero-texto: #FFFFFF;
-  --color-pie-fondo: #3B2A20;
-  --color-pie-texto: #FBF6EC;
+  --color-pie-fondo: #2E1A12;
+  --color-pie-texto: #FFF3D6;
 
   /* Fondos y trazos de las ilustraciones provisionales (decorativas) */
-  --ilu-a-fondo: #F3DFA0; --ilu-a-trazo: #7A3A1F;   /* maíz */
-  --ilu-b-fondo: #DCE8D2; --ilu-b-trazo: #2F5230;   /* achira */
-  --ilu-c-fondo: #F0D3C4; --ilu-c-trazo: #7A3A1F;   /* barro */
-  --mapa-d-fondo: #E8D8C0;                          /* arena (cuarto color del mapa) */
+  --ilu-a-fondo: #FFE08A; --ilu-a-trazo: #7A3A1F;   /* maíz */
+  --ilu-b-fondo: #B9E8A8; --ilu-b-trazo: #1B5A2B;   /* achira */
+  --ilu-c-fondo: #FFC4AE; --ilu-c-trazo: #8A2A10;   /* barro */
+  --mapa-d-fondo: #FFD3A1;                          /* arena (cuarto color del mapa) */
 
   --fuente-titulos: "Fraunces", Georgia, "Times New Roman", serif;
   --fuente-texto: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -49,34 +49,34 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --color-fondo: #1E1712;
-    --color-superficie: #2A2018;
-    --color-texto: #F4EADB;
-    --color-texto-suave: #CDBCA8;
-    --color-primario: #E59A78;
-    --color-sobre-primario: #1E1712;
-    --color-secundario: #A6D19C;
-    --color-sobre-acento: #3B2A20;
+    --color-fondo: #2A1018;
+    --color-superficie: #3C1824;
+    --color-texto: #FFF1DC;
+    --color-texto-suave: #E5C3AE;
+    --color-primario: #FFB04D;
+    --color-sobre-primario: #2A1018;
+    --color-secundario: #8BE28F;
+    --color-sobre-acento: #2E1A12;
 
-    --color-aviso-fondo: #3A2D10;
-    --color-aviso-texto: #FFE3A0;
-    --color-aviso-borde: #E8B638;
-    --color-revision-fondo: #3A2C21;
-    --color-revision-texto: #F0DCC6;
+    --color-aviso-fondo: #4A3510;
+    --color-aviso-texto: #FFE9A8;
+    --color-aviso-borde: #FFC21A;
+    --color-revision-fondo: #52202F;
+    --color-revision-texto: #FFE3CC;
 
-    --color-borde: #9C8672;
-    --color-borde-suave: #3D3025;
+    --color-borde: #B08A7A;
+    --color-borde-suave: #5A2A3A;
     --color-foco: #FFD166;
 
-    --color-hero-fondo: #7A3A1F;
-    --color-hero-texto: #FFF8EE;
-    --color-pie-fondo: #120D0A;
-    --color-pie-texto: #F4EADB;
+    --color-hero-fondo: #C13A12;
+    --color-hero-texto: #FFFFFF;
+    --color-pie-fondo: #170709;
+    --color-pie-texto: #FFF1DC;
 
-    --ilu-a-fondo: #4A3A1C; --ilu-a-trazo: #F2C88A;
-    --ilu-b-fondo: #2A3D2A; --ilu-b-trazo: #BFE0B4;
-    --ilu-c-fondo: #4A2C20; --ilu-c-trazo: #F2B49A;
-    --mapa-d-fondo: #3F3426;
+    --ilu-a-fondo: #5A4410; --ilu-a-trazo: #FFE08A;
+    --ilu-b-fondo: #1F5A2B; --ilu-b-trazo: #C9F5BE;
+    --ilu-c-fondo: #7A2A14; --ilu-c-trazo: #FFC2A8;
+    --mapa-d-fondo: #5A2A44;
 
     --sombra: 0 1px 2px rgba(0, 0, 0, .5), 0 6px 16px rgba(0, 0, 0, .3);
   }
@@ -150,7 +150,8 @@ ul { margin: 0; padding: 0; list-style: none; }
 /* ---------- 3. Cabecera y navegación ---------- */
 .cabecera {
   background: var(--color-superficie);
-  border-bottom: 5px solid var(--color-acento);
+  border-bottom: 6px solid;
+  border-image: linear-gradient(90deg, #C13A12 0%, #FFC21A 50%, #1E7B3C 100%) 1;
 }
 .cabecera__fila {
   display: flex; align-items: center; justify-content: space-between;
@@ -237,7 +238,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 /* ---------- 5. Portada ---------- */
 .hero {
   position: relative; overflow: hidden;
-  background: var(--color-hero-fondo); color: var(--color-hero-texto);
+  background: var(--color-hero-fondo) linear-gradient(135deg, #A8280C 0%, #C13A12 60%, #C9461A 100%); color: var(--color-hero-texto);
   padding-top: 2rem;
 }
 .hero__fila { position: relative; z-index: 1; display: grid; gap: 1rem; padding-bottom: 3.5rem; }
@@ -256,7 +257,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   display: flex; flex-direction: column; justify-content: center; gap: .1rem;
   min-height: 3.25rem; padding: .45rem .9rem;
   background: var(--color-superficie); color: var(--color-secundario);
-  border: 2px solid var(--color-borde); border-radius: 12px;
+  border: 2px solid var(--color-secundario); border-radius: 12px;
   text-decoration: none; font-weight: 700; line-height: 1.2;
 }
 .chip__n { font-size: .85rem; font-weight: 400; color: var(--color-texto-suave); }
@@ -264,7 +265,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 .banda {
   display: grid; gap: .5rem; padding: 1.25rem; border-radius: var(--radio);
-  background: var(--color-superficie); border: 1px solid var(--color-borde-suave); box-shadow: var(--sombra);
+  background: var(--color-superficie); border: 1px solid var(--color-borde-suave); border-left: 8px solid var(--color-acento); box-shadow: var(--sombra);
 }
 .banda h2 { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; }
 .banda p { margin: 0; max-width: 40rem; }
