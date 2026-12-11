@@ -53,8 +53,11 @@ def main():
     for e in establecimientos:
         if e.get("canton") not in ids_canton:
             error(f"Establecimiento {e['id']}: cantón inexistente «{e.get('canton')}»")
-        if e.get("ficticio") is not True:
-            error(f"Establecimiento {e['id']}: en el prototipo debe ser ficticio: true")
+        if not isinstance(e.get("ficticio"), bool):
+            error(f"Establecimiento {e['id']}: «ficticio» debe ser true o false")
+        for x in e.get("enlaces", []):
+            if x.get("tipo") not in ("web", "facebook", "instagram") or not str(x.get("url", "")).startswith("https://"):
+                error(f"Establecimiento {e['id']}: enlace inválido {x}")
         for rid in e.get("recetas", []):
             if rid not in {r['id'] for r in recetas}:
                 error(f"Establecimiento {e['id']}: receta inexistente «{rid}»")

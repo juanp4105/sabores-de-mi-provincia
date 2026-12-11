@@ -341,7 +341,8 @@
         "fecha": null
       },
       "establecimientos": [
-        "ejemplo-1"
+        "mama-lola",
+        "salon-lolita"
       ],
       "contenido_ejemplo": true,
       "traduccion_revisada": false,
@@ -684,8 +685,9 @@
         "fecha": null
       },
       "establecimientos": [
-        "ejemplo-2",
-        "ejemplo-3"
+        "el-tamal-lojano",
+        "cafe-indera",
+        "emporio-lojano"
       ],
       "contenido_ejemplo": true,
       "traduccion_revisada": false,
@@ -903,7 +905,8 @@
         "fecha": null
       },
       "establecimientos": [
-        "ejemplo-1"
+        "mama-lola",
+        "salon-lolita"
       ],
       "contenido_ejemplo": true,
       "traduccion_revisada": false,
@@ -1105,7 +1108,7 @@
         "fecha": null
       },
       "establecimientos": [
-        "ejemplo-2"
+        "picanteria-carmita"
       ],
       "contenido_ejemplo": true,
       "traduccion_revisada": false,
@@ -1264,7 +1267,7 @@
         "fecha": null
       },
       "establecimientos": [
-        "ejemplo-3"
+        "emporio-lojano"
       ],
       "contenido_ejemplo": true,
       "traduccion_revisada": false,
@@ -1816,7 +1819,10 @@
         "rol": null,
         "fecha": null
       },
-      "establecimientos": [],
+      "establecimientos": [
+        "cecinas-mary",
+        "cecinas-la-y"
+      ],
       "contenido_ejemplo": false,
       "traduccion_revisada": false,
       "acompanamientos": {
@@ -4785,7 +4791,9 @@
         "rol": null,
         "fecha": null
       },
-      "establecimientos": [],
+      "establecimientos": [
+        "chivo-dona-panchita"
+      ],
       "contenido_ejemplo": true,
       "traduccion_revisada": false,
       "acompanamientos": {

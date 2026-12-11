@@ -1,5 +1,5 @@
 {
-  "nota": "Establecimientos FICTICIOS para demostrar la ficha 'Dónde probar este plato' del modelo de negocio (fase 2). La interfaz debe rotularlos como 'Ejemplo ficticio' y, si patrocinado es true, como 'Patrocinado'. Reemplazar solo con establecimientos reales que hayan dado autorización escrita.",
+  "nota": "Establecimientos donde se puede probar cada plato. Los tres primeros (ejemplo-1 a ejemplo-3) son FICTICIOS, ya no se muestran en las fichas y se conservan solo como modelo; los demás son locales reales indicados por la autora. Los enlaces son los sitios o redes de cada local; si no hay enlace, no se inventa. Un local ficticio debe rotularse 'Ejemplo ficticio' y, si patrocinado es true, 'Patrocinado'.",
   "establecimientos": [
     {
       "id": "ejemplo-1",
@@ -45,6 +45,128 @@
       },
       "ficticio": true,
       "patrocinado": true
+    },
+    {
+      "id": "mama-lola",
+      "nombre": "Mama Lola Restaurante",
+      "canton": "loja",
+      "recetas": [
+        "repe-lojano",
+        "gallina-cuyada"
+      ],
+      "ficticio": false,
+      "patrocinado": false,
+      "direccion": "Av. Salvador Bustamante Celi y Santa Rosa, Loja",
+      "enlaces": [
+        {
+          "tipo": "web",
+          "url": "https://www.mamalolarestaurante.com/"
+        }
+      ]
+    },
+    {
+      "id": "salon-lolita",
+      "nombre": "Salón Lolita",
+      "canton": "loja",
+      "recetas": [
+        "repe-lojano",
+        "gallina-cuyada"
+      ],
+      "ficticio": false,
+      "patrocinado": false,
+      "enlaces": [
+        {
+          "tipo": "web",
+          "url": "https://salonlolitarestaurante.com/"
+        }
+      ]
+    },
+    {
+      "id": "el-tamal-lojano",
+      "nombre": "El Tamal Lojano",
+      "canton": "loja",
+      "recetas": [
+        "tamal-lojano"
+      ],
+      "ficticio": false,
+      "patrocinado": false,
+      "enlaces": [
+        {
+          "tipo": "facebook",
+          "url": "https://www.facebook.com/tamallojano/"
+        }
+      ]
+    },
+    {
+      "id": "cafe-indera",
+      "nombre": "Café Indera - Café de Loja",
+      "canton": "loja",
+      "recetas": [
+        "tamal-lojano"
+      ],
+      "ficticio": false,
+      "patrocinado": false
+    },
+    {
+      "id": "emporio-lojano",
+      "nombre": "Emporio Lojano",
+      "canton": "loja",
+      "recetas": [
+        "tamal-lojano",
+        "guineos-fritos-con-huevo"
+      ],
+      "ficticio": false,
+      "patrocinado": false,
+      "enlaces": [
+        {
+          "tipo": "instagram",
+          "url": "https://www.instagram.com/emporiolojano/"
+        }
+      ]
+    },
+    {
+      "id": "picanteria-carmita",
+      "nombre": "Picantería Carmita",
+      "canton": "loja",
+      "recetas": [
+        "fritada-lojana"
+      ],
+      "ficticio": false,
+      "patrocinado": false,
+      "direccion": "Sector Belén, Av. Isidro Ayora (junto a la iglesia de Belén), Loja"
+    },
+    {
+      "id": "cecinas-mary",
+      "nombre": "Cecinas Mary",
+      "canton": "catamayo",
+      "recetas": [
+        "cecina"
+      ],
+      "ficticio": false,
+      "patrocinado": false,
+      "direccion": "Catamayo"
+    },
+    {
+      "id": "cecinas-la-y",
+      "nombre": "Cecinas La Y",
+      "canton": "loja",
+      "recetas": [
+        "cecina"
+      ],
+      "ficticio": false,
+      "patrocinado": false,
+      "direccion": "Loja"
+    },
+    {
+      "id": "chivo-dona-panchita",
+      "nombre": "Chivo al Hueco Doña Panchita",
+      "canton": "zapotillo",
+      "recetas": [
+        "chivo-al-hueco"
+      ],
+      "ficticio": false,
+      "patrocinado": false,
+      "direccion": "Zapotillo"
     }
   ]
 }

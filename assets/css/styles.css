@@ -405,7 +405,8 @@ ul { margin: 0; padding: 0; list-style: none; }
 .tarjeta__enlace { color: inherit; text-decoration: none; }
 .tarjeta__enlace::after { content: ""; position: absolute; inset: 0; }
 .tarjeta__enlace:hover { text-decoration: underline; }
-.migas { margin: 1.5rem 0 0; }
+.migas { margin: 1.5rem 0 0; display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; justify-content: space-between; }
+.establecimiento__enlaces a { overflow-wrap: anywhere; }
 .ficha { max-width: 48rem; padding-bottom: 3rem; }
 .ficha__cab h1 { margin: .2rem 0 .6rem; }
 .ficha__foto { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radio); margin-block: 1rem; box-shadow: var(--sombra); }

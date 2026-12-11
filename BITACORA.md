@@ -190,3 +190,10 @@ ecetas.json para el recomendador de la etapa 3.
 ### 2026-12-10 (fichas: sin «cantidad por confirmar»)
 - *Lo que pidió la autora:* quitar de todas las recetas el texto «cantidad por confirmar».
 - Cuando la fuente no da la medida, la ficha muestra solo el nombre del ingrediente (en español e inglés). No se inventaron cantidades; los datos de `recetas.json` no cambian.
+
+### 2026-12-11 (fichas: siguiente receta y dónde probar)
+- *Lo que pidió la autora:* (1) un enlace «Siguiente receta» junto a «Volver al catálogo», para seguir navegando sin volver al catálogo; (2) lugares reales para «Dónde probar este plato», con sus enlaces.
+- *Siguiente receta:* sigue el orden del catálogo (la última vuelve a la primera); funciona en español e inglés.
+- *Dónde probar:* se cargaron 9 locales indicados por la autora: Mama Lola y Salón Lolita (repe, gallina cuyada); El Tamal Lojano, Café Indera y Emporio Lojano (tamal lojano; Emporio también guineos fritos con huevo); Picantería Carmita (fritada); Cecinas Mary y Cecinas La Y (cecina); Doña Panchita (chivo al hueco). Los enlaces son los que dio la autora (sitios web, Facebook de El Tamal Lojano, Instagram @emporiolojano); se comprobó que responden. Café Indera, Picantería Carmita, Cecinas Mary, Cecinas La Y y Doña Panchita no tienen sitio o red verificable en la web, así que se muestran solo con nombre y dirección; no se inventó ningún enlace.
+- Los 3 locales ficticios de ejemplo ya no aparecen en las fichas; siguen guardados en `data/establecimientos.json` por si se necesitan. El validador ahora acepta locales reales (`ficticio: false`) y revisa sus enlaces.
+- *Verificación:* datos correctos; auditorías de estructura y contraste sin fallos; 375 px sin desborde.

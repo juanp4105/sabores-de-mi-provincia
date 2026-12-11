@@ -11,6 +11,7 @@ import { leer, guardar } from './preferencias.js';
 let receta = null;
 let canton = null;
 let establecimientos = [];
+let siguiente = null;
 
 export async function iniciar() {
   const estado = document.getElementById('estado');
@@ -20,6 +21,8 @@ export async function iniciar() {
     const id = new URLSearchParams(location.search).get('id');
     receta = recetas.find((r) => r.id === id) || null;
     canton = cantones.find((c) => c.id === receta?.canton) || null;
+    // Siguiente receta del catálogo (la última vuelve a la primera).
+    siguiente = receta ? recetas[(recetas.indexOf(receta) + 1) % recetas.length] : null;
     establecimientos = est.establecimientos.filter((e) => receta?.establecimientos?.includes(e.id));
   } catch (error) {
     console.error(error);
@@ -163,17 +166,37 @@ function bloqueOpiniones() {
 }
 
 // ---------- Dónde probar ----------
+function enlaceExterno(x) {
+  return h('a', { href: x.url, target: '_blank', rel: 'noopener noreferrer' },
+    t(`ficha.enlace.${x.tipo}`), h('span', { class: 'solo-lectores' }, ` (${t('ficha.donde.abre')})`));
+}
+
 function bloqueEstablecimientos() {
   if (!establecimientos.length) return seccion('donde', pendiente('ficha.donde.vacio'));
+  const hayFicticios = establecimientos.some((e) => e.ficticio);
   return seccion('donde',
-    h('p', { class: 'nota-suave' }, t('ficha.donde.aviso')),
+    h('p', { class: 'nota-suave' }, t(hayFicticios ? 'ficha.donde.aviso' : 'ficha.donde.real')),
     h('ul', { class: 'establecimientos' }, establecimientos.map((e) => h('li', { class: 'establecimiento' },
       h('p', { class: 'establecimiento__nombre' }, e.nombre),
-      h('ul', { class: 'insignias' },
-        h('li', { class: 'insignia insignia--ejemplo' }, t('ficha.donde.ficticio')),
+      (e.ficticio || e.patrocinado) && h('ul', { class: 'insignias' },
+        e.ficticio && h('li', { class: 'insignia insignia--ejemplo' }, t('ficha.donde.ficticio')),
         e.patrocinado && h('li', { class: 'insignia insignia--patrocinado' }, t('ficha.donde.patrocinado'))),
-      h('p', {}, enIdioma(e.descripcion)),
-      h('p', { class: 'nota-suave' }, `${t('ficha.donde.direccion')}: ${t('ficha.donde.direccion.ejemplo')}`)))));
+      enIdioma(e.descripcion) && h('p', {}, enIdioma(e.descripcion)),
+      e.direccion
+        ? h('p', {}, `${t('ficha.donde.direccion')}: ${e.direccion}`)
+        : (e.ficticio && h('p', { class: 'nota-suave' }, `${t('ficha.donde.direccion')}: ${t('ficha.donde.direccion.ejemplo')}`)),
+      (e.enlaces || []).length > 0 && h('p', { class: 'establecimiento__enlaces' },
+        e.enlaces.flatMap((x, n) => (n ? [' · ', enlaceExterno(x)] : [enlaceExterno(x)])))))));
+}
+
+// Enlace «Siguiente receta» junto a «Volver al catálogo».
+function enlaceSiguiente() {
+  const migas = document.querySelector('.migas');
+  if (!migas) return;
+  migas.querySelector('.migas__sig')?.remove();
+  if (!siguiente || siguiente === receta) return;
+  migas.append(h('a', { class: 'migas__sig', href: `receta.html?id=${siguiente.id}` },
+    `${t('ficha.siguiente')}: ${enIdioma(siguiente.nombre)} →`));
 }
 
 export function renderizar() {
@@ -188,6 +211,7 @@ export function renderizar() {
   estado.className = 'estado';
   estado.textContent = '';
   document.title = `${enIdioma(receta.nombre)} · Sabores de mi provincia`;
+  enlaceSiguiente();
 
   const ingr = receta.ingredientes || [];
   const pasos = receta.pasos || [];
