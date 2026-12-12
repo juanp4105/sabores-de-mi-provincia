@@ -208,3 +208,11 @@ ecetas.json para el recomendador de la etapa 3.
 - *Lo que pidió la autora:* un fondo más colorido.
 - Modo claro: el fondo pasa de crema a amarillo maíz `#FFE9A0` (rojo y verde de los textos algo más profundos: `#B82D16` y `#18703A`, para que se lean bien). Modo oscuro: de marrón a vino de mora más saturado `#3A0F2A`, con tarjetas `#54183B`.
 - Contrastes y auditorías sin fallos en las 5 páginas, en modo claro y oscuro.
+
+### 2026-12-11 (diseño: paleta «Loja» verde, dorado y crema)
+- *Lo que pidió la autora:* aplicar la paleta y el diseño de referencia (verde bosque, amarillo dorado, crema y terracota), sin tocar textos, funciones, rutas ni fotos.
+- *Colores:* verde bosque `#063D25` y esmeralda `#116B3A` (encabezado en degradado, mapa y pie), amarillo dorado `#FFBF24` / `#FFD86A` (botones, menú activo, idioma), crema `#FFF4DF` y marfil `#FFFAF0` (fondos y tarjetas), marrón cacao `#48200F` (textos) y terracota `#A84C29` (cantón del mapa).
+- *Diseño:* encabezado verde con menú crema y botón activo dorado; portada crema con título verde bosque y botones dorado y de contorno; zona verde de ancho completo con el mapa y las tarjetas de cantones en crema; el mapa usa dorado oscuro, verde, terracota y marrón con nombres en blanco, y el cantón elegido se resalta con borde dorado grueso (en el filtro, además, con una marca ✓). Pie verde con filete dorado.
+- *Modo oscuro:* se retiró; el sitio usa una sola paleta en todos los teléfonos y computadoras (el verde y el crema ya dan el contraste), así se ve igual que en el diseño.
+- Se recolorearon la silueta de Loja del logotipo (ahora dorada, para verse sobre el verde) y la ilustración decorativa de la portada; las fotos de las recetas no se tocaron.
+- *Verificación:* `herramientas/contraste.py` (todas las combinaciones cumplen WCAG 2.2 AA, mínimo medido 6,04:1 en las 5 páginas); auditorías de estructura y contraste sin fallos; 375 px sin desborde.

@@ -22,57 +22,54 @@ def contraste(a, b):
     return (claro + 0.05) / (oscuro + 0.05)
 
 
-# Mismos valores que los tokens de assets/css/styles.css
+# Mismos valores que los tokens de assets/css/styles.css (un solo tema: verde, dorado y crema)
 CLARO = {
-    "fondo": "#FFE9A0", "superficie": "#FFFFFF", "texto": "#2E1A12",
-    "suave": "#6A4A38", "primario": "#B82D16", "secundario": "#18703A",
-    "acento": "#FFC21A", "sobre_acento": "#2E1A12", "sobre_primario": "#FFFFFF",
-    "aviso_fondo": "#FFF6D8", "aviso_texto": "#4A3000", "aviso_borde": "#8A5A00",
-    "revision_fondo": "#FFE2B8", "revision_texto": "#4D2A12",
-    "borde": "#9A5F45", "foco": "#0B4F9C",
-    "pie_fondo": "#2E1A12", "pie_texto": "#FFE9A0", "foco_pie": "#FFD166",
-    "ilu_fondo": "#FFE08A", "ilu_trazo": "#7A3A1F",
-    "hero_fondo": "#C13A12", "hero_texto": "#FFFFFF", "mapa_d": "#FFD3A1",
-    "ilu_b_fondo": "#B9E8A8", "ilu_b_trazo": "#1B5A2B",
-    "ilu_c_fondo": "#FFC4AE", "ilu_c_trazo": "#8A2A10",
-}
-OSCURO = {
-    "fondo": "#3A0F2A", "superficie": "#54183B", "texto": "#FFF1DC",
-    "suave": "#E5C3AE", "primario": "#FFB04D", "secundario": "#8BE28F",
-    "acento": "#FFC21A", "sobre_acento": "#2E1A12", "sobre_primario": "#3A0F2A",
-    "aviso_fondo": "#4A3510", "aviso_texto": "#FFE9A8", "aviso_borde": "#FFC21A",
-    "revision_fondo": "#6A2548", "revision_texto": "#FFE3CC",
-    "borde": "#B08A7A", "foco": "#FFD166",
-    "pie_fondo": "#170709", "pie_texto": "#FFF1DC", "foco_pie": "#FFD166",
-    "ilu_fondo": "#5A4410", "ilu_trazo": "#FFE08A",
-    "hero_fondo": "#C13A12", "hero_texto": "#FFFFFF", "mapa_d": "#6A2A55",
-    "ilu_b_fondo": "#1F5A2B", "ilu_b_trazo": "#C9F5BE",
-    "ilu_c_fondo": "#7A2A14", "ilu_c_trazo": "#FFC2A8",
+    "fondo": "#FFF4DF", "superficie": "#FFFAF0", "texto": "#48200F",
+    "suave": "#6B4330", "titulo": "#063D25", "primario": "#116B3A", "secundario": "#116B3A",
+    "acento": "#FFBF24", "sobre_acento": "#48200F", "sobre_primario": "#FFFFFF",
+    "aviso_fondo": "#FFE9A8", "aviso_texto": "#4A3000", "aviso_borde": "#8A5A00",
+    "revision_fondo": "#F5E3C3", "revision_texto": "#48200F",
+    "borde": "#8A6A50", "foco": "#0B4F9C",
+    "pie_fondo": "#063D25", "pie_texto": "#FFF4DF", "foco_pie": "#FFD86A",
+    "verde_bosque": "#063D25", "esmeralda": "#116B3A", "crema": "#FFF4DF", "oro": "#FFBF24", "oro_claro": "#FFD86A",
+    "cacao": "#48200F", "blanco": "#FFFFFF", "terracota": "#A84C29",
+    "panel_mapa": "#0B4A2C", "mapa_a": "#8A6200", "mapa_b": "#2E7D32", "mapa_c": "#A84C29", "mapa_d": "#7B5A3A",
+    "ilu_fondo": "#FFE29A", "ilu_trazo": "#7A3A1F",
+    "ilu_b_fondo": "#D5E6B8", "ilu_b_trazo": "#2F5230",
+    "ilu_c_fondo": "#F2CBB5", "ilu_c_trazo": "#7A3A1F",
 }
 
 # (texto, fondo, mínimo, descripción)
 PARES = [
-    ("texto", "fondo", 4.5, "Texto principal sobre fondo"),
+    ("texto", "fondo", 4.5, "Texto principal sobre fondo crema"),
     ("texto", "superficie", 4.5, "Texto en tarjetas"),
     ("suave", "fondo", 4.5, "Texto suave sobre fondo"),
     ("suave", "superficie", 4.5, "Texto suave en tarjetas"),
-    ("primario", "fondo", 4.5, "Enlaces/títulos terracota sobre fondo"),
-    ("primario", "superficie", 4.5, "Enlaces/títulos terracota en tarjetas"),
-    ("secundario", "fondo", 4.5, "Etiqueta de cantón (verde) sobre fondo"),
-    ("secundario", "superficie", 4.5, "Etiqueta de cantón (verde) en tarjetas"),
-    ("sobre_primario", "primario", 4.5, "Texto de botón sobre terracota"),
+    ("titulo", "fondo", 4.5, "Títulos verde bosque sobre crema"),
+    ("titulo", "superficie", 4.5, "Títulos verde bosque en tarjetas"),
+    ("primario", "fondo", 4.5, "Enlaces verdes sobre fondo"),
+    ("primario", "superficie", 4.5, "Enlaces verdes en tarjetas"),
+    ("terracota", "fondo", 4.5, "Terracota sobre crema (detalles)"),
+    ("sobre_primario", "primario", 4.5, "Texto blanco sobre verde esmeralda"),
+    ("crema", "esmeralda", 4.5, "Insignia «Receta» (crema sobre esmeralda)"),
+    ("crema", "verde_bosque", 4.5, "Texto crema sobre verde bosque (encabezado, mapa, pie)"),
+    ("crema", "esmeralda", 4.5, "Menú crema sobre el degradado verde"),
+    ("oro_claro", "verde_bosque", 4.5, "Títulos dorados sobre verde bosque"),
+    ("oro_claro", "esmeralda", 4.5, "Nombre del proyecto sobre el degradado verde"),
+    ("cacao", "oro", 4.5, "Texto cacao sobre botones dorados"),
+    ("cacao", "oro_claro", 4.5, "Texto cacao sobre dorado claro (hover)"),
+    ("verde_bosque", "superficie", 4.5, "Nombre de cantón en tarjeta"),
+    ("blanco", "mapa_a", 4.5, "Nombre de cantón en el mapa (dorado oscuro)"),
+    ("blanco", "mapa_b", 4.5, "Nombre de cantón en el mapa (verde)"),
+    ("blanco", "mapa_c", 4.5, "Nombre de cantón en el mapa (terracota)"),
+    ("blanco", "mapa_d", 4.5, "Nombre de cantón en el mapa (marrón)"),
+    ("oro_claro", "panel_mapa", 3.0, "Resalte del cantón seleccionado (gráfico, 3:1)"),
     ("aviso_texto", "aviso_fondo", 4.5, "Insignia «Contenido de ejemplo»"),
-    ("revision_texto", "revision_fondo", 4.5, "Insignia «En revisión»"),
-    ("sobre_acento", "acento", 4.5, "Texto oscuro sobre maíz (insignias decorativas)"),
+    ("revision_texto", "revision_fondo", 4.5, "Insignias de estado"),
     ("pie_texto", "pie_fondo", 4.5, "Texto del pie de página"),
-    ("hero_texto", "hero_fondo", 4.5, "Texto del encabezado de la portada"),
-    ("texto", "ilu_fondo", 4.5, "Nombre de cantón en el mapa (color 1)"),
-    ("texto", "ilu_b_fondo", 4.5, "Nombre de cantón en el mapa (color 2)"),
-    ("texto", "ilu_c_fondo", 4.5, "Nombre de cantón en el mapa (color 3)"),
-    ("texto", "mapa_d", 4.5, "Nombre de cantón en el mapa (color 4)"),
     ("ilu_trazo", "ilu_fondo", 3.0, "Ilustración maíz (gráfico, mínimo 3:1)"),
-    ("ilu_b_trazo", "ilu_b_fondo", 3.0, "Ilustración achira (gráfico, mínimo 3:1)"),
-    ("ilu_c_trazo", "ilu_c_fondo", 3.0, "Ilustración barro (gráfico, mínimo 3:1)"),
+    ("ilu_b_trazo", "ilu_b_fondo", 3.0, "Ilustración oliva (gráfico, mínimo 3:1)"),
+    ("ilu_c_trazo", "ilu_c_fondo", 3.0, "Ilustración terracota (gráfico, mínimo 3:1)"),
     ("borde", "fondo", 3.0, "Borde de controles sobre fondo (mín. 3:1)"),
     ("borde", "superficie", 3.0, "Borde de controles sobre tarjeta (mín. 3:1)"),
     ("foco", "fondo", 3.0, "Anillo de foco sobre fondo (mín. 3:1)"),
@@ -84,7 +81,7 @@ PARES = [
 
 def main():
     fallos = 0
-    for nombre, paleta in (("MODO CLARO", CLARO), ("MODO OSCURO", OSCURO)):
+    for nombre, paleta in (("PALETA ÚNICA", CLARO),):
         print(f"\n{nombre}")
         for t, f, minimo, desc in PARES:
             r = contraste(paleta[t], paleta[f])
