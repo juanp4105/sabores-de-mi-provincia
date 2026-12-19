@@ -221,3 +221,8 @@ ecetas.json para el recomendador de la etapa 3.
 - *Lo que pidió la autora:* cambiar solo el fondo del mapa a blanco o negro para que los cantones resalten mejor.
 - *Cambio:* el panel del mapa pasa a blanco (`--mapa-panel: #FFFFFF`) con borde dorado; los textos de su interior van en cacao, el enlace de OpenStreetMap en verde esmeralda, y el resalte del cantón elegido en cacao (foco con teclado en azul). El resto de la zona verde no cambia.
 - *Verificación:* `herramientas/contraste.py` cumple WCAG 2.2 AA; revisado a 375 px.
+
+### 2026-12-18 (página «Acerca»: metodología, fuentes, licencia e IA)
+- *Lo que pidió la autora:* reemplazar el aviso «La metodología, las fuentes, la licencia y el uso de inteligencia artificial se detallarán… en una próxima etapa».
+- *Cambio:* el aviso se quitó y se agregaron cuatro secciones en `acerca.html` (español e inglés en `data/i18n`): Metodología (etapas, recomendador basado en contenido, validación con grupo focal y prueba de usabilidad), Fuentes (tipos de documentos públicos, enlaces de los locales y OpenStreetMap), Licencia (CC BY-NC-SA 4.0, con enlace al texto) y Uso de inteligencia artificial (el recomendador no usa IA; el sitio se programó con apoyo de Claude, bajo revisión de la autora; la fase 2 prevé IA generativa).
+- *Pendiente de confirmar por la autora:* que la declaración de IA describa bien su uso en textos y traducciones.
