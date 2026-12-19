@@ -85,7 +85,7 @@
   "acerca.lic.enlace": "Ver el texto de la licencia",
   "acerca.ia.h2": "Uso de inteligencia artificial",
   "acerca.ia.p1": "En esta fase el recomendador no usa inteligencia artificial: es un cálculo sencillo que se ejecuta en su navegador, sin enviar sus datos a ningún servicio.",
-  "acerca.ia.p2": "Para programar el sitio se contó con el apoyo de un asistente de inteligencia artificial (Claude, de Anthropic), bajo la dirección y revisión de la autora. La fase 2 prevé un asistente con inteligencia artificial generativa, que se declarará aquí cuando exista.",
+  "acerca.ia.p2": "Para programar el sitio se contó con el apoyo de un asistente de inteligencia artificial (Claude, de Anthropic), bajo la dirección y revisión de la autora.",
   "pie.autora": "Elaborado por Vilma Ordoñez",
   "catalogo.todos": "Todos los cantones",
   "ficha.volver": "← Volver al catálogo",

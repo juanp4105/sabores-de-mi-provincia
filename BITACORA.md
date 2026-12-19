@@ -226,3 +226,6 @@ ecetas.json para el recomendador de la etapa 3.
 - *Lo que pidió la autora:* reemplazar el aviso «La metodología, las fuentes, la licencia y el uso de inteligencia artificial se detallarán… en una próxima etapa».
 - *Cambio:* el aviso se quitó y se agregaron cuatro secciones en `acerca.html` (español e inglés en `data/i18n`): Metodología (etapas, recomendador basado en contenido, validación con grupo focal y prueba de usabilidad), Fuentes (tipos de documentos públicos, enlaces de los locales y OpenStreetMap), Licencia (CC BY-NC-SA 4.0, con enlace al texto) y Uso de inteligencia artificial (el recomendador no usa IA; el sitio se programó con apoyo de Claude, bajo revisión de la autora; la fase 2 prevé IA generativa).
 - *Pendiente de confirmar por la autora:* que la declaración de IA describa bien su uso en textos y traducciones.
+
+### 2026-12-18 (página «Acerca»: se quita la frase de la fase 2)
+- *Lo que pidió la autora:* eliminar «La fase 2 prevé un asistente con inteligencia artificial generativa, que se declarará aquí cuando exista.» de la sección de uso de IA (español e inglés).

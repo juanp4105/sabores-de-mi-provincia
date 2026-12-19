@@ -85,7 +85,7 @@
   "acerca.lic.enlace": "Read the license text",
   "acerca.ia.h2": "Use of artificial intelligence",
   "acerca.ia.p1": "At this stage the recommender does not use artificial intelligence: it is a simple calculation that runs in your browser, without sending your data to any service.",
-  "acerca.ia.p2": "An artificial intelligence assistant (Claude, by Anthropic) helped program the site, under the author's direction and review. Phase 2 plans an assistant with generative artificial intelligence, which will be declared here once it exists.",
+  "acerca.ia.p2": "An artificial intelligence assistant (Claude, by Anthropic) helped program the site, under the author's direction and review.",
   "pie.autora": "Created by Vilma Ordoñez",
   "catalogo.todos": "All cantons",
   "ficha.volver": "← Back to the catalog",
