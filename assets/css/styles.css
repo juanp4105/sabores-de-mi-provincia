@@ -52,7 +52,7 @@
   --mapa-d-fondo: #E8D8C0;
   /* Cantones del mapa (texto blanco encima, ≥ 4,5:1) */
   --mapa-a: #8A6200; --mapa-b: #2E7D32; --mapa-c: #A84C29; --mapa-d: #7B5A3A;
-  --mapa-panel: #0B4A2C;
+  --mapa-panel: #FFFFFF;
 
   --fuente-titulos: "Fraunces", Georgia, "Times New Roman", serif;
   --fuente-texto: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -257,7 +257,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .mapa-cantones { display: grid; gap: 1.5rem; }
 .mapa {
   padding: .75rem; background: var(--mapa-panel);
-  border: 2px solid rgba(255, 216, 106, .55); border-radius: var(--radio); box-shadow: var(--sombra);
+  border: 2px solid var(--oro); border-radius: var(--radio); box-shadow: var(--sombra); color: var(--cacao);
 }
 .mapa:empty { display: none; }
 .mapa__svg { display: block; width: 100%; height: auto; max-height: 38rem; }
@@ -270,8 +270,8 @@ ul { margin: 0; padding: 0; list-style: none; }
 .mapa__etiquetas text {
   fill: #FFFFFF; font-family: var(--fuente-texto); font-weight: 700; pointer-events: none;
 }
-.mapa__resalte { fill: none; stroke: var(--oro-claro); stroke-width: 6; stroke-linejoin: round; pointer-events: none; }
-.mapa__resalte--foco { stroke: #FFFFFF; stroke-width: 8; }
+.mapa__resalte { fill: none; stroke: var(--cacao); stroke-width: 6; stroke-linejoin: round; pointer-events: none; }
+.mapa__resalte--foco { stroke: var(--color-foco); stroke-width: 8; }
 .mapa__info { margin: .5rem 0 0; min-height: 1.6em; font-weight: 700; color: inherit; }
 .mapa__nota { margin: .25rem 0 0; font-size: .85rem; color: inherit; }
 
@@ -288,6 +288,8 @@ ul { margin: 0; padding: 0; list-style: none; }
 .zona-verde .seccion__intro { color: var(--crema); }
 .zona-verde :focus-visible { outline-color: var(--oro-claro); }
 .zona-verde a:not(.chip) { color: var(--oro-claro); }
+.zona-verde .mapa a { color: var(--verde-esmeralda); }
+.zona-verde .mapa :focus-visible { outline-color: var(--color-foco); }
 .zona-verde .chip { box-shadow: var(--sombra); }
 
 /* ---------- 6. Tarjetas de receta ---------- */

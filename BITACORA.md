@@ -216,3 +216,8 @@ ecetas.json para el recomendador de la etapa 3.
 - *Modo oscuro:* se retiró; el sitio usa una sola paleta en todos los teléfonos y computadoras (el verde y el crema ya dan el contraste), así se ve igual que en el diseño.
 - Se recolorearon la silueta de Loja del logotipo (ahora dorada, para verse sobre el verde) y la ilustración decorativa de la portada; las fotos de las recetas no se tocaron.
 - *Verificación:* `herramientas/contraste.py` (todas las combinaciones cumplen WCAG 2.2 AA, mínimo medido 6,04:1 en las 5 páginas); auditorías de estructura y contraste sin fallos; 375 px sin desborde.
+
+### 2026-12-18 (diseño: fondo blanco en el mapa)
+- *Lo que pidió la autora:* cambiar solo el fondo del mapa a blanco o negro para que los cantones resalten mejor.
+- *Cambio:* el panel del mapa pasa a blanco (`--mapa-panel: #FFFFFF`) con borde dorado; los textos de su interior van en cacao, el enlace de OpenStreetMap en verde esmeralda, y el resalte del cantón elegido en cacao (foco con teclado en azul). El resto de la zona verde no cambia.
+- *Verificación:* `herramientas/contraste.py` cumple WCAG 2.2 AA; revisado a 375 px.
